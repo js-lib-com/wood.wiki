@@ -23,3 +23,78 @@ The two OOP relations, inheritance and aggregation, supported by WOOD are declar
 WOOD builder first aggregates child components tree, in depth-first order, then inject content into editable areas from templates chain, bottom-up. Top template should have `<body>` element.
 
 ![](https://github.com/js-lib-com/wood/blob/master/doc/src/components-relations.png)
+
+
+
+
+Here is the HTML code for above diagram.
+
+`res/template/page/page.htm`
+
+```html
+<body xmlns:w="js-lib.com/wood">
+	<h1>@param/title</h1>
+	<section w:editable="section"></section>
+</body>
+```
+`res/compo/dialog/dialog.htm`
+
+```html
+<div>
+	<div class="close"></div>
+	<h3>@param/title</h3>
+	<form>
+		<input type="text" name="user-name" />
+		<input type="password" name="password" />
+	</form>	
+	<button>Save</button>
+</div>
+```
+`res/page/home/home.htm`
+
+```html
+<section w:template="res/template/page" w:param="title:Page Title" xmlns:w="js-lib.com/wood">
+	<h2>Section Title</h2>
+	<p>Section content...</p>
+	<div w:compo="res/compo/dialog" w:param="title:Dialog Title"></div>
+</section>
+```
+
+And here is the resulting page:
+
+```html
+<body>
+	<h1>Page Title</h1>
+	<section>
+		<h2>Section Title</h2>
+		<p>Section content...</p>
+		<div>
+			<div class="close"></div>
+			<h3>Dialog Title</h3>
+			<form>
+				<input type="text" name="user-name" />
+				<input type="password" name="password" />
+			</form>	
+			<button>Save</button>
+		</div>
+	</section>
+</body>
+```
+
+
+
+To sum-up, WOOD tools uses major object oriented features as follow:
+
+| OOP | WOOD |
+|-------------------------------------|-----------------------------|
+| __encapsulation__ | by keeping all component files in a single directory that act as name space |
+| __privacy__ | build and preview processes does search for resources only in component and global `asset` directories |
+| __inheritance__ | via editable elements from templates |
+| __aggregation__ | using child components that can also have own child components, in tree of not restricted complexity |
+| __unit test__ | unit testing is not strictly speaking specific to OOP but is well supported by encapsulation|
+
+Below is a more complex example. It is a contrived example but helps in getting the big picture.
+
+It focuses on component relations that are represented as arrows, simple arrow for inheritance and arrow with diamond for aggregation. Note that inheritance is also know as `IS A` relation whereas aggregation is a `HAS A` relation. Also, a component that implements content for an editable area is known as content component, whereas a component that has child components is named parent component.
+
+![](https://github.com/js-lib-com/wood/blob/master/doc/src/components-sample.svg)
