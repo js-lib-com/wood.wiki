@@ -18,3 +18,6 @@ WOOD builder creates site files from project components - resulting files being 
 
 ![](https://github.com/js-lib-com/wood/blob/master/doc/src/build-concept.svg)
 
+The two OOP relations, inheritance and aggregation, supported by WOOD are declared with operators. Use `wood:editable` to declare editable elements on template, and `wood:template` to declare template path on component that extends the template. For child components aggregation use `wood:compo` operator. There is also the option to define layout parameters with `wood:param` when declare template or child components. Layout parameters are used on template and child component allowing customizing a component reused in multiple places. 
+
+WOOD builder first aggregates child components tree, in depth-first order, then inject content into editable areas from templates chain, bottom-up. Top template should have `<body>` element.
