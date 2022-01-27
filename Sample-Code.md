@@ -43,3 +43,28 @@
 	<list-control />
 </list-view>
 ```
+
+## Tab View
+
+```html
+<tab-view></tab-view>
+```
+
+```html
+<list-view>
+</list-view>
+```
+
+```html
+<grid-view>
+</grid-view>
+```
+
+```html
+<body>
+	<tab-view>
+		<list-view />
+		<grid-view />
+	</tab-view>
+</body>
+```
