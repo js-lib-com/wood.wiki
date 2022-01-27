@@ -62,7 +62,7 @@ Here is the HTML code for above diagram.
 
 And here is the resulting page:
 
-```xml
+```html
 <body>
 	<h1>Page Title</h1>
 	<section>
