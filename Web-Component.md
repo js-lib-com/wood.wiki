@@ -1,4 +1,4 @@
-## Simplified Syntax
+## Shorthand Syntax
 
 ```html
 <tab-view></tab-view>
@@ -13,6 +13,8 @@
 <grid-view>
 </grid-view>
 ```
+
+Canonical syntax to declare tab view and its children.
 
 ```html
 <body>
