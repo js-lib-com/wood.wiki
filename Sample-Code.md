@@ -69,6 +69,15 @@
 </body>
 ```
 
+```html
+<body>
+	<tab-view w:template="compo/tab-view">
+		<list-view w:compo="compo/list-view" />
+		<grid-view w:compo="compo/grid-view" />
+	</tab-view>
+</body>
+```
+
 ## Grid Layout
 
 ```html
