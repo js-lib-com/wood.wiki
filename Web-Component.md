@@ -25,7 +25,7 @@ Canonical syntax to declare tab view and its children.
 </body>
 ```
 
-The same result with simplified syntax, omitting `template` and `compo` operators declarations.
+The same result with simplified syntax, omitting `template` and `compo` operators declaration.
  
 ```html
 <body>
