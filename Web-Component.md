@@ -1,3 +1,18 @@
+Web components, as used by WOOD tools are based on W3C custom elements that allows for standard HTML elements extension and custom tag name registering. 
+
+```javascript
+(function () {
+
+    class NavSeparator extends HTMLElement {
+        constructor() {
+            super();
+        }
+    }
+
+    customElements.define("nav-separator", NavSeparator);
+})();
+```
+
 ## Shorthand Syntax
 
 ```html
