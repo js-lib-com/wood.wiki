@@ -1,8 +1,9 @@
-Web components, as used by WOOD tools are based on W3C custom elements that allows for standard HTML elements extension and custom tag name registering. 
+Web components, as used by WOOD tools are based on W3C custom elements that allows for standard HTML elements extension and custom tag name registering. See [Using Custom Elements](https://developer.mozilla.org/en-US/docs/Web/Web_Components/Using_custom_elements) from MDN.
+
+Usual way to declare a custom element is to use a self-executing anonymous function. By W3C convention, custom elements name should be a compound name and have at least one dash.
 
 ```javascript
 (function () {
-
     class NavSeparator extends HTMLElement {
         constructor() {
             super();
@@ -11,6 +12,19 @@ Web components, as used by WOOD tools are based on W3C custom elements that allo
 
     customElements.define("nav-separator", NavSeparator);
 })();
+```
+
+This way is enough to include the script and newly defined custom tag name is ready to use.
+
+```html
+<body>
+    <nav>
+        ...
+        <nav-separator />
+        ...
+    </nav>
+    ...
+</div>
 ```
 
 ## Shorthand Syntax
