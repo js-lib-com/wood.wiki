@@ -14,6 +14,15 @@ Usual way to declare a custom element is to use a self-executing anonymous funct
 })();
 ```
 
+```xml
+<compo>
+    <groupId>com.js-lib.web</groupId>
+    <artifactId>nav-separator</artifactId>
+    <version>1.0</version>
+    <description>Add an empty space on 'nav' element for menu items grouping.</description>
+</compo>
+```
+
 This way is enough to include the script and newly defined custom tag name is ready to use.
 
 ```html
