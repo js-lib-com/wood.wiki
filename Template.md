@@ -63,6 +63,7 @@ Content is embedded into template editables. Embed element is a container for te
 </article>
 ```
 
+template
 ```html
 <section xmlns:w="js-lib.com/wood">
 	<h2>Section Title</h2>
