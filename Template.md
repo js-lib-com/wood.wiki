@@ -51,3 +51,33 @@ Content is embedded into template editables. Embed element is a container for te
 	<p>Section content...</p>
 </section>
 ```
+
+## Inline Template
+
+```html
+<article xmlns:w="js-lib.com/wood">
+	<h2>Article Title</h2>
+	<section w:template="res/template/section#content">
+		<p>Section content...</p>
+	</section>
+</article>
+```
+
+```html
+<section xmlns:w="js-lib.com/wood">
+	<h2>Section Title</h2>
+	<p w:editable="content"></p>
+</section>
+```
+
+generated code
+
+```
+<article xmlns:w="js-lib.com/wood">
+	<h2>Article Title</h2>
+	<section>
+		<h2>Section Title</h2>
+		<p>Section content...</p>
+	</section>
+</article>
+```
