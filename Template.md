@@ -1,3 +1,5 @@
+Template document contains one or more editable areas. It is an abstract document that cannot be be used by itself to generate page.
+
 `res/template/page/page.htm`
 ```html
 <body xmlns:w="js-lib.com/wood">
@@ -7,7 +9,7 @@
 </body>
 ```
 
-Content is embedded into template editables.
+Content is embedded into template editables. Embed element is a container for template content; it is not included into generated page.
 
 `res/page/home/home.htm`
 ```html
