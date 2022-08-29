@@ -9,7 +9,7 @@
 
 `res/page/home/home.htm`
 ```html
-<template w:template="res/template/page" xmlns:w="js-lib.com/wood">
+<embed w:template="res/template/page" xmlns:w="js-lib.com/wood">
 	<header w:content="header">
 		<h2>Header Title</h2>
 		<p>Header content...</p>
@@ -19,5 +19,5 @@
 		<h2>Section Title</h2>
 		<p>Section content...</p>
 	</section>
-</template>
+</embed>
 ```
