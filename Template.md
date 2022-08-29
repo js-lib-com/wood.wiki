@@ -7,6 +7,8 @@
 </body>
 ```
 
+Content is embedded into template editables.
+
 `res/page/home/home.htm`
 ```html
 <embed w:template="res/template/page" xmlns:w="js-lib.com/wood">
