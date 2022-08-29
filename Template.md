@@ -53,7 +53,7 @@ Content is embedded into template editables. Embed element is a container for te
 ```
 
 ## Inline Template
-Inline template is declared inside document, not its root.
+Inline template is referenced inside document, not its root.
 
 ```html
 <article xmlns:w="js-lib.com/wood">
