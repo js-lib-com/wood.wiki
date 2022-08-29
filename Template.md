@@ -6,6 +6,7 @@ Template document contains one or more editable areas. It is an abstract documen
 	<h1>Body Title</h1>
 	<header w:editable="header"></header>
 	<section w:editable="section"></section>
+	<footer>copyright (c) 2022</footer>
 </body>
 ```
 
@@ -31,6 +32,7 @@ Content is embedded into template editables. Embed element is a container for te
 <body xmlns:w="js-lib.com/wood">
 	<h1>Body Title</h1>
 	<section w:editable="section"></section>
+	<footer>copyright (c) 2022</footer>
 </body>
 ```
 
