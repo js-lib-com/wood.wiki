@@ -1,4 +1,5 @@
 
+![](images/inline-template-explicit.svg)
 
 ```html
 <body xmlns:w="js-lib.com/wood">
@@ -14,6 +15,7 @@
 	<section w:compo="compo/content"></section>
 </body>
 ```
+![](images/inline-template.svg)
 
 ```html
 <section xmlns:w="js-lib.com/wood">
