@@ -94,4 +94,4 @@ Below is a more complex example. It is a contrived example but helps in getting 
 
 It focuses on component relations that are represented as arrows, simple arrow for inheritance and arrow with diamond for aggregation. Note that inheritance is also know as `IS A` relation whereas aggregation is a `HAS A` relation. Also, a component that implements content for an editable area is known as content component, whereas a component that has child components is named parent component.
 
-![](https://github.com/js-lib-com/wood/blob/master/doc/src/components-sample.svg)
+![](images/components-sample.svg)
