@@ -1,4 +1,6 @@
-Template document contains one or more editable areas. It is an abstract document that cannot be be used by itself to generate page.
+Template document contains one or more editable elements. It is an abstract document that cannot be be used by itself to generate page.
+
+It is also known as _standalone template_ by contrast with [Inline Template](Inline-Template.md).
 
 `res/template/page/page.htm`
 ```html

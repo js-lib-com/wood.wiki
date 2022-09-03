@@ -2,9 +2,9 @@ It is allowed to aggregate a component that on its turn implements a template, i
 
 ![](images/inline-template-explicit.svg)
 
-Related files content.
+### page.htm
+Page includes the compoenent with standard aggregation syntax `w:compo="component"`, see [Component Aggregation](Component-Aggregation.md).
 
-page.htm
 ```html
 <body xmlns:w="js-lib.com/wood">
 	<h1>Page Title</h1>
@@ -12,7 +12,8 @@ page.htm
 </body>
 ```
 
-component.htm
+### component.htm
+
 ```html
 <section w:template="template#section" xmlns:w="js-lib.com/wood">
 	<h2>Section Title</h2>
@@ -20,7 +21,8 @@ component.htm
 </article>
 ```
 
-template.htm
+### template.htm
+
 ```html
 <article xmlns:w="js-lib.com/wood">
 	<h2>Article Title</h2>
@@ -45,11 +47,13 @@ Page resulted from build.
 ```
 
 ## Inline Syntax
-There is a simplified syntax that uses only two files, aggregating page and the component template. In this case template content is declared inline, into page file.
+There is a simplified syntax that uses only two files: aggregating page and the component template. In this case template content is declared inline, into page file.
 
 ![](images/inline-template.svg)
 
-page.htm
+### page.htm
+Page layout includes template and defines its content inline. Template syntax is the same as stand alone template but it applies to a descendant element, not on document root, see [Template](Template.md). This example template has a single editable element; for multiple editables see [Multiple Editables](#multiple-editables).
+
 ```html
 <body xmlns:w="js-lib.com/wood">
 	<h1>Page Title</h1>
@@ -60,7 +64,9 @@ page.htm
 </body>
 ```
 
-template.htm
+### template.htm
+Inline template file uses the same syntax as stand alone template: it has a root element and one or more editable elements.
+
 ```html
 <article xmlns:w="js-lib.com/wood">
 	<h2>Article Title</h2>
@@ -69,6 +75,7 @@ template.htm
 </article>
 ```
 
+### Built
 Resulting built page is the same as in explicit syntax.
 
 ```html
@@ -85,3 +92,47 @@ Resulting built page is the same as in explicit syntax.
 </body>
 ```
 
+## Multiple Editables
+
+```html
+<body xmlns:w="js-lib.com/wood">
+	<h1>Page Title</h1>
+	<article w:template="template">
+		<section w:content="section1">
+			<h2>Section1 Title</h2>
+			<p>Section1 content...</p>
+		</section>	
+		<section w:content="section2">
+			<h2>Section2 Title</h2>
+			<p>Section2 content...</p>
+		</section>	
+	</article>
+</body>
+```
+
+```html
+<article xmlns:w="js-lib.com/wood">
+	<h2>Article Title</h2>
+	<p>Article description.</p>
+	<section w:editable="section1"></section>
+	<section w:editable="section2"></section>
+</article>
+```
+
+```html
+<body>
+	<h1>Page Title</h1>
+	<article>
+		<h2>Article Title</h2>
+		<p>Article description.</p>
+		<section>
+			<h2>Section1 Title</h2>
+			<p>Section1 content...</p>
+		</section>
+		<section>
+			<h2>Section2 Title</h2>
+			<p>Section2 content...</p>
+		</section>
+	</article>
+</body>
+```
