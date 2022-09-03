@@ -3,7 +3,7 @@ It is allowed to aggregate a component that on its turn implements a template, i
 ![](images/inline-template-explicit.svg)
 
 ### page.htm
-Page includes the compoenent with standard aggregation syntax `w:compo="component"`, see [Component Aggregation](Component-Aggregation.md).
+Page includes the compoenent with standard aggregation syntax `w:compo="component"`, see [Component Aggregation](Component-Aggregation).
 
 ```html
 <body xmlns:w="js-lib.com/wood">
@@ -52,7 +52,7 @@ There is a simplified syntax that uses only two files: aggregating page and the 
 ![](images/inline-template.svg)
 
 ### page.htm
-Page layout includes template and defines its content inline. Template syntax is the same as stand alone template but it applies to a descendant element, not on document root, see [Template](Template.md). This example template has a single editable element; for multiple editables see [Multiple Editables](#multiple-editables).
+Page layout includes template and defines its content inline. Template syntax is the same as stand alone template but it applies to a descendant element, not on document root, see [Template](Template). This example template has a single editable element; for multiple editables see [Multiple Editables](#multiple-editables).
 
 ```html
 <body xmlns:w="js-lib.com/wood">
