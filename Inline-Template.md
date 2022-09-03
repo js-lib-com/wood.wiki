@@ -31,7 +31,7 @@ template.htm
 
 Page resulted from build.
 ```html
-<body xmlns:w="js-lib.com/wood">
+<body>
 	<h1>Page Title</h1>
 	<article>
 		<h2>Article Title</h2>
@@ -44,12 +44,44 @@ Page resulted from build.
 </body>
 ```
 
+## Inline Syntax
+There is a simplified syntax that uses only two files, aggregating page and the component template. In this case template content is declared inline, into page file.
+
 ![](images/inline-template.svg)
 
+page.htm
 ```html
 <body xmlns:w="js-lib.com/wood">
 	<h1>Page Title</h1>
-	<section w:compo="compo/content"></section>
+	<article w:template="template#section">
+		<h2>Section Title</h2>
+		<p>Section content...</p>
+	</article>
+</body>
+```
+
+template.htm
+```html
+<article xmlns:w="js-lib.com/wood">
+	<h2>Article Title</h2>
+	<p>Article description.</p>
+	<section w:editable="section"></section>
+</article>
+```
+
+Resulting built page is the same as in explicit syntax.
+
+```html
+<body>
+	<h1>Page Title</h1>
+	<article>
+		<h2>Article Title</h2>
+		<p>Article description.</p>
+		<section>
+			<h2>Section Title</h2>
+			<p>Section content...</p>
+		</section>
+	</article>
 </body>
 ```
 
