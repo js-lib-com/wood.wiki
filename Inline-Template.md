@@ -1,3 +1,4 @@
+It is allowed to aggregate a component that on its turn implements a template.
 
 ![](images/inline-template-explicit.svg)
 
