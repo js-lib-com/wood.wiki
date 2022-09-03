@@ -1,35 +1,40 @@
-It is allowed to aggregate a component that on its turn implements a template.
+It is allowed to aggregate a component that on its turn implements a template, in which case we have three files: aggregating page where component is included, component itself and component template.
 
 ![](images/inline-template-explicit.svg)
 
+Related files content.
+
+page.htm
 ```html
 <body xmlns:w="js-lib.com/wood">
 	<h1>Page Title</h1>
-	<section w:compo="compo/content"></section>
+	<article w:compo="component"></article>
 </body>
 ```
 
-
+component.htm
 ```html
-<body xmlns:w="js-lib.com/wood">
-	<h1>Page Title</h1>
-	<section w:compo="compo/content"></section>
-</body>
-```
-![](images/inline-template.svg)
-
-```html
-<section xmlns:w="js-lib.com/wood">
+<section w:template="template#section" xmlns:w="js-lib.com/wood">
 	<h2>Section Title</h2>
-	<p w:editable="content"></p>
-</section>
+	<p>Section content...</p>
+</article>
 ```
 
+template.htm
 ```html
 <article xmlns:w="js-lib.com/wood">
 	<h2>Article Title</h2>
-	<section w:template="res/template/section#content">
-		<p>Section content...</p>
-	</section>
+	<p>Article description.</p>
+	<section w:editable="section"></section>
 </article>
 ```
+
+![](images/inline-template.svg)
+
+```html
+<body xmlns:w="js-lib.com/wood">
+	<h1>Page Title</h1>
+	<section w:compo="compo/content"></section>
+</body>
+```
+
