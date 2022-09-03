@@ -29,6 +29,21 @@ template.htm
 </article>
 ```
 
+Page resulted from build.
+```html
+<body xmlns:w="js-lib.com/wood">
+	<h1>Page Title</h1>
+	<article>
+		<h2>Article Title</h2>
+		<p>Article description.</p>
+		<section>
+			<h2>Section Title</h2>
+			<p>Section content...</p>
+		</section>
+	</article>
+</body>
+```
+
 ![](images/inline-template.svg)
 
 ```html
