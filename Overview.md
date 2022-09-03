@@ -22,10 +22,7 @@ The two OOP relations, inheritance and aggregation, supported by WOOD are declar
 
 WOOD builder first aggregates child components tree, in depth-first order, then inject content into editable areas from templates chain, bottom-up. Top template should have `<body>` element.
 
-![](https://github.com/js-lib-com/wood/blob/master/doc/src/components-relations.png)
-
-
-
+![](images/components-relations.svg)
 
 Here is the HTML code for above diagram.
 
