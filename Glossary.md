@@ -51,7 +51,7 @@ Component qualified name is an alias for [component path](#component-path).
 Target file system defines the directories structure for the web site files. It is created by [build process](#build). Different file systems structures are supported but a default implementation exists.
 
 ### Template
-A template [component](#component), for short template, is a [component](#component) whose layout has [editable elements](#editable-element) acting as placeholders. A template is an abstract component and cannot be used for pages [build](#build); it requires a component describing the [editable elements](#editable-element) content.
+A template [component](#component), for short template, is a [component](#component) whose layout has [editable elements](#editable-element) acting as placeholders. A template is an abstract component and cannot be used for pages [build](#build-process); it requires a component describing the [editable elements](#editable-element) content.
 
 ### Template Fragment
 A simplified reference syntax for [templates](#template) with a single [editable element](#editable-element). Canonical template usage requires two operators: `wood:template="template/path"` for template component reference and `wood:content="editable-name"` for editable element name. 
@@ -65,4 +65,4 @@ For templates with a single editable element it is allowed to merge those two op
 A primitive [component](#component) that has only layout file therefore does not require a separated directory. For example a select with options initialized and reused in multiple pages. An widget can be used only for aggregation and uses the same syntax `wood:compo="component/path"`, see [Component Path](#component-path).
 
 ### WOOD
-WOOD stands for __Web Object Oriented Development__ and is a command line [build](#build) tool for user interfaces, based on W3C technologies - HTML and CSS, and plain ECMA Script. Its main goals are fighting complexity via decomposition and improved code reusability.
+WOOD stands for __Web Object Oriented Development__ and is a command line [build](#build-process) tool for user interfaces, based on W3C technologies - HTML and CSS, and plain ECMA Script. Its main goals are fighting complexity via decomposition and improved code reusability.
