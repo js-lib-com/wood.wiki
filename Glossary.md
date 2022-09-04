@@ -1,5 +1,8 @@
 ### Aggregation
 
+### Build Process
+[WOOD](#wood) build process creates web site files from project components - resulting files being standard HTML and related styles, scripts and media files. Build process reads [component](#component) source files and resources from project, consolidates them into pages and write to the [target file system](#target-file-system). 
+
 ### Component
 [WOOD](#wood) component, for short component, is a reusable unit similar to object from [OOP](#oop). Component has visual appearance, properties and behavior described in separated files: mandatory layout (.HTML) file and optional style (.CSS), script (.JS), resources (e.g. media files but not limited to) and descriptor files. 
 
@@ -32,6 +35,9 @@ Object Oriented Programming is a programming paradigm that used objects to model
 
 ### Page
 A component whose layout root is the `<body>` tag or inherits from a template that whose layout root is the `<body>` tag.
+
+### Target File System
+Target file system defines the directories structure for the web site files. It is created by [build process](#build). Different file systems structures are supported but a default implementation exists.
 
 ### Template
 A template component, for short template, is a [component](#component) whose layout has [editable elements](#editable-element) acting as placeholders. A template is an abstract component and cannot be used for pages build; it requires a component describing the editable elements content.
