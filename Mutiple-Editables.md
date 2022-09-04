@@ -3,20 +3,20 @@ Multiple editables...
 ![](images/multiple-editables.svg)
 
 ```html
-<body xmlns:w="js-lib.com/wood">
+<body xmlns:wood="js-lib.com/wood">
 	<h1>Page Title</h1>
-	<section w:editable="section"></section>
-	<div class="dialog" w:editable="dialog"></div>
+	<section wood:editable="section"></section>
+	<div class="dialog" wood:editable="dialog"></div>
 </body>
 ```
 
 ```html
-<embed w:template="res/template/page" xmlns:w="js-lib.com/wood">
-    <section w:content="section">
+<embed wood:template="res/template/page" xmlns:wood="js-lib.com/wood">
+    <section wood:content="section">
 	    <h2>Section Title</h2>
 	    <p>Section content...</p>
     </section>
-    <div w:content="dialog">
+    <div wood:content="dialog">
 	    <div class="close"></div>
 	    <form>
 		    <input type="text" name="user-name" />
