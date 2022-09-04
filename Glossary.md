@@ -6,9 +6,11 @@
 All component files are stored in a single directory; by convention directory name is the component name. If component has only layout file there is no need for separated directory and such simplified component is known as [widget](#widget).
 
 ### Component Path
-[Component](#component) directory path relative to [WOOD](#wood) project root, also known as component qualified name. It always uses forward slash as path separator and is always relative. For [widget](#widget), component path is the layout file path but using file base name, that is, not extension.
+[Component](#component) directory path relative to [WOOD](#wood) project root, also known as component qualified name or template path if used in conjecture with a [template](#template) component. 
 
-Component path is used by [WOOD](#wood) operators to reference components, e.g. `wood:compo="component/path"` or `wood:template="component/path"`.
+It always uses forward slash as path separator and is always relative. For [widget](#widget), component path is the layout file path but using file base name, that is, not extension.
+
+Component path is used by [WOOD](#wood) operators to reference components, e.g. `wood:compo="component/path"` or `wood:template="template/path"`.
 
 ### Content Component
 A specialized [component](#component) that define content for editable elements from a template. A content component extends or realizes the template. Without content component template is abstract and cannot be used for [page](#page) generation.
