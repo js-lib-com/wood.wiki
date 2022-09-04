@@ -27,8 +27,10 @@ Layout file root element from a [content component](#content-component). It decl
 This root element has the tag `embed`, from which it borrows the name. Its only purpose is to declare template reference and is not included into generated page. Also all attributes declared into `embed` element are discarded.
 
 ### Editable Element
+An element from a [template](#template) marked with operator `wood:editable="editable-name"`. It is a placeholder and should be empty. Template layout supports multiple editable elements but their name should be unique on template scope.
 
 ### Inheritance
+Is a concept borrowed from [OOP](#oop). We can say that a [content component](#content-component) _inherits_ layout elements declared on [template](#template).
 
 ### Inline Template
 A template used inside a component with content declared inline. It is a simplified syntax replacing an aggregation and an inheritance.
