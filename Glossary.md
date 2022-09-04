@@ -48,7 +48,7 @@ A [component](#component) whose layout root is the `<body>` tag or inherits from
 Component qualified name is an alias for [component path](#component-path).
 
 ### Target File System
-Target file system defines the directories structure for the web site files. It is created by [build process](#build). Different file systems structures are supported but a default implementation exists.
+Target file system defines the directories structure for the web site files. It is created by [build process](#build-process). Different file systems structures are supported but a default implementation exists.
 
 ### Template
 A template [component](#component), for short template, is a [component](#component) whose layout has [editable elements](#editable-element) acting as placeholders. A template is an abstract component and cannot be used for pages [build](#build-process); it requires a component describing the [editable elements](#editable-element) content.
