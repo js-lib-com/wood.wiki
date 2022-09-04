@@ -6,6 +6,8 @@ A component defining content for editable elements from a template. A content co
 
 ### Content Container
 
+### Editable Element
+
 ### Inline Template
 A template used inside a component with content declared inline. It is a simplified syntax replacing an aggregation and an inheritance.
 
