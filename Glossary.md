@@ -33,7 +33,7 @@ An element from a [template](#template) marked with operator `wood:editable="edi
 Is a concept borrowed from [OOP](#oop). We can say that a [content component](#content-component) _inherits_ layout elements declared on [template](#template).
 
 ### Inline Template
-A template used inside a component with content declared inline. It is a simplified syntax replacing an aggregation and an inheritance.
+A [template](#template) used inside a [component](#component) with content declared inline. It is a simplified syntax replacing an aggregation and an inheritance. See [Inline Template](Inline-Template).
 
 ### Layout
 User interface structure, especially graphical elements dimensions and positions. WOOD uses HTML to describe layout. Layout file is mandatory for all [WOOD](#wood) components.
