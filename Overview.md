@@ -10,6 +10,7 @@ There is no formal limitation on templates inheritance hierarchy. A template can
 
 Components can be exported and imported to / from another projects and can be distributed in libraries. Moving components around is  just a mater of copying the component directory.
 
+## Build
 WOOD builder creates site files from project components - resulting files being standard HTML and related styles, scripts and media files. Build process reads component source files and resources from project, consolidates them into pages and write to the target file system. Target file system defines the directories structure for the site files. Different file systems structures are supported but a default implementation exists.
 
 ![](images/build-concept.svg)
