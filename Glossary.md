@@ -38,7 +38,7 @@ A template component, for short template, is a [component](#component) whose lay
 A simplified syntax for templates with a single editable element. Canonical template usage requires two operators: `wood:template="template/path"` for template component reference and `wood:content="editable-name"` for editable element name. For templates with a single editable element it is allowed to merge those two operators in a single one using URL fragment notation, hence the name, e.g. `wood:template="template/path#editable-name"`.
 
 ### Widget
-A primitive [component](#component) that has only layout file therefore does not require a separated directory. For example a select with options initialized and reused in multiple pages. An widget can be used only for aggregation and uses the same syntax `wood:compo="compo/path"`.
+A primitive [component](#component) that has only layout file therefore does not require a separated directory. For example a select with options initialized and reused in multiple pages. An widget can be used only for aggregation and uses the same syntax `wood:compo="component/path"`, see [Component Path](#component-path).
 
 ### WOOD
 WOOD stands for __Web Object Oriented Development__ and is a command line build tool for user interfaces, based on W3C technologies - HTML and CSS, and plain ECMA Script. Its main goals are fighting complexity via decomposition and improved code reusability.
