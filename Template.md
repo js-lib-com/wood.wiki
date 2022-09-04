@@ -43,14 +43,14 @@ And here is the resulting page:
 	<section>
 		<h2>Section Title</h2>
 		<p>Section content...</p>
-		<div class="dialog">
-			<div class="close"></div>
-			<form>
-				<input type="text" name="user-name" />
-				<input type="password" name="password" />
-			</form>	
-			<button>Save</button>
-		</div>
 	</section>
+	<div class="dialog">
+		<div class="close"></div>
+		<form>
+			<input type="text" name="user-name" />
+			<input type="password" name="password" />
+		</form>	
+		<button>Save</button>
+	</div>
 </body>
 ```
