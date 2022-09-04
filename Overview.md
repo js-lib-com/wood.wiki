@@ -22,6 +22,7 @@ WOOD builder first aggregates child components tree, in depth-first order, then 
 
 ![](images/components-relations.svg)
 
+## Code Sample
 Here is the HTML code for above diagram.
 
 `res/template/page/page.htm`
@@ -76,8 +77,7 @@ And here is the resulting page:
 </body>
 ```
 
-
-
+## Conclusion
 To sum-up, WOOD tools uses major object oriented features as follow:
 
 | OOP | WOOD |
