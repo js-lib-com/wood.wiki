@@ -10,7 +10,7 @@ An [WOOD](#wood) [component](#component) can include child components in a tree 
 All component files are stored in a single directory; by convention directory name is the component name. If component has only layout file there is no need for separated directory and such simplified component is known as [widget](#widget).
 
 ### Component Path
-[Component](#component) directory path relative to [WOOD](#wood) project root, also known as component [qualified name](#qualified-name). It is usually called template path if referring a [template](#template) component. 
+[Component](#component) directory path relative to [WOOD](#wood) project root, also known as component [qualified name](#qualified-name). It is usually called [template path](#template-path) if referring a [template](#template) component. 
 
 It always uses forward slash as path separator and is always relative. For [widget](#widget), component path is the layout file path but using file base name, that is, not extension.
 
@@ -50,6 +50,9 @@ A template component, for short template, is a [component](#component) whose lay
 A simplified reference syntax for templates with a single [editable element](#editable-element). Canonical template usage requires two operators: `wood:template="template/path"` for template component reference and `wood:content="editable-name"` for editable element name. 
 
 For templates with a single editable element it is allowed to merge those two operators in a single one using URL fragment notation, hence the name, e.g. `wood:template="template/path#editable-name"`. See [template fragment description](Template-Fragment)
+
+### Template Path
+[Component path](#component-path) when referring to a [template](#template) component.
 
 ### Widget
 A primitive [component](#component) that has only layout file therefore does not require a separated directory. For example a select with options initialized and reused in multiple pages. An widget can be used only for aggregation and uses the same syntax `wood:compo="component/path"`, see [Component Path](#component-path).
