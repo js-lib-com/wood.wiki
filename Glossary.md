@@ -1,7 +1,7 @@
 ### Aggregation
 
 ### Component
-A reusable ... . A component should have at least layout (.HTML) file and optional style (.CSS), script (.JS), resources and descriptor files.
+WOOD component, for short component, is a reusable ... . A component should have at least layout (.HTML) file and optional style (.CSS), script (.JS), resources and descriptor files.
 
 ### Component Path
 
@@ -18,7 +18,7 @@ A component defining content for editable elements from a template. A content co
 A template used inside a component with content declared inline. It is a simplified syntax replacing an aggregation and an inheritance.
 
 ### Layout
-User interface structure, especially graphical elements dimensions and positions. WOOD uses HTML to describe layout.
+User interface structure, especially graphical elements dimensions and positions. WOOD uses HTML to describe layout. Layout file is mandatory for all WOOD components.
 
 ### OOP
 Object Oriented Programming is a programming paradigm...
