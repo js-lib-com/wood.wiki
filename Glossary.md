@@ -19,6 +19,8 @@ Component path is used by [WOOD](#wood) operators to reference components, e.g. 
 ### Content Component
 A specialized [component](#component) that define content for [editable elements](#editable-element) from a [template](#template). A content component extends or realizes the template. Without content component template is abstract and cannot be used for [page](#page) generation.
 
+Root element from content component layout is named [content embed](#content-embed).
+
 ### Content Embed
 Layout file root element from a [content component](#content-component). It declares the reference to [template](#template) using operator `wood:template="template/path"` and contains content child elements for template [editables](#editable-element). Child content element has a reference to editable element declared with operator `wood:content="editable-name"`.
 
