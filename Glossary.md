@@ -6,12 +6,12 @@
 All component files are stored in a single directory; by convention directory name is the component name. If component has only layout file there is no need for separated directory and such simplified component is known as [widget](#widget).
 
 ### Component Path
-Component directory path relative to WOOD project root, also known as component qualified name. It always uses forward slash as path separator and is always relative. For widgets component path is the layout file path but using file base name, that is, not extension.
+Component directory path relative to [WOOD](#wood) project root, also known as component qualified name. It always uses forward slash as path separator and is always relative. For widgets component path is the layout file path but using file base name, that is, not extension.
 
-Component path is used by WOOD operators to reference components, e.g. `wood:compo="component/path"` or `wood:template="component/path"`.
+Component path is used by [WOOD](#wood) operators to reference components, e.g. `wood:compo="component/path"` or `wood:template="component/path"`.
 
 ### Content Component
-A component defining content for editable elements from a template. A content component extends or realizes the template. Without content component template is abstract and cannot be used for page generation.
+A specialized [component](#component) that define content for editable elements from a template. A content component extends or realizes the template. Without content component template is abstract and cannot be used for [page](#page) generation.
 
 ### Content Container
 
@@ -23,22 +23,22 @@ A component defining content for editable elements from a template. A content co
 A template used inside a component with content declared inline. It is a simplified syntax replacing an aggregation and an inheritance.
 
 ### Layout
-User interface structure, especially graphical elements dimensions and positions. WOOD uses HTML to describe layout. Layout file is mandatory for all WOOD components.
+User interface structure, especially graphical elements dimensions and positions. WOOD uses HTML to describe layout. Layout file is mandatory for all [WOOD](#wood) components.
 
 ### OOP
-Object Oriented Programming is a programming paradigm that used objects to model reality. An object has properties and behavior. Similarly, a WOOD component has properties, appearance and behavior tied together in a reusable unit.
+Object Oriented Programming is a programming paradigm that used objects to model reality. An object has properties and behavior. Similarly, a [WOOD](#wood) component has properties, appearance and behavior tied together in a reusable unit.
 
 ### Page
 A component whose layout root is the `<body>` tag or inherits from a template that whose layout root is the `<body>` tag.
 
 ### Template
-A template component, for short template, is a component whose layout has editable elements acting as placeholders. A template is an abstract component and cannot be used for pages build; it requires a component describing the editable elements content.
+A template component, for short template, is a [component](#component) whose layout has editable elements acting as placeholders. A template is an abstract component and cannot be used for pages build; it requires a component describing the editable elements content.
 
 ### Template Fragment
 A simplified syntax for templates with a single editable element. Canonical template usage requires two operators: `wood:template="template/path"` for template component reference and `wood:content="editable-name"` for editable element name. For templates with a single editable element it is allowed to merge those two operators in a single one using URL fragment notation, hence the name, e.g. `wood:template="template/path#editable-name"`.
 
 ### Widget
-A primitive component that has only layout file therefore does not require a separated directory. For example a select with options initialized and reused in multiple pages. An widget can be used only for aggregation and uses the same syntax `wood:compo="compo/path"`.
+A primitive [component](#component) that has only layout file therefore does not require a separated directory. For example a select with options initialized and reused in multiple pages. An widget can be used only for aggregation and uses the same syntax `wood:compo="compo/path"`.
 
 ### WOOD
 WOOD stands for __Web Object Oriented Development__ and is a command line build tool for user interfaces, based on W3C technologies - HTML and CSS, and plain ECMA Script. Its main goals are fighting complexity via decomposition and improved code reusability.
