@@ -6,7 +6,7 @@
 All component files are stored in a single directory; by convention directory name is the component name. If component has only layout file there is no need for separated directory and such simplified component is known as [widget](#widget).
 
 ### Component Path
-[Component](#component) directory path relative to [WOOD](#wood) project root, also known as component qualified name or template path if used in conjecture with a [template](#template) component. 
+[Component](#component) directory path relative to [WOOD](#wood) project root, also known as component qualified name or template path if referring a [template](#template) component. 
 
 It always uses forward slash as path separator and is always relative. For [widget](#widget), component path is the layout file path but using file base name, that is, not extension.
 
