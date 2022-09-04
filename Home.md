@@ -93,3 +93,6 @@ Below is a more complex example. It is a contrived example but helps in getting 
 It focuses on component relations that are represented as arrows, simple arrow for inheritance and arrow with diamond for aggregation. Note that inheritance is also know as `IS A` relation whereas aggregation is a `HAS A` relation. Also, a component that implements content for an editable area is known as content component, whereas a component that has child components is named parent component.
 
 ![](images/components-sample.svg)
+
+---
+Last updated 5/9/2022.
