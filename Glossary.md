@@ -6,6 +6,7 @@ WOOD component, for short component, is a reusable unit similar to object from O
 All component files are stored in a single directory; by convention directory name is the component name. If component has only layout file there is no need for separated directory and such simplified component is known as widget.
 
 ### Component Path
+Component directory path relative to WOOD project root. It always uses forward slash as path separator and is also known as component qualified name. Component path is used by WOOD operators used to reference components, e.g. `wood:compo="component/path"` or `wood:template="component/path"`.
 
 ### Content Component
 A component defining content for editable elements from a template. A content component extends or realizes the template. Without content component template is abstract and cannot be used for page generation.
@@ -35,7 +36,7 @@ A template component, for short template, is a component whose layout has editab
 A simplified syntax for templates with a single editable element. Canonical template usage requires two operators: `wood:template="template/path"` for template component reference and `wood:content="editable-name"` for editable element name. For templates with a single editable element it is allowed to merge those two operators in a single one using URL fragment notation, hence the name, e.g. `wood:template="template/path#editable-name"`.
 
 ### Widget
-A primitive component that has only layout file therefore does not require a separated directory. For example a select with options initialed and reused in multiple pages. An widget can be used only for aggregation and uses the same syntax `wood:compo="compo/path"`.
+A primitive component that has only layout file therefore does not require a separated directory. For example a select with options initialized and reused in multiple pages. An widget can be used only for aggregation and uses the same syntax `wood:compo="compo/path"`.
 
 ### WOOD
 WOOD stands for __Web Object Oriented Development__ and is a command line build tool for user interfaces, based on W3C technologies - HTML and CSS, and plain ECMA Script. Its main goals are fighting complexity via decomposition and improved code reusability.
