@@ -42,7 +42,7 @@ User interface structure, especially graphical elements dimensions and positions
 Object Oriented Programming is a programming paradigm that uses objects to model reality. An object has properties and behavior. Similarly, a [WOOD](#wood) [component](#component) has properties, appearance and behavior tied together in a reusable unit.
 
 ### Page
-A component whose layout root is the `<body>` tag or inherits from a template that whose layout root is the `<body>` tag.
+A [component](#component) whose layout root is the `<body>` tag or inherits from a [template](#template) that whose layout root is the `<body>` tag.
 
 ### Qualified Name
 Component qualified name is an alias for [component path](#component-path).
