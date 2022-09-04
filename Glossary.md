@@ -21,7 +21,7 @@ A template used inside a component with content declared inline. It is a simplif
 User interface structure, especially graphical elements dimensions and positions. WOOD uses HTML to describe layout. Layout file is mandatory for all WOOD components.
 
 ### OOP
-Object Oriented Programming is a programming paradigm...
+Object Oriented Programming is a programming paradigm that used objects to model reality. An object has properties and behavior. Similarly, a WOOD component has properties, appearance and behavior tied together in a reusable unit.
 
 ### Page
 A component whose layout root is the `<body>` tag or inherits from a template that whose layout root is the `<body>` tag.
