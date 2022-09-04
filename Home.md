@@ -78,7 +78,7 @@ And here is the resulting page:
 ```
 
 ## Conclusion
-To sum-up, WOOD tools uses major object oriented features as follow:
+To sum-up, WOOD tools uses major object oriented features:
 
 | OOP | WOOD |
 |-------------------------------------|-----------------------------|
