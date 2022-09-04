@@ -36,7 +36,7 @@ Is a concept borrowed from [OOP](#oop). We can say that a [content component](#c
 A [template](#template) used inside a [component](#component) with content declared inline. It is a simplified syntax replacing an aggregation and an inheritance. See [Inline Template](Inline-Template).
 
 ### Layout
-User interface structure, especially graphical elements dimensions and positions. WOOD uses HTML to describe layout. Layout file is mandatory for all [WOOD](#wood) components.
+User interface structure, especially graphical elements dimensions and positions. WOOD uses HTML to describe layout. Layout file is mandatory for all [WOOD](#wood) [components](#component).
 
 ### OOP
 Object Oriented Programming is a programming paradigm that used objects to model reality. An object has properties and behavior. Similarly, a [WOOD](#wood) component has properties, appearance and behavior tied together in a reusable unit.
