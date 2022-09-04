@@ -1,6 +1,8 @@
 ### Component
 A reusable ... . A component should have at least layout (.HTML) file and optional style (.CSS), script (.JS), resources and descriptor files.
 
+### Component Path
+
 ### Content Component
 A component defining content for editable elements from a template. A content component extends or realizes the template. Without content component template is abstract and cannot be used for page generation.
 
@@ -15,7 +17,7 @@ A template used inside a component with content declared inline. It is a simplif
 A template component, for short template, is a component whose layout has editable elements acting as placeholders. A template is an abstract component and cannot be used for pages build; it requires a component describing the editable elements content.
 
 ### Template Fragment
-A simplified syntax for templates with a single editable element. Canonical template usage requires two operators: `wood:template="template-path"` for template component reference and `wood:content="editable-name"` for editable element name. For templates with a single editable element it is allowed to merge those two operators in a single one using URL fragment notation, hence the name, e.g. `wood:template="template-path#editable-name"`.
+A simplified syntax for templates with a single editable element. Canonical template usage requires two operators: `wood:template="template/path"` for template component reference and `wood:content="editable-name"` for editable element name. For templates with a single editable element it is allowed to merge those two operators in a single one using URL fragment notation, hence the name, e.g. `wood:template="template/path#editable-name"`.
 
 ### Widget
-A primitive component that has only layout file therefore does not require a separated directory. For example a select with options initialed and reused in multiple pages.
+A primitive component that has only layout file therefore does not require a separated directory. For example a select with options initialed and reused in multiple pages. An widget can be used only for aggregation and uses the same syntax `wood:compo="compo/path"`.
