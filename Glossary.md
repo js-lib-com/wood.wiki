@@ -10,7 +10,7 @@ An [WOOD](#wood) [component](#component) can include child components in a tree 
 All component files are stored in a single directory; by convention directory name is the component name. If component has only layout file there is no need for separated directory and such simplified component is known as [widget](#widget).
 
 ### Component Path
-[Component](#component) directory path relative to [WOOD](#wood) project root, also known as component qualified name. It is usually called template path if referring a [template](#template) component. 
+[Component](#component) directory path relative to [WOOD](#wood) project root, also known as component [qualified name](#qualified-name). It is usually called template path if referring a [template](#template) component. 
 
 It always uses forward slash as path separator and is always relative. For [widget](#widget), component path is the layout file path but using file base name, that is, not extension.
 
@@ -36,6 +36,9 @@ Object Oriented Programming is a programming paradigm that used objects to model
 
 ### Page
 A component whose layout root is the `<body>` tag or inherits from a template that whose layout root is the `<body>` tag.
+
+### Qualified Name
+Component qualified name is an alias for [component path](#component-path).
 
 ### Target File System
 Target file system defines the directories structure for the web site files. It is created by [build process](#build). Different file systems structures are supported but a default implementation exists.
