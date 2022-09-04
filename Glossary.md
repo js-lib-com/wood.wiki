@@ -4,6 +4,8 @@ A reusable ... . A component should have at least layout (.HTML) file and option
 ### Content Component
 A component defining content for editable elements from a template. A content component extends or realizes the template. Without content component template is abstract and cannot be used for page generation.
 
+### Content Container
+
 ### Inline Template
 A template used inside a component with content declared inline. It is a simplified syntax replacing an aggregation and an inheritance.
 
