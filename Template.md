@@ -1,4 +1,7 @@
-Multiple editables...
+Template file contains a XML document with one or more editable elements. It is an abstract document that cannot be be used by itself to generate page.
+
+It is also known as _standalone template_ by contrast with [Inline Template](Inline-Template.md).
+
 
 ![](images/multiple-editables.svg)
 
