@@ -34,7 +34,7 @@ Object Oriented Programming is a programming paradigm that used objects to model
 A component whose layout root is the `<body>` tag or inherits from a template that whose layout root is the `<body>` tag.
 
 ### Template
-A template component, for short template, is a [component](#component) whose layout has editable elements acting as placeholders. A template is an abstract component and cannot be used for pages build; it requires a component describing the editable elements content.
+A template component, for short template, is a [component](#component) whose layout has [editable elements](#editable-element) acting as placeholders. A template is an abstract component and cannot be used for pages build; it requires a component describing the editable elements content.
 
 ### Template Fragment
 A simplified syntax for templates with a single editable element. Canonical template usage requires two operators: `wood:template="template/path"` for template component reference and `wood:content="editable-name"` for editable element name. For templates with a single editable element it is allowed to merge those two operators in a single one using URL fragment notation, hence the name, e.g. `wood:template="template/path#editable-name"`.
