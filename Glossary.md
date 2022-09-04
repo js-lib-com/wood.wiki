@@ -2,7 +2,7 @@
 An [WOOD](#wood) [component](#component) can include child components in a tree hierarchy of not limited complexity. Components are referenced by their [component path](#component-path) using WOOD operator `wood:compo="component/path"`.
 
 ### Build Process
-[WOOD](#wood) build process creates web site files from project components - resulting files being standard HTML and related styles, scripts and media files. Build process reads [component](#component) source files and resources from project, consolidates them into pages and write to the [target file system](#target-file-system). Takes care to include style and script files into proper order on generated page header.
+[WOOD](#wood) build process creates web site files from project components - resulting files being standard HTML and related styles, scripts and media files. Build process reads [component](#component) source files and resources from project, consolidates them into pages and write to the [target file system](#target-file-system). Takes care to include style and script files into the proper order on generated page header.
 
 ### Component
 [WOOD](#wood) component, for short component, is a reusable unit similar to object from [OOP](#oop). Component has visual appearance, properties and behavior described in separated files: mandatory layout (.HTML) file and optional style (.CSS), script (.JS), resources (e.g. media files but not limited to) and descriptor files. 
