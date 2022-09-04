@@ -6,7 +6,7 @@ WOOD component, for short component, is a reusable unit similar to object from O
 All component files are stored in a single directory; by convention directory name is the component name. If component has only layout file there is no need for separated directory and such simplified component is known as widget.
 
 ### Component Path
-Component directory path relative to WOOD project root. It always uses forward slash as path separator and is also known as component qualified name. Component path is used by WOOD operators used to reference components, e.g. `wood:compo="component/path"` or `wood:template="component/path"`.
+Component directory path relative to WOOD project root, also known as component qualified name. It always uses forward slash as path separator and is always relative. Component path is used by WOOD operators used to reference components, e.g. `wood:compo="component/path"` or `wood:template="component/path"`.
 
 ### Content Component
 A component defining content for editable elements from a template. A content component extends or realizes the template. Without content component template is abstract and cannot be used for page generation.
