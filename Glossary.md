@@ -51,7 +51,7 @@ Component qualified name is an alias for [component path](#component-path).
 Target file system defines the directories structure for the web site files. It is created by [build process](#build). Different file systems structures are supported but a default implementation exists.
 
 ### Template
-A template component, for short template, is a [component](#component) whose layout has [editable elements](#editable-element) acting as placeholders. A template is an abstract component and cannot be used for pages build; it requires a component describing the editable elements content.
+A template [component](#component), for short template, is a [component](#component) whose layout has [editable elements](#editable-element) acting as placeholders. A template is an abstract component and cannot be used for pages build; it requires a component describing the editable elements content.
 
 ### Template Fragment
 A simplified reference syntax for templates with a single [editable element](#editable-element). Canonical template usage requires two operators: `wood:template="template/path"` for template component reference and `wood:content="editable-name"` for editable element name. 
