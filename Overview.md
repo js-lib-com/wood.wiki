@@ -1,4 +1,4 @@
-WOOD stands for **Web Object Oriented Development** and is a command line build tool for web user interfaces, based on W3C technologies - HTML and CSS, and plain ECMA Script. Its main goals are fighting complexity via decomposition and improved code reusability.
+WOOD stands for **Web Object Oriented Development** and is a command line build tool for user interfaces, based on W3C technologies - HTML and CSS, and plain ECMA Script. Its main goals are fighting complexity via decomposition and improved code reusability.
 
 It is based on HTML components, linked in structures of  arbitrary complexity by only 5 operators. Operators are declared using well known HTML attributes syntax. There is no programing language mixed in the HTML components using some fancy syntax - just pure HTML. Final HTML pages are created by build tool at development phase, __not on runtime__.
 
