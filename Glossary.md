@@ -1,42 +1,68 @@
 ### Aggregation
+An [WOOD](#wood) [component](#component) can include child components in a tree hierarchy of not limited complexity. Child components are referenced by their [component path](#component-path) using WOOD operator `wood:compo="component/path"`.
+
+### Build Process
+[WOOD](#wood) build process creates web site files from project components - resulting files being standard HTML and related styles, scripts and media files. Build process reads [component](#component) source files and resources from project, consolidates them into pages and write to the [target file system](#target-file-system). Takes care to include style and script files into the proper order on generated page header.
 
 ### Component
-WOOD component, for short component, is a reusable unit similar to object from OOP. Component has visual appearance, properties and behavior described in separated files: mandatory layout (.HTML) file and optional style (.CSS), script (.JS), resources (e.g. media files but not limited to) and descriptor files. 
+[WOOD](#wood) component, for short component, is a reusable unit similar to object from [OOP](#oop). Component has visual appearance, properties and behavior described in separated files: mandatory layout (.HTML) file and optional style (.CSS), script (.JS), resources (e.g. media files but not limited to) and descriptor files. 
 
-All component files are stored in a single directory; by convention directory name is the component name. If component has only layout file there is no need for separated directory and such simplified component is known as widget.
+All component files are stored in a single directory; by convention directory name is the component name. If component has only layout file there is no need for separated directory and such simplified component is known as [widget](#widget).
 
 ### Component Path
-Component directory path relative to WOOD project root, also known as component qualified name. It always uses forward slash as path separator and is always relative. Component path is used by WOOD operators used to reference components, e.g. `wood:compo="component/path"` or `wood:template="component/path"`.
+[Component](#component) directory path relative to [WOOD](#wood) project root, also known as component [qualified name](#qualified-name). It is usually called [template path](#template-path) if referring a [template](#template) component. 
+
+It always uses forward slash as path separator and is always relative. For [widget](#widget), component path is the layout file path but using file base name, that is, not extension.
+
+Component path is used by [WOOD](#wood) operators to reference components, e.g. `wood:compo="component/path"` or `wood:template="template/path"`.
 
 ### Content Component
-A component defining content for editable elements from a template. A content component extends or realizes the template. Without content component template is abstract and cannot be used for page generation.
+A specialized [component](#component) that define content for [editable elements](#editable-element) from a [template](#template). A content component extends or realizes the template. Without content component template is abstract and cannot be used for [page](#page) generation.
 
-### Content Container
+Root element from content component layout is named [content embed](#content-embed).
+
+### Content Embed
+Layout file root element from a [content component](#content-component). It declares the reference to [template](#template) using operator `wood:template="template/path"` and contains content child elements for template [editables](#editable-element). Child content element has a reference to editable element declared with operator `wood:content="editable-name"`.
+
+This root element has the tag `embed`, from which it borrows the name. Its only purpose is to declare template reference and is not included into generated page. Also all attributes declared into `embed` element are discarded.
 
 ### Editable Element
+An element from a [template](#template) marked with operator `wood:editable="editable-name"`. It is a placeholder and should be empty. Template layout supports multiple editable elements but their name should be unique on template scope.
 
 ### Inheritance
+Is a concept borrowed from [OOP](#oop). We can say that a [content component](#content-component) _inherits_ layout elements declared on [template](#template).
 
 ### Inline Template
-A template used inside a component with content declared inline. It is a simplified syntax replacing an aggregation and an inheritance.
+A [template](#template) used inside a [component](#component) with content declared inline. It is a simplified syntax replacing an aggregation and an inheritance. See [Inline Template](Inline-Template).
 
 ### Layout
-User interface structure, especially graphical elements dimensions and positions. WOOD uses HTML to describe layout. Layout file is mandatory for all WOOD components.
+User interface structure, especially graphical elements dimensions and positions. WOOD uses HTML to describe layout. Layout file is mandatory for all [WOOD](#wood) [components](#component).
 
 ### OOP
-Object Oriented Programming is a programming paradigm that used objects to model reality. An object has properties and behavior. Similarly, a WOOD component has properties, appearance and behavior tied together in a reusable unit.
+Object Oriented Programming is a programming paradigm that uses objects to model reality. An object has properties and behavior. Similarly, a [WOOD](#wood) [component](#component) has properties, appearance and behavior tied together in a reusable unit.
 
 ### Page
-A component whose layout root is the `<body>` tag or inherits from a template that whose layout root is the `<body>` tag.
+A [component](#component) whose layout root is the `<body>` tag or inherits from a [template](#template) that whose layout root is the `<body>` tag.
+
+### Qualified Name
+Component qualified name is an alias for [component path](#component-path).
+
+### Target File System
+Target file system defines the directories structure for the web site files. It is created by [build process](#build-process). Different file systems structures are supported but a default implementation exists.
 
 ### Template
-A template component, for short template, is a component whose layout has editable elements acting as placeholders. A template is an abstract component and cannot be used for pages build; it requires a component describing the editable elements content.
+A template [component](#component), for short template, is a [component](#component) whose layout has [editable elements](#editable-element) acting as placeholders. A template is an abstract component and cannot be used for pages [build](#build-process); it requires a component describing the [editable elements](#editable-element) content.
 
 ### Template Fragment
-A simplified syntax for templates with a single editable element. Canonical template usage requires two operators: `wood:template="template/path"` for template component reference and `wood:content="editable-name"` for editable element name. For templates with a single editable element it is allowed to merge those two operators in a single one using URL fragment notation, hence the name, e.g. `wood:template="template/path#editable-name"`.
+A simplified reference syntax for [templates](#template) with a single [editable element](#editable-element). Canonical template usage requires two operators: `wood:template="template/path"` for template component reference and `wood:content="editable-name"` for editable element name. 
+
+For templates with a single editable element it is allowed to merge those two operators in a single one using URL fragment notation, hence the name, e.g. `wood:template="template/path#editable-name"`. See [template fragment description](Template-Fragment)
+
+### Template Path
+[Component path](#component-path) when referring to a [template](#template) component.
 
 ### Widget
-A primitive component that has only layout file therefore does not require a separated directory. For example a select with options initialized and reused in multiple pages. An widget can be used only for aggregation and uses the same syntax `wood:compo="compo/path"`.
+A primitive [component](#component) that has only layout file therefore does not require a separated directory. For example a select with options initialized and reused in multiple pages. An widget can be used only for aggregation and uses the same syntax `wood:compo="component/path"`, see [Component Path](#component-path).
 
 ### WOOD
-WOOD stands for __Web Object Oriented Development__ and is a command line build tool for user interfaces, based on W3C technologies - HTML and CSS, and plain ECMA Script. Its main goals are fighting complexity via decomposition and improved code reusability.
+WOOD stands for __Web Object Oriented Development__ and is a command line [build](#build-process) tool for user interfaces, based on W3C technologies - HTML and CSS, and plain ECMA Script. Its main goals are fighting complexity via decomposition and improved code reusability.
