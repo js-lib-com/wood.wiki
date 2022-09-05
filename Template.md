@@ -1,6 +1,8 @@
 Template component, for short template, is the WOOD equivalent for OOP inheritance. It allows a component to inherit layout; for example, a template for site pages may have navigation bar and footer that are inherited by all pages.
 
-Template contains one or more editable elements. In OOP sense, it is an abstract component that cannot be be used by itself to generate page. Content is embedded into template editables. 
+Template contains one or more editable elements that act as placeholders. Editable element has a name, unique per template and has no content. 
+
+In OOP sense, template is an abstract component and cannot be be used by itself to generate page. Template needs content for his editable elements; this content is provided by external components. 
 
 ![](images/template-concept.svg)
 
