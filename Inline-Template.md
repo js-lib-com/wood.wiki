@@ -2,7 +2,7 @@ It is allowed to aggregate a component that on its turn implements a template, i
 
 ![](images/inline-template-explicit.svg)
 
-Page includes the content component with standard aggregation syntax `w:compo="component"`, see [Aggregation](Aggregation).
+Page includes the content component with standard aggregation syntax `wood:compo="component"`, see [Aggregation](Aggregation).
 page.htm
 ```html
 <body xmlns:wood="js-lib.com/wood">
