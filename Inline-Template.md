@@ -130,3 +130,6 @@ Resulting layout will include both editable elements.
 	</article>
 </body>
 ```
+
+---
+Last updated 6/9/2022.
