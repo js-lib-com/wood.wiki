@@ -6,7 +6,7 @@ In OOP sense, template is an abstract component and cannot be be used by itself 
 
 ![](images/template-concept.svg)
 
-Build tool gets the component path for content component and loads defined template; for that content component define a reference to parent template. Then build tool copies content to template editable identified by name. Resulting file contains both template inherited layout and injected editable content.
+Build tool gets the component path for content component and loads defined template; for that content component define a reference to parent template. Then build tool copy content to template editable identified by name. Resulting file contains both template inherited layout and injected editable content.
 
 ## Template Anatomy
 Template is a component and has the same files set on its own directory. The only particularity is that template layout file has editable elements.
@@ -20,7 +20,7 @@ Content elements are wrapped in layout root element with `embed` tag that declar
 ![](images/multiple-editables.svg)
 
 Build tool gets the component path for content component and loads defined template; remember that content components has a reference to parent template.
-Then build tool copies content to template editable identified by name and takes care to merge attributes from content and editable elements. If an attribute is present on both, content element takes precedence. 
+Then build tool copy content to template editable identified by name and takes care to merge attributes from content and editable elements. If an attribute is present on both, content element takes precedence. 
 
 Beside merging layout files build tool also copy scripts, styles and resources to site file system, for both template and content component.
 
