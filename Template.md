@@ -19,9 +19,10 @@ Content elements are wrapped in layout root element with `embed` tag that declar
 
 ![](images/multiple-editables.svg)
 
-Build tool gets the component path for content component and loads defined template; for that content component define a reference to parent template via `wood:template="template/path"` operator.
+Build tool gets the component path for content component and loads defined template; remember that content components has a reference to parent template.
+Then build tool copies content to template editable identified by name and takes care to merge attributes from content and editable elements. If an attribute is present on both, content element takes precedence. 
 
-Then build tool copies content to template editable identified by name; content element defines the editable name using `wood:content="editable-name"` operator.
+Beside merging layout files build tool also copy scripts, styles and resources to site file system, for both template and content component.
 
 ## Sample Code
 
