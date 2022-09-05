@@ -45,7 +45,7 @@ Page resulted from build.
 ## Inline Syntax
 There is a simplified syntax that uses only two files: aggregating page and the component template. In this case template content is declared inline, into page file.
 
-![](images/inline-template.svg)
+![](images/inline-template-concept.svg)
 
 Page layout includes template and defines its content inline. Template syntax is the same as standard template but it applies to a descendant element, not on layout root, see [Template](Template). This example template has a single editable element; for multiple editables see [Multiple Editables](#multiple-editables).
 ```html
