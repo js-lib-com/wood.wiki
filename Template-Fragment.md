@@ -1,7 +1,7 @@
+When content component is referring to a template using canonical syntax there are two operators involved: `wood:template="template/path"` to declare template path and `wood:content="editable-name"` to bind content to template editable element. 
 
-```
+For templates with a single editable element is possible to merge those two operators into `wood:template="template/path#editable-name"`. Please not the hash (#) character.
 
-## Single Editable
 ```html
 <body xmlns:w="js-lib.com/wood">
 	<h1>Body Title</h1>
@@ -10,6 +10,7 @@
 </body>
 ```
 
+On canonical syntax there are two operators and content component should declare `embed` root element.
 ```html
 <embed w:template="res/template/page" xmlns:w="js-lib.com/wood">
 	<section w:content="section">
@@ -18,7 +19,8 @@
 	</section>
 </embed>
 ```
-
+## Single Editable
+For templates with a single editable name there is shorter syntax using a single operator
 ```html
 <section w:template="res/template/page#section" xmlns:w="js-lib.com/wood">
 	<h2>Section Title</h2>
