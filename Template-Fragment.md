@@ -1,27 +1,39 @@
+When content component is referring to a template using canonical syntax there are two operators involved: `wood:template="template/path"` to declare template path and `wood:content="editable-name"` to bind content to template editable element. 
 
-```
+For templates with a single editable element is possible to merge those two operators into `wood:template="template/path#editable-name"`. Please not the hash (#) character.
 
-## Single Editable
+## Canonical Syntax
+Be it a template with a single editable element named _section_. Template path is _res/template/page_.
 ```html
-<body xmlns:w="js-lib.com/wood">
+<body xmlns:wood="js-lib.com/wood">
 	<h1>Body Title</h1>
-	<section w:editable="section"></section>
+	<section wood:editable="section"></section>
 	<footer>copyright (c) 2022</footer>
 </body>
 ```
 
+On canonical syntax there are two operators and content component should declare `embed` root element.
 ```html
-<embed w:template="res/template/page" xmlns:w="js-lib.com/wood">
-	<section w:content="section">
+<embed wood:template="res/template/page" xmlns:wood="js-lib.com/wood">
+	<section wood:content="section">
 		<h2>Section Title</h2>
 		<p>Section content...</p>
 	</section>
 </embed>
 ```
+## Fragment Syntax
+For templates with a single editable element there is shorter syntax using a single operator `wood:template="res/template/page#section"`. Syntax for this operator is using URL fragment notation with hash (#) separator, hence the its name. 
+
+It declares both template path and the editable name with a single operator. Also there is no need for `embed` root element.
 
 ```html
-<section w:template="res/template/page#section" xmlns:w="js-lib.com/wood">
+<section class="section" wood:template="res/template/page#section" xmlns:wood="js-lib.com/wood">
 	<h2>Section Title</h2>
 	<p>Section content...</p>
 </section>
 ```
+
+Note that in this case attributes declared on root element are merged with editable element attributes from template. Remember that attributes of `embed` root element are ignored.
+
+---
+Last updated 5/9/2022.

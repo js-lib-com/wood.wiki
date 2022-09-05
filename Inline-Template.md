@@ -1,7 +1,5 @@
 It is allowed to aggregate a component that on its turn implements a template, in which case we have three files: aggregating page where component is included, component itself and component template.
 
-![](images/inline-template-explicit.svg)
-
 Page includes the content component with standard aggregation syntax `wood:compo="component"`, see [Aggregation](Aggregation).
 ```html
 <body xmlns:wood="js-lib.com/wood">
@@ -10,7 +8,7 @@ Page includes the content component with standard aggregation syntax `wood:compo
 </body>
 ```
 
-Component has the component path _component_ and uses template fragment syntax to bind template editable, note `wood:template="template#section"`.
+Component has the component path _component_ and uses template fragment syntax to bind template editable, note `wood:template="template#section"` operator.
 ```html
 <section wood:template="template#section" xmlns:wood="js-lib.com/wood">
 	<h2>Section Title</h2>
@@ -43,7 +41,7 @@ Page resulted from build.
 ```
 
 ## Inline Syntax
-There is a simplified syntax that uses only two files: aggregating page and the component template. In this case template content is declared inline, into page file.
+There is a simplified syntax that uses only two files: aggregating page and the component template. In this case template content is declared inline, into page file and built layout will replace inline template declaration from page.
 
 ![](images/inline-template-concept.svg)
 
@@ -59,7 +57,7 @@ Page layout includes template and defines its content inline. Template syntax is
 </body>
 ```
 
-Inline template file uses the same syntax as standard template: it has a root element and one or more editable elements.
+Layout file for inline template uses the same syntax as with standard template: it has a root element and one or more editable elements.
 ```html
 <article xmlns:wood="js-lib.com/wood">
 	<h2>Article Title</h2>
@@ -87,7 +85,7 @@ Resulting built page is the same as in explicit syntax.
 ```
 
 ## Multiple Editables
-
+For template with multiple editable elements  is pretty much the same just replace template fragment syntax - `wood:template="template#section"`, with separated `wood:template="template"` operator for template path and one `wood:content="editable-name"` for each template editable.
 ```html
 <body xmlns:wood="js-lib.com/wood">
 	<h1>Page Title</h1>
@@ -104,6 +102,7 @@ Resulting built page is the same as in explicit syntax.
 </body>
 ```
 
+Template with two editable elements named _section1_, respective _section2_.
 ```html
 <article xmlns:wood="js-lib.com/wood">
 	<h2>Article Title</h2>
@@ -113,6 +112,7 @@ Resulting built page is the same as in explicit syntax.
 </article>
 ```
 
+Resulting layout will include both editable elements.
 ```html
 <body>
 	<h1>Page Title</h1>
@@ -130,3 +130,6 @@ Resulting built page is the same as in explicit syntax.
 	</article>
 </body>
 ```
+
+---
+Last updated 6/9/2022.
