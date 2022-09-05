@@ -55,6 +55,7 @@ Page layout includes template and defines its content inline. Template syntax is
 		<h2>Section Title</h2>
 		<p>Section content...</p>
 	</article>
+	<footer>copyright (c) 2022</footer>
 </body>
 ```
 
@@ -81,6 +82,7 @@ Resulting built page is the same as in explicit syntax.
 			<p>Section content...</p>
 		</section>
 	</article>
+	<footer>copyright (c) 2022</footer>
 </body>
 ```
 
