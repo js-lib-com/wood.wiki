@@ -3,7 +3,6 @@ It is allowed to aggregate a component that on its turn implements a template, i
 ![](images/inline-template-explicit.svg)
 
 Page includes the content component with standard aggregation syntax `wood:compo="component"`, see [Aggregation](Aggregation).
-page.htm
 ```html
 <body xmlns:wood="js-lib.com/wood">
 	<h1>Page Title</h1>
@@ -12,7 +11,6 @@ page.htm
 ```
 
 Component has the component path _component_ and uses template fragment syntax to bind template editable, note `wood:template="template#section"`.
-component.htm
 ```html
 <section wood:template="template#section" xmlns:wood="js-lib.com/wood">
 	<h2>Section Title</h2>
@@ -21,7 +19,6 @@ component.htm
 ```
 
 Template has the template path _template_ and declares an editable named _section_.
-template.htm
 ```html
 <article xmlns:wood="js-lib.com/wood">
 	<h2>Article Title</h2>
