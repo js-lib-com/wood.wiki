@@ -1,32 +1,4 @@
-Template document contains one or more editable elements. It is an abstract document that cannot be be used by itself to generate page.
 
-It is also known as _standalone template_ by contrast with [Inline Template](Inline-Template.md).
-
-`res/template/page/page.htm`
-```html
-<body xmlns:w="js-lib.com/wood">
-	<h1>Body Title</h1>
-	<header w:editable="header"></header>
-	<section w:editable="section"></section>
-	<footer>copyright (c) 2022</footer>
-</body>
-```
-
-Content is embedded into template editables. Embed element is a container for template content; it is not included into generated page.
-
-`res/page/home/home.htm`
-```html
-<embed w:template="res/template/page" xmlns:w="js-lib.com/wood">
-	<header w:content="header">
-		<h2>Header Title</h2>
-		<p>Header content...</p>
-	</header>
-
-	<section w:content="section">
-		<h2>Section Title</h2>
-		<p>Section content...</p>
-	</section>
-</embed>
 ```
 
 ## Single Editable

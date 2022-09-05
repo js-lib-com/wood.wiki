@@ -2,32 +2,28 @@ It is allowed to aggregate a component that on its turn implements a template, i
 
 ![](images/inline-template-explicit.svg)
 
-### page.htm
-Page includes the compoenent with standard aggregation syntax `w:compo="component"`, see [Component Aggregation](Component-Aggregation).
-
+Page includes the content component with standard aggregation syntax `wood:compo="component"`, see [Aggregation](Aggregation).
 ```html
-<body xmlns:w="js-lib.com/wood">
+<body xmlns:wood="js-lib.com/wood">
 	<h1>Page Title</h1>
-	<article w:compo="component"></article>
+	<article wood:compo="component"></article>
 </body>
 ```
 
-### component.htm
-
+Component has the component path _component_ and uses template fragment syntax to bind template editable, note `wood:template="template#section"`.
 ```html
-<section w:template="template#section" xmlns:w="js-lib.com/wood">
+<section wood:template="template#section" xmlns:wood="js-lib.com/wood">
 	<h2>Section Title</h2>
 	<p>Section content...</p>
 </article>
 ```
 
-### template.htm
-
+Template has the template path _template_ and declares an editable named _section_. This editable is referenced by content component.
 ```html
-<article xmlns:w="js-lib.com/wood">
+<article xmlns:wood="js-lib.com/wood">
 	<h2>Article Title</h2>
 	<p>Article description.</p>
-	<section w:editable="section"></section>
+	<section wood:editable="section"></section>
 </article>
 ```
 
@@ -51,33 +47,29 @@ There is a simplified syntax that uses only two files: aggregating page and the 
 
 ![](images/inline-template.svg)
 
-### page.htm
-Page layout includes template and defines its content inline. Template syntax is the same as stand alone template but it applies to a descendant element, not on document root, see [Template](Template). This example template has a single editable element; for multiple editables see [Multiple Editables](#multiple-editables).
-
+Page layout includes template and defines its content inline. Template syntax is the same as standard template but it applies to a descendant element, not on layout root, see [Template](Template). This example template has a single editable element; for multiple editables see [Multiple Editables](#multiple-editables).
 ```html
-<body xmlns:w="js-lib.com/wood">
+<body xmlns:wood="js-lib.com/wood">
 	<h1>Page Title</h1>
-	<article w:template="template#section">
+	<article wood:template="template#section">
 		<h2>Section Title</h2>
 		<p>Section content...</p>
 	</article>
 </body>
 ```
 
-### template.htm
-Inline template file uses the same syntax as stand alone template: it has a root element and one or more editable elements.
-
+Inline template file uses the same syntax as standard template: it has a root element and one or more editable elements.
 ```html
-<article xmlns:w="js-lib.com/wood">
+<article xmlns:wood="js-lib.com/wood">
 	<h2>Article Title</h2>
 	<p>Article description.</p>
-	<section w:editable="section"></section>
+	<section wood:editable="section"></section>
 </article>
 ```
 
-### Built
-Resulting built page is the same as in explicit syntax.
+Build tool gets the page component and detect there is an inline template because it discover `wood:template` operator on a descendant element, not on layout root. From `wood:template` operator extracts template path and loads it then inject inline content from page component into template. Finally replace inline template element from page component with resolved template.
 
+Resulting built page is the same as in explicit syntax.
 ```html
 <body>
 	<h1>Page Title</h1>
@@ -95,14 +87,14 @@ Resulting built page is the same as in explicit syntax.
 ## Multiple Editables
 
 ```html
-<body xmlns:w="js-lib.com/wood">
+<body xmlns:wood="js-lib.com/wood">
 	<h1>Page Title</h1>
-	<article w:template="template">
-		<section w:content="section1">
+	<article wood:template="template">
+		<section wood:content="section1">
 			<h2>Section1 Title</h2>
 			<p>Section1 content...</p>
 		</section>	
-		<section w:content="section2">
+		<section wood:content="section2">
 			<h2>Section2 Title</h2>
 			<p>Section2 content...</p>
 		</section>	
@@ -111,11 +103,11 @@ Resulting built page is the same as in explicit syntax.
 ```
 
 ```html
-<article xmlns:w="js-lib.com/wood">
+<article xmlns:wood="js-lib.com/wood">
 	<h2>Article Title</h2>
 	<p>Article description.</p>
-	<section w:editable="section1"></section>
-	<section w:editable="section2"></section>
+	<section wood:editable="section1"></section>
+	<section wood:editable="section2"></section>
 </article>
 ```
 
