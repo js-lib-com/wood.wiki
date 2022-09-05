@@ -2,6 +2,7 @@ When content component is referring to a template using canonical syntax there a
 
 For templates with a single editable element is possible to merge those two operators into `wood:template="template/path#editable-name"`. Please not the hash (#) character.
 
+## Canonical Syntax
 ```html
 <body xmlns:w="js-lib.com/wood">
 	<h1>Body Title</h1>
