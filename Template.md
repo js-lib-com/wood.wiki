@@ -43,7 +43,7 @@ Content component provides content for template editables. Layout root has `embe
 	    <h2>Section Title</h2>
 	    <p>Section content...</p>
     </section>
-    <div wood:content="dialog">
+    <div class="dialog" wood:content="dialog">
 	    <div class="close"></div>
 	    <form>
 		    <input type="text" name="user-name" />
