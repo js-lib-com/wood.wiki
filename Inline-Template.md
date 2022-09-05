@@ -47,33 +47,27 @@ There is a simplified syntax that uses only two files: aggregating page and the 
 
 ![](images/inline-template.svg)
 
-### page.htm
 Page layout includes template and defines its content inline. Template syntax is the same as stand alone template but it applies to a descendant element, not on document root, see [Template](Template). This example template has a single editable element; for multiple editables see [Multiple Editables](#multiple-editables).
-
 ```html
-<body xmlns:w="js-lib.com/wood">
+<body xmlns:wood="js-lib.com/wood">
 	<h1>Page Title</h1>
-	<article w:template="template#section">
+	<article wood:template="template#section">
 		<h2>Section Title</h2>
 		<p>Section content...</p>
 	</article>
 </body>
 ```
 
-### template.htm
 Inline template file uses the same syntax as stand alone template: it has a root element and one or more editable elements.
-
 ```html
-<article xmlns:w="js-lib.com/wood">
+<article xmlns:wood="js-lib.com/wood">
 	<h2>Article Title</h2>
 	<p>Article description.</p>
-	<section w:editable="section"></section>
+	<section wood:editable="section"></section>
 </article>
 ```
 
-### Built
 Resulting built page is the same as in explicit syntax.
-
 ```html
 <body>
 	<h1>Page Title</h1>
@@ -91,14 +85,14 @@ Resulting built page is the same as in explicit syntax.
 ## Multiple Editables
 
 ```html
-<body xmlns:w="js-lib.com/wood">
+<body xmlns:wood="js-lib.com/wood">
 	<h1>Page Title</h1>
-	<article w:template="template">
-		<section w:content="section1">
+	<article wood:template="template">
+		<section wood:content="section1">
 			<h2>Section1 Title</h2>
 			<p>Section1 content...</p>
 		</section>	
-		<section w:content="section2">
+		<section wood:content="section2">
 			<h2>Section2 Title</h2>
 			<p>Section2 content...</p>
 		</section>	
@@ -107,11 +101,11 @@ Resulting built page is the same as in explicit syntax.
 ```
 
 ```html
-<article xmlns:w="js-lib.com/wood">
+<article xmlns:wood="js-lib.com/wood">
 	<h2>Article Title</h2>
 	<p>Article description.</p>
-	<section w:editable="section1"></section>
-	<section w:editable="section2"></section>
+	<section wood:editable="section1"></section>
+	<section wood:editable="section2"></section>
 </article>
 ```
 
