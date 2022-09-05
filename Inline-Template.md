@@ -47,7 +47,7 @@ There is a simplified syntax that uses only two files: aggregating page and the 
 
 ![](images/inline-template.svg)
 
-Page layout includes template and defines its content inline. Template syntax is the same as stand alone template but it applies to a descendant element, not on document root, see [Template](Template). This example template has a single editable element; for multiple editables see [Multiple Editables](#multiple-editables).
+Page layout includes template and defines its content inline. Template syntax is the same as standard template but it applies to a descendant element, not on layout root, see [Template](Template). This example template has a single editable element; for multiple editables see [Multiple Editables](#multiple-editables).
 ```html
 <body xmlns:wood="js-lib.com/wood">
 	<h1>Page Title</h1>
@@ -58,7 +58,7 @@ Page layout includes template and defines its content inline. Template syntax is
 </body>
 ```
 
-Inline template file uses the same syntax as stand alone template: it has a root element and one or more editable elements.
+Inline template file uses the same syntax as standard template: it has a root element and one or more editable elements.
 ```html
 <article xmlns:wood="js-lib.com/wood">
 	<h2>Article Title</h2>
