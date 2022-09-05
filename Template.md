@@ -6,6 +6,10 @@ In OOP sense, template is an abstract component and cannot be be used by itself 
 
 ![](images/template-concept.svg)
 
+Build tool gets the component path for content component and loads defined template; for that content component define a reference to parent template via `wood:template="template/path"` operator.
+
+Then build tool copies content to template editable identified by name; content element defines the editable name using `wood:content="editable-name"` operator.
+
 ## Template Anatomy
 Template file contains a XML document with one or more editable elements. It is an abstract document that cannot be be used by itself to generate page.
 
