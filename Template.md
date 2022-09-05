@@ -9,14 +9,17 @@ In OOP sense, template is an abstract component and cannot be be used by itself 
 Build tool gets the component path for content component and loads defined template; for that content component define a reference to parent template. Then build tool copies content to template editable identified by name. Resulting file contains both template inherited layout and injected editable content.
 
 ## Template Anatomy
-Template file contains a XML document with one or more editable elements. It is an abstract document that cannot be be used by itself to generate page.
+Template is a component and has the same files set on its own directory. The only particularity is that template layout file has editable elements.
 
+Editable elements, for short editables, are merely placeholders and they should be empty. Editable has a name declared with `wood:editable="editable-name"` that should be unique per template. This name is used by content component to select the right content.
+
+Content component layout file define the content for template editable. Content element and editable element should have the same tag name. Content element has a bind to the right editable using `wood:content="editable-name"` operator; of course editable name should match.
+
+![](images/multiple-editables.svg)
 
 Build tool gets the component path for content component and loads defined template; for that content component define a reference to parent template via `wood:template="template/path"` operator.
 
 Then build tool copies content to template editable identified by name; content element defines the editable name using `wood:content="editable-name"` operator.
-
-![](images/multiple-editables.svg)
 
 ## Sample Code
 
