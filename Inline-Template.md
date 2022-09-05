@@ -67,6 +67,8 @@ Inline template file uses the same syntax as standard template: it has a root el
 </article>
 ```
 
+Build tool gets the page component and detect there is an inline template because it discover `wood:template` operator on a descendant element, not on layout root. From `wood:template` operator extracts template path and loads it then inject inline content from page component into template. Finally replace inline template element from page component with resolved template.
+
 Resulting built page is the same as in explicit syntax.
 ```html
 <body>
