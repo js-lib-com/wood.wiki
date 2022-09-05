@@ -18,7 +18,7 @@ Component has the component path _component_ and uses template fragment syntax t
 </article>
 ```
 
-Template has the template path _template_ and declares an editable named _section_.
+Template has the template path _template_ and declares an editable named _section_. This editable is referenced by content component.
 ```html
 <article xmlns:wood="js-lib.com/wood">
 	<h2>Article Title</h2>
