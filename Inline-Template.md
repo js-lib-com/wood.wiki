@@ -57,7 +57,7 @@ Page layout includes template and defines its content inline. Template syntax is
 </body>
 ```
 
-Inline template file uses the same syntax as standard template: it has a root element and one or more editable elements.
+File for inline template uses the same syntax as standard template: it has a root element and one or more editable elements.
 ```html
 <article xmlns:wood="js-lib.com/wood">
 	<h2>Article Title</h2>
