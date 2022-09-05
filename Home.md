@@ -80,7 +80,7 @@ And here is the resulting page:
 </body>
 ```
 ## Web Components
-W3C has a suite of technologies allowing to create reusable custom elements, named _Web Components_. On this suite there is an API named _Custom Elements_ that help in creating new tags with custom behavior somewhat similar with WOOD component.
+W3C has a suite of technologies allowing to create reusable custom elements, named _Web Components_. On this suite there is an API named _Custom Elements_ that help in creating new tags with custom behavior, somewhat similar with WOOD component.
 
 Key difference is that web component uses JavaScript to define HTML layout and related CSS styles whereas WOOD component follows separation of concern and uses separated files. So may more files per WOOD component and separated directory instead a single file for W3C web component.
 
