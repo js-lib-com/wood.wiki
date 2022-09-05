@@ -1,6 +1,6 @@
-Template allows for reusing layout by inheritance...
+Template component, for short template, is the WOOD equivalent for OOP inheritance. It allows a component to inherit layout; for example, a template for site pages may have navigation bar and footer that are inherited by all pages.
 
-It is also known as _standalone template_ by contrast with [Inline Template](Inline-Template.md).
+Template contains one or more editable elements. In OOP sense, it is an abstract component that cannot be be used by itself to generate page. Content is embedded into template editables. 
 
 ![](images/template-concept.svg)
 
@@ -20,6 +20,7 @@ Template file contains a XML document with one or more editable elements. It is 
 </body>
 ```
 
+Embed element is a container for template content; it is not included into generated page.
 ```html
 <embed wood:template="res/template/page" xmlns:wood="js-lib.com/wood">
     <section wood:content="section">
