@@ -74,3 +74,6 @@ And here is the resulting page:
 	<footer>copyright (c) 2022</footer>
 </body>
 ```
+
+---
+Last updated 6/9/2022.
