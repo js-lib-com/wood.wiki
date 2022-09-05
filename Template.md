@@ -15,7 +15,7 @@ Editable elements, for short editables, are merely placeholders and they should 
 
 Content component layout file define the content for template editable. Content element and editable element should have the same tag name. Content element has a bind to the right editable using `wood:content="editable-name"` operator; of course editable name should match. 
 
-Content elements are wrapped in layout root element that has `embed` tag that declare the template path using `wood:template="template/path"` operator. This root element is just a container for valid XML and is not included in resulting layout.
+Content elements are wrapped in layout root element with `embed` tag that declare the template path using `wood:template="template/path"` operator. This root element is just a container for valid XML and is not included in resulting layout.
 
 ![](images/multiple-editables.svg)
 
