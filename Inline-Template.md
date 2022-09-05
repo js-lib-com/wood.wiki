@@ -41,7 +41,7 @@ Page resulted from build.
 ```
 
 ## Inline Syntax
-There is a simplified syntax that uses only two files: aggregating page and the component template. In this case template content is declared inline, into page file.
+There is a simplified syntax that uses only two files: aggregating page and the component template. In this case template content is declared inline, into page file and built layout will replace inline template declaration from page.
 
 ![](images/inline-template-concept.svg)
 
