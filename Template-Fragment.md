@@ -21,8 +21,8 @@ On canonical syntax there are two operators and content component should declare
 	</section>
 </embed>
 ```
-## Single Editable
-For templates with a single editable name there is shorter syntax using a single operator `wood:template="res/template/page#section"`. Syntax for this operator is using URL fragment notation with hash (#) separator. It declares both template path and the editable name. Also there is no need for `embed` root element.
+## Fragment Syntax
+For templates with a single editable name there is shorter syntax using a single operator `wood:template="res/template/page#section"`. Syntax for this operator is using URL fragment notation with hash (#) separator, hence the its name. It declares both template path and the editable name. Also there is no need for `embed` root element.
 
 ```html
 <section class="section" wood:template="res/template/page#section" xmlns:wood="js-lib.com/wood">
