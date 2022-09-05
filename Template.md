@@ -2,7 +2,7 @@ Template component, for short template, is the WOOD equivalent for OOP inheritan
 
 Template contains one or more editable elements that act as placeholders. Editable element has a name, unique per template and has no content. 
 
-In OOP sense, template is an abstract component and cannot be be used by itself to generate pages. Template needs content for his editable elements; this content is provided by external components. 
+In OOP sense, template is an abstract component and cannot be be used by itself to generate pages. Template needs content for his editable elements; this content is provided by external components known as _content component_. 
 
 ![](images/template-concept.svg)
 
