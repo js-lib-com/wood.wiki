@@ -8,7 +8,7 @@ Page includes the content component with standard aggregation syntax `wood:compo
 </body>
 ```
 
-Component has the component path _component_ and uses template fragment syntax to bind template editable, note `wood:template="template#section"`.
+Component has the component path _component_ and uses template fragment syntax to bind template editable, note `wood:template="template#section"` operator.
 ```html
 <section wood:template="template#section" xmlns:wood="js-lib.com/wood">
 	<h2>Section Title</h2>
