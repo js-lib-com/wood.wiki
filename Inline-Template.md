@@ -2,32 +2,31 @@ It is allowed to aggregate a component that on its turn implements a template, i
 
 ![](images/inline-template-explicit.svg)
 
-### page.htm
-Page includes the compoenent with standard aggregation syntax `w:compo="component"`, see [Aggregation](Aggregation).
-
+Page includes the component with standard aggregation syntax `w:compo="component"`, see [Aggregation](Aggregation).
+page.htm
 ```html
-<body xmlns:w="js-lib.com/wood">
+<body xmlns:wood="js-lib.com/wood">
 	<h1>Page Title</h1>
-	<article w:compo="component"></article>
+	<article wood:compo="component"></article>
 </body>
 ```
 
-### component.htm
-
+Component has the component path _component_ and uses template fragment syntax to bind template editable, note `wood:template="template#section"`.
+component.htm
 ```html
-<section w:template="template#section" xmlns:w="js-lib.com/wood">
+<section wood:template="template#section" xmlns:wood="js-lib.com/wood">
 	<h2>Section Title</h2>
 	<p>Section content...</p>
 </article>
 ```
 
-### template.htm
-
+Template has the template path _template_ and declares an editable named _section_.
+template.htm
 ```html
-<article xmlns:w="js-lib.com/wood">
+<article xmlns:wood="js-lib.com/wood">
 	<h2>Article Title</h2>
 	<p>Article description.</p>
-	<section w:editable="section"></section>
+	<section wood:editable="section"></section>
 </article>
 ```
 
