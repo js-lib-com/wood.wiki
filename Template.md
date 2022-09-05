@@ -6,7 +6,7 @@ In OOP sense, template is an abstract component and cannot be be used by itself 
 
 ![](images/template-concept.svg)
 
-Build tool gets the component path for content component and loads defined template; for that content component define a reference to parent template. Then build tool copies content to template editable identified by name.
+Build tool gets the component path for content component and loads defined template; for that content component define a reference to parent template. Then build tool copies content to template editable identified by name. Resulting file contains both template layout and injected editable content.
 
 ## Template Anatomy
 Template file contains a XML document with one or more editable elements. It is an abstract document that cannot be be used by itself to generate page.
