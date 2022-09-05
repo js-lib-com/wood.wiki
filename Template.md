@@ -25,7 +25,7 @@ Then build tool copy content to template editable identified by name and takes c
 Beside merging layout files build tool also copy scripts, styles and resources to site file system, for both template and content component.
 
 ## Sample Code
-Here is a page template that provides navigation bar, page title and footer. It has two editable elements for text section and a dialog box named _text_, respectiv _dialog_. Template path is `res/template/page`.
+Here is a page template that provides navigation bar, page title and footer. It has two editable elements for text section and a dialog box named _text_, respectiv _dialog_. Template path is _res/template/page_.
 ```html
 <body xmlns:wood="js-lib.com/wood">
 	<nav><a href="home">Home</a><a href="about">About</a></nav>	
