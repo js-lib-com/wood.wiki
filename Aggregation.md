@@ -19,16 +19,20 @@ Here is the HTML code for above diagram.
 
 `res/template/page/page.htm`
 ```html
+<!-- parent component -->
 <body xmlns:wood="js-lib.com/wood">
 	<h1>Page Title</h1>
+	<!-- child reference element -->
 	<div wood:compo="res/compo/dialog" wood:param="title:Dialog Title"></section>
 </body>
 ```
 
 `res/compo/dialog/dialog.htm`
 ```html
+<!-- child component -->
 <div>
 	<div class="close"></div>
+	<!-- parameter reference -->
 	<h3>@param/title</h3>
 	<form>
 		<input type="text" name="user-name" />
