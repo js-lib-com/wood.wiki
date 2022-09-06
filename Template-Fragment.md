@@ -5,8 +5,10 @@ For templates with a single editable element is possible to merge those two oper
 ## Canonical Syntax
 Be it a template with a single editable element named _section_. Template path is _res/template/page_.
 ```html
+<!-- template component -->
 <body xmlns:wood="js-lib.com/wood">
 	<h1>Body Title</h1>
+	<!-- editable element -->
 	<section wood:editable="section"></section>
 	<footer>copyright (c) 2022</footer>
 </body>
@@ -14,7 +16,9 @@ Be it a template with a single editable element named _section_. Template path i
 
 On canonical syntax there are two operators and content component should declare `embed` root element.
 ```html
+<!-- content component -->
 <embed wood:template="res/template/page" xmlns:wood="js-lib.com/wood">
+	<!-- content element -->
 	<section wood:content="section">
 		<h2>Section Title</h2>
 		<p>Section content...</p>
@@ -27,6 +31,8 @@ For templates with a single editable element there is shorter syntax using a sin
 It declares both template path and the editable name with a single operator. Also there is no need for `embed` root element.
 
 ```html
+<!-- content component -->
+<!-- component root element is also content element -->
 <section class="section" wood:template="res/template/page#section" xmlns:wood="js-lib.com/wood">
 	<h2>Section Title</h2>
 	<p>Section content...</p>
@@ -39,9 +45,12 @@ Note that in this case attributes declared on root element are merged with edita
 Template fragment syntax can also be used for inline templating. Here we provide inline content for template _template/article_ that has an editable element _section_.
 
 ```html
+<!-- parent component -->
 <body xmlns:wood="js-lib.com/wood">
 	<h1>Body Title</h1>
+	<!-- inline template -->
 	<article wood:template="template/article#section">
+		<!-- inline content -->
 		<h2>Section Title</h2>
 		<p>Section content...</p>
 	</article>
