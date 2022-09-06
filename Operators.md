@@ -52,7 +52,7 @@ In order for content components to provide implementation for template editables
 </embed>
 ```
 
-Template reference is always declared on content component root element. This is in contrast with [inline template](#inline-template) that is declared on a descendant element.
+Template reference is always declared on content component root element. This is in contrast with [inline template](#inline-template) that is always declared on a descendant element.
 
 Multiple inheritance is not supported: a content component can have a reference to a single template.
 
