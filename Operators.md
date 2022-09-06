@@ -8,22 +8,24 @@ In an aggregation relation, child reference is used by parent component to decla
 </body>
 ```
 
-## Template Reference
-Template path operator uses syntax `wood:template="template/path"`
+## Editable Content
 
 ```html
 <embed wood:template="res/template/page" xmlns:wood="js-lib.com/wood">
-	...
+	<section wood:content="section">
+		...
+	</section>
 </embed>
 ```
 
-## Template Fragment
-For templates with a single editable element is possible to merge those two operators into wood:template="template/path#editable-name". Please not the hash (#) character.
+## Editable Declaration
 
 ```html
-<section wood:template="res/template/page#section" xmlns:wood="js-lib.com/wood">
+<body xmlns:wood="js-lib.com/wood">
 	...
-</section>
+	<section wood:editable="section"></section>
+	...
+</body>
 ```
 
 ## Relation Parameters
@@ -43,22 +45,20 @@ Uses `wood:param="name:value;*"` operator. This operator accepts as argument a l
 </div>
 ```
 
-## Editable Declaration
+## Template Fragment
+For templates with a single editable element is possible to merge those two operators into wood:template="template/path#editable-name". Please not the hash (#) character.
 
 ```html
-<body xmlns:wood="js-lib.com/wood">
+<section wood:template="res/template/page#section" xmlns:wood="js-lib.com/wood">
 	...
-	<section wood:editable="section"></section>
-	...
-</body>
+</section>
 ```
 
-## Editable Content
+## Template Reference
+Template path operator uses syntax `wood:template="template/path"`
 
 ```html
 <embed wood:template="res/template/page" xmlns:wood="js-lib.com/wood">
-	<section wood:content="section">
-		...
-	</section>
+	...
 </embed>
 ```
