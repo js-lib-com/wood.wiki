@@ -7,9 +7,8 @@ In an aggregation relation, child reference is used by parent component to decla
 </body>
 ```
 
-## Relation Parameter
-Uses `wood:param="title:Dialog Title"` operator.
-
+## Relation Parameters
+Uses `wood:param="name:value;*"` operator. This operator accepts as argument a list of parameters separated by semicolon (;). A parameter is a name, value tuplu separated by colon (:). Semicolon at the list end is optional.
 
 ```html
 <body xmlns:wood="js-lib.com/wood">
