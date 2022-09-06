@@ -12,15 +12,15 @@ Operators are declared using well known HTML attributes syntax; there is no prog
 | [Relation Parameters](#relation-parameters) | wood:param="name:value;*" | Parameters for related components |
 
 ## Child Reference
-In an aggregation relation, child reference is used by parent component to declare the child component path. It uses `wood:compo="component/path"` operator; this operator has a single argument, the child [component path](Project#component-path).
+In an aggregation relation, child reference operator is used by parent component to declare the child component path. It uses `wood:compo="component/path"` syntax; this operator has a single argument, the child [component path](Project#component-path).
 
-This operator is used into parent component, that is, the component that includes the child component. Declared component path should point to an existing component, otherwise build process will fail.
+Child reference operator is used into parent component, that is, the component that includes the child component. Declared component path should point to an existing component, otherwise build process will fail.
 
 ```html
 <!-- parent component -->
 <body xmlns:wood="js-lib.com/wood">
 	...
-	<!-- child component reference -->
+	<!-- child reference element -->
 	<div wood:compo="res/compo/dialog"></div>
 	...
 </body>

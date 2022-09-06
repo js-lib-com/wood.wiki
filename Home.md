@@ -31,9 +31,9 @@ Here is the HTML code for above diagram.
 `res/template/page/page.htm`
 
 ```html
-<body xmlns:w="js-lib.com/wood">
+<body xmlns:wood="js-lib.com/wood">
 	<h1>@param/title</h1>
-	<section w:editable="section"></section>
+	<section wood:editable="section"></section>
 </body>
 ```
 `res/compo/dialog/dialog.htm`
@@ -52,10 +52,10 @@ Here is the HTML code for above diagram.
 `res/page/home/home.htm`
 
 ```html
-<section w:template="res/template/page" w:param="title:Page Title" xmlns:w="js-lib.com/wood">
+<section wood:template="res/template/page" wood:param="title:Page Title" xmlns:wood="js-lib.com/wood">
 	<h2>Section Title</h2>
 	<p>Section content...</p>
-	<div w:compo="res/compo/dialog" w:param="title:Dialog Title"></div>
+	<div wood:compo="res/compo/dialog" wood:param="title:Dialog Title"></div>
 </section>
 ```
 
