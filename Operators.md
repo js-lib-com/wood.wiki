@@ -1,4 +1,4 @@
-WOOD uses just five operators to link components in structures of arbitrary complexity. These operators are declared on component layout file; even if we talk about components relation, strictly speaking it is about layout files relation.
+WOOD uses just six operators to link components in structures of arbitrary complexity. These operators are declared on component layout file; even if we talk about components relation, strictly speaking it is about layout files relation.
 
 Operators are declared using well known HTML attributes syntax; there is no programing language mixed in.
 
@@ -8,6 +8,7 @@ Operators are declared using well known HTML attributes syntax; there is no prog
 | [Editable Declaration](#editable-declaration) | wood:editable="editable-name" | Declare an editable element in a template |
 | [Template Reference](#template-reference) | wood:template="template/path" | Template path for template binding from content component |
 | [Editable Content](#editable-content) | wood:content="editable-name" | Provide content for template editable element |
+| [Template Fragment](#template-fragment) | wood:fragment="template/path#editable-name" | Shorter syntax for templates with single editable |
 | [Relation Parameters](#relation-parameters) | wood:param="name:value;*" | Parameters for child and template components |
 
 ## Child Reference
@@ -56,16 +57,6 @@ Template reference is always declared on content component root element. This is
 
 Multiple inheritance is not supported: a content component can have a reference to a single template.
 
-## Template Fragment
-For templates with a single editable element is possible to merge those two operators into wood:template="template/path#editable-name". Please not the hash (#) character.
-
-```html
-<!-- content component -->
-<section wood:template="res/template/page#section" xmlns:wood="js-lib.com/wood">
-	...
-</section>
-```
-
 ## Inline Template
 
 ```html
@@ -93,6 +84,16 @@ For templates with a single editable element is possible to merge those two oper
 ```
 
 Content component should provided content elements for all template editables. It is legal to have editables not provided but in this case content component becomes a template on it turn.
+
+## Template Fragment
+For templates with a single editable element is possible to merge those two operators into wood:template="template/path#editable-name". Please not the hash (#) character.
+
+```html
+<!-- content component -->
+<section wood:template="res/template/page#section" xmlns:wood="js-lib.com/wood">
+	...
+</section>
+```
 
 ## Relation Parameters
 Uses `wood:param="name:value;*"` operator. This operator accepts as argument a list of parameters separated by semicolon (;). A parameter is a name, value tuplu separated by colon (:). Semicolon at the list end is optional.
