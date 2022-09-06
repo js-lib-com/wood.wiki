@@ -1,8 +1,14 @@
+### Abstract Component
+A component that is not completely defined and cannot be used for pages generation or for inclusion as child component. A template is an abstract component.
+
 ### Aggregation
 An [WOOD](#wood) [component](#component) can include child components in a tree hierarchy of not limited complexity. Child components are referenced by their [component path](#component-path) using WOOD operator `wood:compo="component/path"`.
 
 ### Build Process
 [WOOD](#wood) build process creates web site files from project components - resulting files being standard HTML and related styles, scripts and media files. Build process reads [component](#component) source files and resources from project, consolidates them into pages and write to the [target file system](#target-file-system). Takes care to include style and script files into the proper order on generated page header.
+
+### Child Component
+In an aggregation relation, child component is the included one. Any concrete component can be child component; there is no special operator to mark a component as child. Anyway note that template is an abstract component therefore cannot qualify as child component.
 
 ### Child Reference
 Child reference element, for short child reference, is an element from parent component that declare an aggregation. It is used to declare child component path, using `wood:compo="component/path"` operator. Optionally, child reference element can declare relation parameters with `wood:param="name:value;*"` operator.
