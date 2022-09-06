@@ -17,6 +17,7 @@ Template path operator uses syntax `wood:template="template/path"`
 ```
 
 ## Template Fragment
+For templates with a single editable element is possible to merge those two operators into wood:template="template/path#editable-name". Please not the hash (#) character.
 
 ## Relation Parameters
 Uses `wood:param="name:value;*"` operator. This operator accepts as argument a list of parameters separated by semicolon (;). A parameter is a name, value tuplu separated by colon (:). Semicolon at the list end is optional.
@@ -34,6 +35,23 @@ Uses `wood:param="name:value;*"` operator. This operator accepts as argument a l
 </div>
 ```
 
-## wood:editable
+## Editable Declaration
 
-## wood:content
+```html
+<body xmlns:wood="js-lib.com/wood">
+	...
+	<section wood:editable="section"></section>
+	...
+</body>
+```
+
+## Editable Content
+
+```html
+<embed wood:template="res/template/page" xmlns:wood="js-lib.com/wood">
+	<section wood:content="section">
+		<h2>Section Title</h2>
+		<p>Section content...</p>
+	</section>
+</embed>
+```
