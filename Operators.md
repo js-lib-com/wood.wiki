@@ -21,7 +21,7 @@ Template path operator uses syntax `wood:template="template/path"`
 For templates with a single editable element is possible to merge those two operators into wood:template="template/path#editable-name". Please not the hash (#) character.
 
 ```html
-<section class="section" wood:template="res/template/page#section" xmlns:wood="js-lib.com/wood">
+<section wood:template="res/template/page#section" xmlns:wood="js-lib.com/wood">
 	...
 </section>
 ```
