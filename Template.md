@@ -19,6 +19,7 @@ Content elements are wrapped in layout root element with `embed` tag that declar
 
 ![](images/multiple-editables.svg)
 
+## Build Process
 Build tool gets the component path for content component and loads defined template; remember that content components has a reference to parent template.
 Then build tool copy content to template editable identified by name and takes care to merge attributes from content and editable elements. If an attribute is present on both, content element takes precedence. 
 
