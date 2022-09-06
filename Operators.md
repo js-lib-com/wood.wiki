@@ -94,7 +94,9 @@ This operator is always used in conjunction with [template reference](#template-
 Content component should provided content elements for all template editables. It is legal to have editables not provided but in this case content component becomes a template on it turn.
 
 ## Template Fragment
-For templates with a single editable element is possible to merge those two operators into wood:template="template/path#editable-name". Please not the hash (#) character.
+For templates with a single editable element is possible to merge [template reference](#template-reference) and [editable content](#editable-content) operators. 
+
+Resulting operator has syntax `wood:template="template/path#editable-name"`, inspired by URL fragment syntax - hence the operator name. Please not the hash (#) character.
 
 ```html
 <!-- content component -->
@@ -102,6 +104,8 @@ For templates with a single editable element is possible to merge those two oper
 	...
 </section>
 ```
+
+For details see [Template Fragment](Template-Fragment).
 
 ## Relation Parameters
 Uses `wood:param="name:value;*"` operator. This operator accepts as argument a list of parameters separated by semicolon (;). A parameter is a name, value tuplu separated by colon (:). Semicolon at the list end is optional.
