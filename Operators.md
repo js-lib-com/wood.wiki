@@ -1,6 +1,8 @@
 WOOD uses just five operators to link components in structures of arbitrary complexity. Operators are declared using well known HTML attributes syntax; there is no programing language mixed in.
 
-- [wood:compo="component/path"](#child-refrence)
+| Name | Syntax |
+|------|--------|
+| [Child Reference](#child-refrence) | wood:compo="component/path" |
 - [wood:editable="editable-name"](#editable-declaration)
 - [wood:template="template/path"](#template-reference)
 - [wood:content="editable-name"](#editable-content)
