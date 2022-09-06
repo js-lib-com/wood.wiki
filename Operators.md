@@ -6,7 +6,7 @@ Operators are declared using well known HTML attributes syntax; there is no prog
 |------|--------|-------------|
 | [Child Reference](#child-refrence) | wood:compo="component/path" | Child component path for an aggregation |
 | [Editable Declaration](#editable-declaration) | wood:editable="editable-name" | Declare an editable element in a template |
-| [Template Reference](#template-reference) | wood:template="template/path" | Template path for template binding from content component |
+| [Template Reference](#template-reference) | wood:template="template/path" | Template binding from content component |
 | [Editable Content](#editable-content) | wood:content="editable-name" | Provide content for template editable element |
 | [Template Fragment](#template-fragment) | wood:fragment="template/path#editable-name" | Shorter syntax for templates with single editable |
 | [Relation Parameters](#relation-parameters) | wood:param="name:value;*" | Parameters for child and template components |
