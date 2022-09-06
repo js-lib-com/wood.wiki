@@ -25,6 +25,8 @@ This operator is used into parent component, that is, the component that include
 </body>
 ```
 
+A component can aggregate more that one single child component that, on its turn can aggregate its own components, creating a tree of not restricted complexity.
+
 ## Editable Declaration
 This operator is the base for OOP inheritance via templates. A template is a component that has at least one editable element, declared by `wood:editable="editable-name"` operator. Editable declaration has a single argument: the editable element name; editable name should be unique on template scope.
 
