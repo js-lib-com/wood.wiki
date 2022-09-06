@@ -26,7 +26,7 @@ This operator is used into parent component, that is, the component that include
 ```
 
 ## Editable Declaration
-This operator is the base for OOP inheritance via templates. A template is a component that has at least one editable element, declared by `wood:editable="editable-name"` operator. This operator has a single argument: the editable element name; editable name should be unique on template scope.
+This operator is the base for OOP inheritance via templates. A template is a component that has at least one editable element, declared by `wood:editable="editable-name"` operator. Editable declaration has a single argument: the editable element name; editable name should be unique on template scope.
 
 ```html
 <!-- template component -->
