@@ -11,7 +11,7 @@ WOOD uses just five operators to link components in structures of arbitrary comp
 ## Child Reference
 In an aggregation relation, child reference is used by parent component to declare the child component path. It uses `wood:compo="component/path"` operator; this operator has a single argument, the child [component path](Project#component-path).
 
-This operator is used into parent component, that is, the component that includes the child component.
+This operator is used into parent component, that is, the component that includes the child component. Declared component path should point to an existing component, otherwise build process will fail.
 
 ```html
 <!-- parent component -->
