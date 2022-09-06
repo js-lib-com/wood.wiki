@@ -4,6 +4,9 @@ An [WOOD](#wood) [component](#component) can include child components in a tree 
 ### Build Process
 [WOOD](#wood) build process creates web site files from project components - resulting files being standard HTML and related styles, scripts and media files. Build process reads [component](#component) source files and resources from project, consolidates them into pages and write to the [target file system](#target-file-system). Takes care to include style and script files into the proper order on generated page header.
 
+### Child Reference
+Child reference element, for short child reference, is an element from parent component that declare an aggregation. It is used to declare child component path, using `wood:compo="component/path"` operator. Child reference and child component root elements should have the same tag name.
+
 ### Component
 [WOOD](#wood) component, for short component, is a reusable unit similar to object from [OOP](#oop). Component has visual appearance, properties and behavior described in separated files: mandatory layout (.HTML) file and optional style (.CSS), script (.JS), resources (e.g. media files but not limited to) and descriptor files. 
 
@@ -15,6 +18,9 @@ All component files are stored in a single directory; by convention directory na
 It always uses forward slash as path separator and is always relative. For [widget](#widget), component path is the layout file path but using file base name, that is, not extension.
 
 Component path is used by [WOOD](#wood) operators to reference components, e.g. `wood:compo="component/path"` or `wood:template="template/path"`.
+
+### Component Root
+Component root element is the root of the layout file.
 
 ### Content Component
 A specialized [component](#component) that define content for [editable elements](#editable-element) from a [template](#template). A content component extends or realizes the template. Without content component template is abstract and cannot be used for [page](#page) generation.
