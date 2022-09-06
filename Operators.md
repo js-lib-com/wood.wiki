@@ -8,7 +8,7 @@ Operators are declared using well known HTML attributes syntax; there is no prog
 | [Editable Declaration](#editable-declaration) | wood:editable="editable-name" | Declare an editable element in a template |
 | [Template Reference](#template-reference) | wood:template="template/path" | Template binding from content component |
 | [Editable Content](#editable-content) | wood:content="editable-name" | Provide content for template editable element |
-| [Template Fragment](#template-fragment) | wood:fragment="template/path#editable-name" | Reference for single editable template |
+| [Template Fragment](#template-fragment) | wood:template="template/path#editable-name" | Reference for single editable template |
 | [Relation Parameters](#relation-parameters) | wood:param="name:value;*" | Parameters for related components |
 
 ## Child Reference
