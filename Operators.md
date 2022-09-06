@@ -1,4 +1,6 @@
-WOOD uses just five operators to link components in structures of arbitrary complexity. Operators are declared using well known HTML attributes syntax; there is no programing language mixed in.
+WOOD uses just five operators to link components in structures of arbitrary complexity. These operators are declared on component layout file; even if we talk about components relation, strictly speaking it is about layout files relation.
+
+Operators are declared using well known HTML attributes syntax; there is no programing language mixed in.
 
 | Name | Syntax | Description |
 |------|--------|-------------|
@@ -24,10 +26,13 @@ This operator is used into parent component, that is, the component that include
 ```
 
 ## Editable Declaration
+This operator is the base for OOP inheritance via templates. A template is a component that has at least one editable element, declared by `wood:editable="editable-name"` operator. This operator has a single argument: the editable element name; editable name should be unique on template scope.
 
 ```html
+<!-- template component -->
 <body xmlns:wood="js-lib.com/wood">
 	...
+	<!-- editable element -->
 	<section wood:editable="section"></section>
 	...
 </body>
