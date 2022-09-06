@@ -1,4 +1,4 @@
-WOOD uses just five operators to link components in structures of arbitrary complexity. Operators are declared using well known HTML attributes syntax; there is no programing language mixed in with some fancy syntax.
+WOOD uses just five operators to link components in structures of arbitrary complexity. Operators are declared using well known HTML attributes syntax; there is no programing language mixed in.
 
 - wood:compo="component/path"
 - wood:content="editable-name"
