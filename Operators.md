@@ -38,6 +38,8 @@ This operator is the base for OOP inheritance via templates. A template is a com
 </body>
 ```
 
+There is no formal limitation on templates inheritance hierarchy. A template can inherit from another template creating an arbitrary long templates chain; but multiple inheritance is not supported.
+
 ## Template Reference
 Template path operator uses syntax `wood:template="template/path"`
 
@@ -46,6 +48,7 @@ Template path operator uses syntax `wood:template="template/path"`
 	...
 </embed>
 ```
+Multiple inheritance is not supported: a content component can have a reference to a single template.
 
 ## Template Fragment
 For templates with a single editable element is possible to merge those two operators into wood:template="template/path#editable-name". Please not the hash (#) character.
