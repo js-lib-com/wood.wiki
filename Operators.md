@@ -7,7 +7,22 @@ In an aggregation relation, child reference is used by parent component to decla
 </body>
 ```
 
-## wood:param
+## Relation Parameter
+Uses `wood:param="title:Dialog Title"` operator.
+
+
+```html
+<body xmlns:wood="js-lib.com/wood">
+	<div wood:compo="res/compo/dialog" wood:param="title:Dialog Title"></section>
+</body>
+```
+
+```html
+<div>
+	<h3>@param/title</h3>
+	...
+</div>
+```
 
 ## wood:template
 
