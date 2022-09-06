@@ -22,7 +22,7 @@ It always uses forward slash as path separator and is always relative. For [widg
 Component path is used by [WOOD](#wood) operators to reference components, e.g. `wood:compo="component/path"` or `wood:template="template/path"`.
 
 ### Component Root
-Component root element is the root of the layout file.
+Component root element is the root of its layout file. Note that a component always has at least layout file.
 
 ### Content Component
 A specialized [component](#component) that define content for [editable elements](#editable-element) from a [template](#template). A content component extends or realizes the template. Without content component template is abstract and cannot be used for [page](#page) generation.
