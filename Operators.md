@@ -4,6 +4,7 @@ In an aggregation relation, child reference is used by parent component to decla
 ```html
 <body xmlns:wood="js-lib.com/wood">
 	<div wood:compo="res/compo/dialog"></section>
+	...
 </body>
 ```
 
@@ -25,6 +26,7 @@ Uses `wood:param="name:value;*"` operator. This operator accepts as argument a l
 ```html
 <body xmlns:wood="js-lib.com/wood">
 	<div wood:compo="res/compo/dialog" wood:param="title:Dialog Title"></section>
+	...
 </body>
 ```
 
@@ -50,8 +52,7 @@ Uses `wood:param="name:value;*"` operator. This operator accepts as argument a l
 ```html
 <embed wood:template="res/template/page" xmlns:wood="js-lib.com/wood">
 	<section wood:content="section">
-		<h2>Section Title</h2>
-		<p>Section content...</p>
+		...
 	</section>
 </embed>
 ```
