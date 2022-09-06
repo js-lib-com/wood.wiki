@@ -2,14 +2,18 @@ It is allowed to aggregate a component that on its turn implements a template, i
 
 Page includes the content component with standard aggregation syntax `wood:compo="component"`, see [Aggregation](Aggregation).
 ```html
+<!-- parent component -->
 <body xmlns:wood="js-lib.com/wood">
 	<h1>Page Title</h1>
+	<!-- child reference element -->
 	<article wood:compo="component"></article>
 </body>
 ```
 
 Component has the component path _component_ and uses template fragment syntax to bind template editable, note `wood:template="template#section"` operator.
 ```html
+<!-- child component for page component -->
+<!-- content component for template component -->
 <section wood:template="template#section" xmlns:wood="js-lib.com/wood">
 	<h2>Section Title</h2>
 	<p>Section content...</p>
@@ -18,6 +22,7 @@ Component has the component path _component_ and uses template fragment syntax t
 
 Template has the template path _template_ and declares an editable named _section_. This editable is referenced by content component.
 ```html
+<!-- template component --> 
 <article xmlns:wood="js-lib.com/wood">
 	<h2>Article Title</h2>
 	<p>Article description.</p>
@@ -47,9 +52,12 @@ There is a simplified syntax that uses only two files: aggregating page and the 
 
 Page layout includes template and defines its content inline. Template syntax is the same as standard template but it applies to a descendant element, not on layout root, see [Template](Template). This example template has a single editable element; for multiple editables see [Multiple Editables](#multiple-editables).
 ```html
+<!-- parent component -->
 <body xmlns:wood="js-lib.com/wood">
 	<h1>Page Title</h1>
+	<!-- inline template -->
 	<article wood:template="template#section">
+		<!-- inline content -->
 		<h2>Section Title</h2>
 		<p>Section content...</p>
 	</article>
@@ -59,9 +67,11 @@ Page layout includes template and defines its content inline. Template syntax is
 
 Layout file for inline template uses the same syntax as with standard template: it has a root element and one or more editable elements.
 ```html
+<!-- template component -->
 <article xmlns:wood="js-lib.com/wood">
 	<h2>Article Title</h2>
 	<p>Article description.</p>
+	<!-- editable element -->
 	<section wood:editable="section"></section>
 </article>
 ```
@@ -87,13 +97,17 @@ Resulting built page is the same as in explicit syntax.
 ## Multiple Editables
 For template with multiple editable elements  is pretty much the same just replace template fragment syntax - `wood:template="template#section"`, with separated `wood:template="template"` operator for template path and one `wood:content="editable-name"` for each template editable.
 ```html
+<!-- page component -->
 <body xmlns:wood="js-lib.com/wood">
 	<h1>Page Title</h1>
+	<!-- inline template -->
 	<article wood:template="template">
+		<!-- inline content for first editable -->
 		<section wood:content="section1">
 			<h2>Section1 Title</h2>
 			<p>Section1 content...</p>
 		</section>	
+		<!-- inline content for second editable -->
 		<section wood:content="section2">
 			<h2>Section2 Title</h2>
 			<p>Section2 content...</p>
@@ -104,10 +118,13 @@ For template with multiple editable elements  is pretty much the same just repla
 
 Template with two editable elements named _section1_, respective _section2_.
 ```html
+<!-- template component -->
 <article xmlns:wood="js-lib.com/wood">
 	<h2>Article Title</h2>
 	<p>Article description.</p>
+	<!-- first editable element -->
 	<section wood:editable="section1"></section>
+	<!-- second editable element -->
 	<section wood:editable="section2"></section>
 </article>
 ```
