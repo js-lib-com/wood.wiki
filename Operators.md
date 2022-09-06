@@ -1,3 +1,11 @@
+WOOD uses just five operators to link components in structures of arbitrary complexity. Operators are declared using well known HTML attributes syntax; there is no programing language mixed in with some fancy syntax.
+
+- wood:compo="component/path"
+- wood:content="editable-name"
+- wood:editable="editable-name"
+- wood:template="template/path"
+- wood:param="name:value;*"
+
 ## Child Reference
 In an aggregation relation, child reference is used by parent component to declare the child component path. It uses `wood:compo="component/path"` operator; this operator has a single argument, the child [component path](Project#component-path).
 
