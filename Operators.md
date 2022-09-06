@@ -46,6 +46,7 @@ There is no formal limitation on templates inheritance hierarchy. A template can
 Template path operator uses syntax `wood:template="template/path"`
 
 ```html
+<!-- content component -->
 <embed wood:template="res/template/page" xmlns:wood="js-lib.com/wood">
 	...
 </embed>
@@ -64,12 +65,16 @@ For templates with a single editable element is possible to merge those two oper
 ## Editable Content
 
 ```html
+<!-- content component -->
 <embed wood:template="res/template/page" xmlns:wood="js-lib.com/wood">
+	<!-- content element -->
 	<section wood:content="section">
 		...
 	</section>
 </embed>
 ```
+
+Content component should provided content elements for all template editables. It is legal to have editables not provided but in this case content component becomes a template on it turn.
 
 ## Relation Parameters
 Uses `wood:param="name:value;*"` operator. This operator accepts as argument a list of parameters separated by semicolon (;). A parameter is a name, value tuplu separated by colon (:). Semicolon at the list end is optional.
