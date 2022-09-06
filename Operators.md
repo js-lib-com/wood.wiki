@@ -4,8 +4,8 @@ WOOD uses just five operators to link components in structures of arbitrary comp
 |------|--------|-------------|
 | [Child Reference](#child-refrence) | wood:compo="component/path" | Child component path for an aggregation |
 | [Editable Declaration](#editable-declaration) | wood:editable="editable-name" | Declare an editable element in a template |
-| [Template Reference](#template-reference) | [wood:template="template/path" | Template path for inheritance |
-| [Editable Content](#editable-content) | [wood:content="editable-name" | Template editable content |
+| [Template Reference](#template-reference) | [wood:template="template/path" | Template path for template binding |
+| [Editable Content](#editable-content) | [wood:content="editable-name" | Provide content for template editable element |
 | [Relation Parameters](#relation-parameters) | [wood:param="name:value;*" | Parameters for child and template components |
 
 ## Child Reference
