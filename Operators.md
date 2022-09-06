@@ -108,18 +108,32 @@ Resulting operator has syntax `wood:template="template/path#editable-name"`, ins
 This syntax can replace both [template reference](#template-reference) and [inline template](#inline-template). For details see [Template Fragment](Template-Fragment).
 
 ## Relation Parameters
-Uses `wood:param="name:value;*"` operator. This operator accepts as argument a list of parameters separated by semicolon (;). A parameter is a name, value tuplu separated by colon (:). Semicolon at the list end is optional.
+In both aggregation and inheritance relations is possible for parent to define relation parameters using `wood:param="name:value;*"` operator. This operator accepts as argument a list of parameters separated by semicolon (;). A parameter is a name, value tuplu separated by colon (:). Semicolon at the list end is optional.
+
+Here is an example for an aggregation. On templates inheritance is similar. 
 
 ```html
+<!-- parent component -->
 <body xmlns:wood="js-lib.com/wood">
+	...
+	<!-- child component reference with parameter -->
 	<div wood:compo="res/compo/dialog" wood:param="title:Dialog Title"></section>
 	...
 </body>
 ```
 
+On _res/compo/dialog_ child component, parameter reference `@param/title` is text replaced with value provided by parent component. Parameter name should also match, in our example _title_.
+
 ```html
+<!-- child component -->
 <div>
+	<!-- parameter reference -->
 	<h3>@param/title</h3>
 	...
 </div>
 ```
+
+Parameter reference is allowed anywhere XML syntax allows a string.
+
+---
+Last updated 6/9/2022.
