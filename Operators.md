@@ -1,9 +1,9 @@
 WOOD uses just five operators to link components in structures of arbitrary complexity. Operators are declared using well known HTML attributes syntax; there is no programing language mixed in.
 
 - wood:compo="component/path"
-- wood:content="editable-name"
 - wood:editable="editable-name"
 - wood:template="template/path"
+- wood:content="editable-name"
 - wood:param="name:value;*"
 
 ## Child Reference
@@ -16,16 +16,6 @@ In an aggregation relation, child reference is used by parent component to decla
 </body>
 ```
 
-## Editable Content
-
-```html
-<embed wood:template="res/template/page" xmlns:wood="js-lib.com/wood">
-	<section wood:content="section">
-		...
-	</section>
-</embed>
-```
-
 ## Editable Declaration
 
 ```html
@@ -34,6 +24,34 @@ In an aggregation relation, child reference is used by parent component to decla
 	<section wood:editable="section"></section>
 	...
 </body>
+```
+
+## Template Reference
+Template path operator uses syntax `wood:template="template/path"`
+
+```html
+<embed wood:template="res/template/page" xmlns:wood="js-lib.com/wood">
+	...
+</embed>
+```
+
+## Template Fragment
+For templates with a single editable element is possible to merge those two operators into wood:template="template/path#editable-name". Please not the hash (#) character.
+
+```html
+<section wood:template="res/template/page#section" xmlns:wood="js-lib.com/wood">
+	...
+</section>
+```
+
+## Editable Content
+
+```html
+<embed wood:template="res/template/page" xmlns:wood="js-lib.com/wood">
+	<section wood:content="section">
+		...
+	</section>
+</embed>
 ```
 
 ## Relation Parameters
@@ -51,22 +69,4 @@ Uses `wood:param="name:value;*"` operator. This operator accepts as argument a l
 	<h3>@param/title</h3>
 	...
 </div>
-```
-
-## Template Fragment
-For templates with a single editable element is possible to merge those two operators into wood:template="template/path#editable-name". Please not the hash (#) character.
-
-```html
-<section wood:template="res/template/page#section" xmlns:wood="js-lib.com/wood">
-	...
-</section>
-```
-
-## Template Reference
-Template path operator uses syntax `wood:template="template/path"`
-
-```html
-<embed wood:template="res/template/page" xmlns:wood="js-lib.com/wood">
-	...
-</embed>
 ```
