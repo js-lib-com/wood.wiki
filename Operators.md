@@ -57,9 +57,23 @@ Multiple inheritance is not supported: a content component can have a reference 
 For templates with a single editable element is possible to merge those two operators into wood:template="template/path#editable-name". Please not the hash (#) character.
 
 ```html
+<!-- content component -->
 <section wood:template="res/template/page#section" xmlns:wood="js-lib.com/wood">
 	...
 </section>
+```
+
+## Inline Fragment
+
+```html
+<!-- parent component -->
+<body xmlns:wood="js-lib.com/wood">
+	...
+	<section wood:template="res/template/page#section">
+		<!-- inline content -->
+	</section>
+	...
+</body>
 ```
 
 ## Editable Content
