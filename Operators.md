@@ -7,6 +7,17 @@ In an aggregation relation, child reference is used by parent component to decla
 </body>
 ```
 
+## Template Reference
+Template path operator uses syntax `wood:template="template/path"`
+
+```html
+<embed wood:template="res/template/page" xmlns:wood="js-lib.com/wood">
+	...
+</embed>
+```
+
+## Template Fragment
+
 ## Relation Parameters
 Uses `wood:param="name:value;*"` operator. This operator accepts as argument a list of parameters separated by semicolon (;). A parameter is a name, value tuplu separated by colon (:). Semicolon at the list end is optional.
 
@@ -22,8 +33,6 @@ Uses `wood:param="name:value;*"` operator. This operator accepts as argument a l
 	...
 </div>
 ```
-
-## wood:template
 
 ## wood:editable
 
