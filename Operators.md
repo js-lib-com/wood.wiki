@@ -6,9 +6,9 @@ Operators are declared using well known HTML attributes syntax; there is no prog
 |------|--------|-------------|
 | [Child Reference](#child-refrence) | wood:compo="component/path" | Child component path for an aggregation |
 | [Editable Declaration](#editable-declaration) | wood:editable="editable-name" | Declare an editable element in a template |
-| [Template Reference](#template-reference) | [wood:template="template/path" | Template path for template binding from content component |
-| [Editable Content](#editable-content) | [wood:content="editable-name" | Provide content for template editable element |
-| [Relation Parameters](#relation-parameters) | [wood:param="name:value;*" | Parameters for child and template components |
+| [Template Reference](#template-reference) | wood:template="template/path" | Template path for template binding from content component |
+| [Editable Content](#editable-content) | wood:content="editable-name" | Provide content for template editable element |
+| [Relation Parameters](#relation-parameters) | wood:param="name:value;*" | Parameters for child and template components |
 
 ## Child Reference
 In an aggregation relation, child reference is used by parent component to declare the child component path. It uses `wood:compo="component/path"` operator; this operator has a single argument, the child [component path](Project#component-path).
