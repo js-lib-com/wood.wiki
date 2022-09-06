@@ -77,6 +77,9 @@ Syntax is identical with template reference, `wood:template="template/path"`, in
 Inline content declared into parent component is injected into template and resulting layout replace source inline template in place.
 
 ## Editable Content
+Editable content operator is used by content components to define content for a template editables. It has syntax `wood:content="editable-name"`, where editable name should match a template editable element name.
+
+This operator is always used in conjunction with [template reference](#template-reference) operator, that should be declared on root element. For templates with single editable there is an operator that combines template reference and editable content - see [template fragment](#template-fragment).
 
 ```html
 <!-- content component -->
