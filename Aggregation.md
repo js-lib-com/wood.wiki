@@ -7,6 +7,11 @@ For child components aggregation use wood:compo operator. There is also the opti
 ## Aggregation Anatomy
 ![](images/aggregation-anatomy.svg)
 
+## Build Process
+Build tool gets the component path for parent component and loads the child; remember that parent component has a reference to its children declared with `wood:compo="component/path"` operator. Then build tool replace component reference element with child component and takes care to merge attributes from child component root and parent child reference elements. If an attribute is present on both, parent component takes precedence.
+
+Beside merging layout files build tool also copy scripts, styles and resources to site file system, for both parent and child component.
+
 ## Code Sample
 Here is the HTML code for above diagram.
 
