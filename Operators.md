@@ -2,11 +2,11 @@ WOOD uses just five operators to link components in structures of arbitrary comp
 
 | Name | Syntax | Description |
 |------|--------|-------------|
-| [Child Reference](#child-refrence) | wood:compo="component/path" | Declare child component path for an aggregation |
-| [Editable Declaration](#editable-declaration) | wood:editable="editable-name" |
-| [Template Reference](#template-reference) | [wood:template="template/path" |
-| [Editable Content](#editable-content) | [wood:content="editable-name" |
-| [Relation Parameters](#relation-parameters) | [wood:param="name:value;*" |
+| [Child Reference](#child-refrence) | wood:compo="component/path" | Child component path for an aggregation |
+| [Editable Declaration](#editable-declaration) | wood:editable="editable-name" | Name of template editable element |
+| [Template Reference](#template-reference) | [wood:template="template/path" | Template path for inheritance |
+| [Editable Content](#editable-content) | [wood:content="editable-name" | Template editable content |
+| [Relation Parameters](#relation-parameters) | [wood:param="name:value;*" | Parameters for child and template components |
 
 ## Child Reference
 In an aggregation relation, child reference is used by parent component to declare the child component path. It uses `wood:compo="component/path"` operator; this operator has a single argument, the child [component path](Project#component-path).
