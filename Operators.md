@@ -60,7 +60,7 @@ Multiple inheritance is not supported: a content component can have a reference 
 ## Inline Template
 This operator is a variant for [template reference](#template-reference) that declares an aggregation with inheritance. See [Inline Template](Inline-Template) for more details.
 
-Syntax is identical with template reference, `wood:template="template/path"`, including argument. Build tool knows it is an inline template because is declared on a descendant element but not on the root.
+Syntax is identical with template reference, `wood:template="template/path"`. Build tool knows it is an inline template because is declared on a descendant element but not on the root.
 
 ```html
 <!-- parent component -->
