@@ -20,7 +20,7 @@ This operator is used into parent component, that is, the component that include
 <!-- parent component -->
 <body xmlns:wood="js-lib.com/wood">
 	...
-	<!-- child component reference -->
+	<!-- child reference element -->
 	<div wood:compo="res/compo/dialog"></div>
 	...
 </body>
