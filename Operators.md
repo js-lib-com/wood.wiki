@@ -105,7 +105,7 @@ Resulting operator has syntax `wood:template="template/path#editable-name"`, ins
 </section>
 ```
 
-For details see [Template Fragment](Template-Fragment).
+This syntax can replace both [template reference](#template-reference) and [inline template](#inline-template). For details see [Template Fragment](Template-Fragment).
 
 ## Relation Parameters
 Uses `wood:param="name:value;*"` operator. This operator accepts as argument a list of parameters separated by semicolon (;). A parameter is a name, value tuplu separated by colon (:). Semicolon at the list end is optional.
