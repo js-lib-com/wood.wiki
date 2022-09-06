@@ -11,7 +11,7 @@ In an aggregation relation, child reference is used by parent component to decla
 
 ```html
 <body xmlns:wood="js-lib.com/wood">
-	<div wood:compo="res/compo/dialog"></section>
+	<div wood:compo="res/compo/dialog"></div>
 	...
 </body>
 ```
