@@ -43,7 +43,7 @@ This operator is the base for OOP inheritance via templates. A template is a com
 There is no formal limitation on templates inheritance hierarchy. A template can inherit from another template creating an arbitrary long templates chain; but multiple inheritance is not supported.
 
 ## Template Reference
-Template path operator uses syntax `wood:template="template/path"`
+In order for content components to provide implementation for template editables, it needs to know the template path. For that uses `wood:template="template/path"` operator that has a single argument, namely the template path. Template path should point to an existing template otherwise build process will fail.
 
 ```html
 <!-- content component -->
@@ -51,6 +51,9 @@ Template path operator uses syntax `wood:template="template/path"`
 	...
 </embed>
 ```
+
+Template reference is always declared on content component root element. This is in contrast with [inline template](#inline-template) that is declared on a descendant element.
+
 Multiple inheritance is not supported: a content component can have a reference to a single template.
 
 ## Template Fragment
@@ -63,12 +66,13 @@ For templates with a single editable element is possible to merge those two oper
 </section>
 ```
 
-## Inline Fragment
+## Inline Template
 
 ```html
 <!-- parent component -->
 <body xmlns:wood="js-lib.com/wood">
 	...
+	<!-- inline template -->
 	<section wood:template="res/template/page#section">
 		<!-- inline content -->
 	</section>
