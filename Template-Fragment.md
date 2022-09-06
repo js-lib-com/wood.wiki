@@ -49,5 +49,7 @@ Template fragment syntax can also be used for inline templating. Here we provide
 </body>
 ```
 
+For details see [Inline Template](Inline-Template).
+
 ---
 Last updated 5/9/2022.
