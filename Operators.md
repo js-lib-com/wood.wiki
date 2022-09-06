@@ -74,7 +74,7 @@ Syntax is identical with template reference, `wood:template="template/path"`, in
 </body>
 ```
 
-Inline content declared into parent component is injected into template and resulting layout replace inline template in place.
+Inline content declared into parent component is injected into template and resulting layout replace source inline template in place.
 
 ## Editable Content
 
