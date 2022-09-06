@@ -36,15 +36,15 @@ It declares both template path and the editable name with a single operator. Als
 Note that in this case attributes declared on root element are merged with editable element attributes from template. Remember that attributes of `embed` root element are ignored.
 
 ## Inline Fragment
-Template fragment syntax can also be used for inline templating.
+Template fragment syntax can also be used for inline templating. Here we provide inline content for template _template/article_ that has an editable element _section_.
 
 ```html
 <body xmlns:wood="js-lib.com/wood">
 	<h1>Body Title</h1>
-	<section wood:template="template#section">
+	<article wood:template="template/article#section">
 		<h2>Section Title</h2>
 		<p>Section content...</p>
-	</section>
+	</article>
 	<footer>copyright (c) 2022</footer>
 </body>
 ```
