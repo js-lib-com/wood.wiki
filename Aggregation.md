@@ -7,9 +7,11 @@ Parent define the component path to child and optional relation parameters. Chil
 Generated layout has content from both parent and child components.
 
 ## Aggregation Anatomy
-Parent component has an empty child reference element used to define child component path using `wood:compo="component/path"` operator and ,optional, relation parameters - note `wood:param="name:value;*"` operator.
+Parent component has an empty child reference element used to define child component path using `wood:compo="component/path"` operator and, optionally, to declare relation parameters - note `wood:param="name:value;*"` operator.
 
-For child components aggregation use wood:compo operator. There is also the option to define layout parameters with wood:param when declare template or child components. Layout parameters are used on template and child component allowing customizing a component reused in multiple places.
+Child reference element from parent and child component root should have the same tag; attributes from both elements are merged. See [Attributes Merging](Attributes-Merging).
+
+Child component has parameter reference matching parent parameter name. Parent parameter value is used to text replace child parameter reference.
 
 ![](images/aggregation-anatomy.svg)
 
