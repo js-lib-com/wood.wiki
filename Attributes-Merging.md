@@ -8,7 +8,7 @@ Merging algorithm follow these rules:
 - for _class_ attributes create a set from all classes from both target and embedded elements, in no particular order.
 
 ## Aggregation
-On aggregation, attributes from child reference element on parent are merged with attributes from child component root element. On attribute name collision parent takes precedence.
+On aggregation, attributes from child reference element on parent are merged with attributes from child component root element.
 
 In this case _target_ is the parent component whereas _embedded_ is the child component. Therefore, on attribute name collision child reference element from parent takes precedence.
 
