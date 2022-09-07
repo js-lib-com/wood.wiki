@@ -21,6 +21,8 @@ Component has the component path _component_ and uses template fragment syntax t
 ```
 
 Template has the template path _template_ and declares an editable named _section_. This editable is referenced by content component.
+
+`compo/article`
 ```html
 <!-- template component -->
 <!-- compo/article --> 
