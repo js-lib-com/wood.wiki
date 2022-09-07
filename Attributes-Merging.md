@@ -18,6 +18,8 @@ On aggregation attributes from child reference element on parent are merged with
 <section id="child" class="section"></section>
 ```
 
+On resulting layout, colliding _id_ attribute has value from parent component and _class_ attribute sum up both parent and child classes.
+
 ```html
 <article>
 	<section id="parent" class="section text"></section>
