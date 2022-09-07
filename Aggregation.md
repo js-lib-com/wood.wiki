@@ -11,7 +11,7 @@ Parent component has an empty child reference element used to define child compo
 
 Child reference element from parent and child component root should have the same tag; attributes from both elements are merged. See [Attributes Merging](Attributes-Merging).
 
-Child component has parameter reference matching parent parameter name. Parent parameter value is used to text replace child parameter reference. Parameter references from child component can appear anywhere XML text is allowed.
+Child component has parameter reference matching parent parameter name. Parent parameter value is used to text replace the child parameter reference. Parameter references from child component can appear anywhere XML text is allowed.
 
 ![](images/aggregation-anatomy.svg)
 
