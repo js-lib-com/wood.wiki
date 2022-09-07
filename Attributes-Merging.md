@@ -30,3 +30,31 @@ On resulting layout, colliding _id_ attribute has value from parent component an
 ```
 
 ## Template
+
+```html
+<!-- template component template/page -->
+<body xmlns:wood="js-lib.com/wood">
+	<!-- editable element -->
+	<section id="section1" class="first" wood:editable="section1"></section>
+	<!-- editable element -->
+	<section id="section2" class="second" wood:editable="section2"></section>
+</body>
+```
+
+```html
+<!-- content component -->
+<embed wood:template="template/page" xmlns:wood="js-lib.com/wood">
+	<!-- content element -->
+	<section id="content1" class="text1" wood:content="section1"></section>
+	<!-- content element -->
+	<section id="content2" class="text2" wood:content="section2"></section>
+</embed>
+```
+
+And here is the resulting page:
+```html
+<body>
+	<section id="content1" class="section1 text1"></section>
+	<section id="content2" class="section2 text2"></section>
+</body>
+```
