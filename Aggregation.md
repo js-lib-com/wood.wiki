@@ -15,7 +15,7 @@ If parameters are provided, see `wood:param="name=value;"` operator, build injec
 Beside merging layout files build tool also copy scripts, styles and resources to site file system, for both parent and child components.
 
 ## Code Sample
-Here is the HTML code for above diagram.
+Here is the HTML code for above diagram. Parent component _compo/article_ uses child reference element to declare child component path and to declare parameter _title_.
 
 ```html
 <!-- parent component compo/article -->
@@ -25,6 +25,8 @@ Here is the HTML code for above diagram.
 	<section wood:compo="compo/section" wood:param="title:Section Title"></section>
 </article>
 ```
+
+Child component _compo/section_ has a parameter reference with the name matching parent parameter name, _title_. Parameter reference is text replaced with value provided by parent.
 
 ```html
 <!-- child component compo/section -->
