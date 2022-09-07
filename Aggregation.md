@@ -37,7 +37,7 @@ Child component _compo/section_ has a parameter reference with the name matching
 </section>
 ```
 
-And here is the resulting page. Elements from both parent and child components are included into resulting layout, an attributes from child reference (on parent) and child component root elements are merged. Parameter reference from child component is replaced with value provided by parent.
+And here is the resulting layout. Elements from both parent and child components are included into resulting layout, an attributes from child reference (on parent) and child component root elements are merged. Parameter reference from child component is replaced with value provided by parent.
 
 ```html
 <article>
