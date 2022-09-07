@@ -18,16 +18,16 @@ Beside merging layout files build tool also copy scripts, styles and resources t
 Here is the HTML code for above diagram.
 
 ```html
-<!-- parent component res/compo/article -->
+<!-- parent component compo/article -->
 <article xmlns:wood="js-lib.com/wood">
 	<h1>Article Title</h1>
 	<!-- child reference element -->
-	<section wood:compo="res/compo/section" wood:param="title:Section Title"></section>
+	<section wood:compo="compo/section" wood:param="title:Section Title"></section>
 </article>
 ```
 
 ```html
-<!-- child component res/compo/section -->
+<!-- child component compo/section -->
 <section>
 	<!-- parameter reference -->
 	<h2>@param/title</h2>
