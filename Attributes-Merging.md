@@ -35,9 +35,9 @@ On resulting layout, colliding _id_ attribute has value from parent component an
 <!-- template component template/page -->
 <body xmlns:wood="js-lib.com/wood">
 	<!-- editable element -->
-	<section id="section1" class="first" wood:editable="section1"></section>
+	<section id="first-section" class="section1" wood:editable="section1"></section>
 	<!-- editable element -->
-	<section id="section2" class="second" wood:editable="section2"></section>
+	<section id="second-section" class="section2" wood:editable="section2"></section>
 </body>
 ```
 
