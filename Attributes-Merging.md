@@ -10,7 +10,7 @@ Merging algorithm follow these rules:
 ## Aggregation
 On aggregation, attributes from child reference element on parent are merged with attributes from child component root element.
 
-In this case _target_ is the parent component whereas _embedded_ is the child component. Therefore, on attribute name collision child reference element from parent takes precedence.
+In this case _target_ is the parent component whereas _embedded_ is the child. Therefore, on attribute name collision child reference element from parent takes precedence.
 
 ```html
 <!-- compo/article/article.htm -->
