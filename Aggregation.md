@@ -1,4 +1,4 @@
-OOP aggregation, inclusion in WOOD parlance, is the process of including a child component into a parent. It can be a recursive process allowing creation of trees of components with arbitrary complexity.
+OOP aggregation, inclusion in WOOD parlance, is the process of inserting a child component into a parent. It can be a recursive process allowing creation of trees of components with arbitrary complexity.
 
 Parent define the component path to child and optional relation parameters. Child component has references for parameters provided by parent, if any.
 
