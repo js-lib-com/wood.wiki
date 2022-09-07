@@ -1,4 +1,4 @@
-In both aggregation and template we have source and target elements involved in relation definition. These elements can have attributes and build tool takes care to merge them into resulting layout.
+In both aggregation and inheritance we have source and target elements involved in relation definition. These elements can have attributes and build tool takes care to merge them into resulting layout.
 
 Merging algorithm follow these rules:
 - all attributes from both source and target elements are copied into resulting layout,
