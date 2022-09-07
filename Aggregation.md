@@ -1,10 +1,14 @@
 Aggregation is the process of including a child component into a parent. It is a recursive process creating trees of components with arbitrary complexity.
 
-For child components aggregation use wood:compo operator. There is also the option to define layout parameters with wood:param when declare template or child components. Layout parameters are used on template and child component allowing customizing a component reused in multiple places.
+Parent component define the component path to child and optional relation parameters. Child component has references for parameters provided by parent, if any.
 
 ![](images/aggregation-concept.svg)
 
+Generated layout has content from both parent and child components.
+
 ## Aggregation Anatomy
+For child components aggregation use wood:compo operator. There is also the option to define layout parameters with wood:param when declare template or child components. Layout parameters are used on template and child component allowing customizing a component reused in multiple places.
+
 ![](images/aggregation-anatomy.svg)
 
 ## Build Process
