@@ -1,10 +1,14 @@
-Aggregation is the process of including a child component into a parent. It is a recursive process creating trees of components with arbitrary complexity.
+Aggregation is the process of including a child component into a parent. It can be a recursive process allowing creation of trees of components with arbitrary complexity.
 
-For child components aggregation use wood:compo operator. There is also the option to define layout parameters with wood:param when declare template or child components. Layout parameters are used on template and child component allowing customizing a component reused in multiple places.
+Parent define the component path to child and optional relation parameters. Child component has references for parameters provided by parent, if any.
 
 ![](images/aggregation-concept.svg)
 
+Generated layout has content from both parent and child components.
+
 ## Aggregation Anatomy
+For child components aggregation use wood:compo operator. There is also the option to define layout parameters with wood:param when declare template or child components. Layout parameters are used on template and child component allowing customizing a component reused in multiple places.
+
 ![](images/aggregation-anatomy.svg)
 
 ## Build Process
@@ -15,42 +19,36 @@ If parameters are provided, see `wood:param="name=value;"` operator, build injec
 Beside merging layout files build tool also copy scripts, styles and resources to site file system, for both parent and child components.
 
 ## Code Sample
-Here is the HTML code for above diagram.
+Here is the HTML code for above diagram. Parent component _compo/article_ uses child reference element to declare child component path and to declare parameter _title_.
 
-`res/template/page/page.htm`
 ```html
-<body xmlns:wood="js-lib.com/wood">
-	<h1>Page Title</h1>
-	<div wood:compo="res/compo/dialog" wood:param="title:Dialog Title"></section>
-</body>
+<!-- parent component compo/article -->
+<article xmlns:wood="js-lib.com/wood">
+	<h1>Article Title</h1>
+	<!-- child reference element -->
+	<section id="first" class="text" wood:compo="compo/section" wood:param="title:Section Title"></section>
+</article>
 ```
 
-`res/compo/dialog/dialog.htm`
+Child component _compo/section_ has a parameter reference with the name matching parent parameter name, _title_. Parameter reference is text replaced with value provided by parent.
+
 ```html
-<div>
-	<div class="close"></div>
-	<h3>@param/title</h3>
-	<form>
-		<input type="text" name="user-name" />
-		<input type="password" name="password" />
-	</form>	
-	<button>Save</button>
-</div>
+<!-- child component compo/section -->
+<section class="section">
+	<!-- parameter reference -->
+	<h2>@param/title</h2>
+	<p>Section content</p>
+</section>
 ```
 
-And here is the resulting page:
+And here is the resulting layout. Elements from both parent and child components are included into resulting layout, an attributes from child reference and from child component root are merged. Parameter reference from child component is replaced with value provided by parent.
 
 ```html
-<body>
-	<h1>Page Title</h1>
-	<div>
-		<div class="close"></div>
-		<h3>Dialog Title</h3>
-		<form>
-			<input type="text" name="user-name" />
-			<input type="password" name="password" />
-		</form>	
-		<button>Save</button>
-	</div>
-</body>
+<article>
+	<h1>Article Title</h1>
+	<section id="first" class="section text">
+		<h2>Section Title</h2>
+		<p>Section content</p>
+	</section>
+</article>
 ```

@@ -8,6 +8,8 @@ In OOP sense, template is an abstract component and cannot be be used by itself 
 
 Build tool gets the component path for content component and loads defined template; for that content component define a reference to parent template. Then build tool copy content to template editable identified by name. Resulting file contains both template inherited layout and injected editable content.
 
+Template is live; all changes performed on a template are reflected into all implementing content components, of course on next build.
+
 ## Template Anatomy
 Template is a component and has the same files set on its own directory. The only particularity is that template layout file has editable elements.
 
@@ -28,10 +30,13 @@ Beside merging layout files build tool also copy scripts, styles and resources t
 ## Sample Code
 Here is a page template that provides navigation bar, page title and footer. It has two editable elements for text section and a dialog box named _text_, respectiv _dialog_. Template path is _res/template/page_.
 ```html
+<!-- template component -->
 <body xmlns:wood="js-lib.com/wood">
 	<nav><a href="home">Home</a><a href="about">About</a></nav>	
 	<h1>Page Title</h1>
+	<!-- editable element -->
 	<section wood:editable="text"></section>
+	<!-- editable element -->
 	<div class="hidden" wood:editable="dialog"></div>
 	<footer>copyright (c) 2022</footer>
 </body>
@@ -39,19 +44,22 @@ Here is a page template that provides navigation bar, page title and footer. It 
 
 Content component provides content for template editables. Layout root has `embed` tag and is not included into built layout.
 ```html
+<!-- content component -->
 <embed wood:template="res/template/page" xmlns:wood="js-lib.com/wood">
-    <section wood:content="text">
-	    <h2>Section Title</h2>
-	    <p>Section content...</p>
-    </section>
-    <div class="dialog" wood:content="dialog">
-	    <div class="close"></div>
-	    <form>
-		    <input type="text" name="user-name" />
-		    <input type="password" name="password" />
-	    </form>	
-	    <button>Save</button>
-    </div>
+	<!-- content element -->
+	<section wood:content="text">
+		<h2>Section Title</h2>
+		<p>Section content...</p>
+	</section>
+	<!-- content element -->
+	<div class="dialog" wood:content="dialog">
+		<div class="close"></div>
+		<form>
+			<input type="text" name="user-name" />
+			<input type="password" name="password" />
+		</form>	
+		<button>Save</button>
+	</div>
 </embed>
 ```
 

@@ -1,6 +1,6 @@
 WOOD stands for **Web Object Oriented Development** and is a command line build tool for user interfaces, based on W3C technologies: HTML and CSS, and plain ECMA Script. Its main goal is to move runtime components consolidation on build time. For that WOOD tool delivers a standard W3C site.  
 
-It is based on HTML components, linked in structures of  arbitrary complexity by only five WOOD operators. Operators are declared using well known HTML attributes syntax. There is no programing language mixed in the HTML components using some fancy syntax - just pure HTML. Final HTML pages are created by build tool at development phase, __not on runtime__.
+It is based on HTML components, linked in structures of  arbitrary complexity by only six WOOD operators. Operators are declared using well known HTML attributes syntax. There is no programing language mixed in the HTML components using some fancy syntax - just pure HTML. Final HTML pages are created by build tool at development phase, __not on runtime__.
 
 ## Component
 WOOD promotes an object oriented development paradigm using decomposition of complex user interfaces into user interface components - for short, components. Component is the base unit for code reusability that keeps all its files together, in the component directory. A component can inherit from a component with editable elements - named template, and can aggregate child components. A child component can be reused between multiple parent components. 
