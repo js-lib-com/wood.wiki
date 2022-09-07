@@ -1,6 +1,9 @@
 In both aggregation and template we have source and target elements involved in relation definition. These elements can have attributes and build tool takes care to merge them into resulting layout.
 
-If attributes collide the general rule is for source to take precedence.
+Merging algorithm follow these rules:
+- all attributes from both source and target elements are copied into resulting layout,
+- if attribute name collides source to takes precedence,
+- for _class_ attributes add together all classes in no particular order.
 
 ## Aggregation
 On aggregation attributes from child reference element on parent are merged with attributes from child component root element. On attribute name collision parent takes precedence.
