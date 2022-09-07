@@ -90,6 +90,9 @@ And here is the resulting page:
 
 ## Inline Template
 
+## Inline Fragment
+Inline fragment is a template with a single editable referred from content component by [template fragment](Template-Fragment) syntax.
+
 ```html
 <!-- page/index/index.htm -->
 <!-- parent component -->
