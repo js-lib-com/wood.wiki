@@ -14,7 +14,7 @@ Note that page includes the _compo/section_ component that will be replaced by _
 </body>
 ```
 
-Component has the component path _compo/section_ and uses template fragment syntax to bind template editable, note `wood:template="compo/article#section"` operator.
+Component has the component path _compo/section_ and uses [template fragment](Template-Fragment) syntax to bind template editable, note `wood:template="compo/article#section"` operator.
 
 ```html
 <!-- compo/section/section.htm -->
