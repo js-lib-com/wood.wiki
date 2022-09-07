@@ -1,6 +1,6 @@
 It is allowed to aggregate a component that on its turn implements a template, in which case we have three files: aggregating page where component is included, component itself and component template.
 
-Page includes the content component with standard aggregation syntax `wood:compo="component"`, see [Aggregation](Aggregation).
+Article page includes the content component with standard aggregation syntax `wood:compo="compo/section"`, see [Aggregation](Aggregation). Note that page includes the _compo/section_ component that will be replaced by _compo/article_ template with _compo/section_ component inside.
 ```html
 <!-- page/article/article.htm -->
 <!-- parent component -->
