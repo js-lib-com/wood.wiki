@@ -117,6 +117,8 @@ In this case _target_ is the parent component whereas _embedded_ is the template
 </article>
 ```
 
+On resulting layout, colliding _id_ attribute has value from parent component and _class_ attribute sum up both parent and child classes.
+
 ```html
 <body>
 	<article>
