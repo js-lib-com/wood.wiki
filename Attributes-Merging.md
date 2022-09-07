@@ -104,9 +104,9 @@ In this case _target_ is the parent component whereas _embedded_ is the template
 	<!-- inline template element -->
 	<article wood:template="template/article">
 		<!-- inline content element -->
-		<section id="article1" class="inline1" wood:content="section1"></section>	
+		<section id="section1" class="inline1" wood:content="section1"></section>	
 		<!-- inline content element -->
-		<section id="article2" class="inline2" wood:content="section2"></section>	
+		<section id="section2" class="inline2" wood:content="section2"></section>	
 	</article>
 </body>
 ```
@@ -116,9 +116,9 @@ In this case _target_ is the parent component whereas _embedded_ is the template
 <!-- template component -->
 <article xmlns:wood="js-lib.com/wood">
 	<!-- editable element -->
-	<section id="section1" class="editable1" wood:editable="section1"></section>
+	<section id="article1" class="editable1" wood:editable="section1"></section>
 	<!-- editable element -->
-	<section id="section2" class="editable2"  wood:editable="section2"></section>
+	<section id="article2" class="editable2"  wood:editable="section2"></section>
 </article>
 ```
 
@@ -127,8 +127,8 @@ On resulting layout, colliding _id_ attributes has value from parent component a
 ```html
 <body>
 	<article>
-		<section id="article1" class="inline1 editable1"></section>
-		<section id="article2" class="inline2 editable2"></section>
+		<section id="section1" class="inline1 editable1"></section>
+		<section id="section2" class="inline2 editable2"></section>
 	</article>
 </body>
 ```
@@ -143,7 +143,7 @@ In this case _target_ is the parent component whereas _embedded_ is the template
 <!-- parent component -->
 <body xmlns:wood="js-lib.com/wood">
 	<!-- inline template element -->
-	<section id="article" class="inline" wood:template="template/article#section"></section>
+	<section id="section" class="inline" wood:template="template/article#section"></section>
 </body>
 ```
 
@@ -152,7 +152,7 @@ In this case _target_ is the parent component whereas _embedded_ is the template
 <!-- template component -->
 <article xmlns:wood="js-lib.com/wood">
 	<!-- editable element -->
-	<section id="section" class="editable" wood:editable="section"></section>
+	<section id="article" class="editable" wood:editable="section"></section>
 </article>
 ```
 
@@ -161,7 +161,7 @@ On resulting layout, colliding _id_ attribute has value from parent component an
 ```html
 <body>
 	<article>
-		<section id="article" class="inline editable"></section>
+		<section id="section" class="inline editable"></section>
 	</article>
 </body>
 ```
