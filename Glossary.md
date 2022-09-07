@@ -11,7 +11,7 @@ An [WOOD](#wood) [component](#component) can include child components in a tree 
 In an aggregation relation, child component is the included one. Any concrete component can be child component; there is no special operator to mark a component as child. Anyway note that template is an abstract component therefore cannot qualify as child component.
 
 ### Child Reference
-Child reference element, for short child reference, is an element from parent component that declare an aggregation. It is used to declare child component path, using `wood:compo="component/path"` operator. Optionally, child reference element can declare relation parameters with `wood:param="name:value;*"` operator.
+Child reference element, for short child reference, is an element from parent component that declare an aggregation. It is used to declare child component path, using `wood:compo="component/path"` operator. Optionally, child reference element can define relation parameters with `wood:param="name:value;*"` operator.
 
 Child reference and child component root elements should have the same tag name.
 
