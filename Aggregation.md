@@ -17,9 +17,8 @@ Beside merging layout files build tool also copy scripts, styles and resources t
 ## Code Sample
 Here is the HTML code for above diagram.
 
-`res/template/page/page.htm`
 ```html
-<!-- parent component -->
+<!-- parent component res/template/page/page.htm -->
 <body xmlns:wood="js-lib.com/wood">
 	<h1>Page Title</h1>
 	<!-- child reference element -->
@@ -27,9 +26,8 @@ Here is the HTML code for above diagram.
 </body>
 ```
 
-`res/compo/dialog/dialog.htm`
 ```html
-<!-- child component -->
+<!-- child component res/compo/dialog/dialog.htm -->
 <div>
 	<div class="close"></div>
 	<!-- parameter reference -->
