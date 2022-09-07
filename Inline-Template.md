@@ -1,6 +1,9 @@
 It is allowed to aggregate a component that on its turn implements a template, in which case we have three files: aggregating page where component is included, component itself and component template.
 
-Article page includes the content component with standard aggregation syntax `wood:compo="compo/section"`, see [Aggregation](Aggregation). Note that page includes the _compo/section_ component that will be replaced by _compo/article_ template with _compo/section_ component inside.
+Article page includes the child component with standard aggregation syntax `wood:compo="compo/section"`, see [Aggregation](Aggregation). Page does not care that _compo/section_ component uses a template.
+
+Note that page includes the _compo/section_ component that will be replaced by _compo/article_ template with _compo/section_ component inside.
+
 ```html
 <!-- page/article/article.htm -->
 <!-- parent component -->
@@ -11,18 +14,20 @@ Article page includes the content component with standard aggregation syntax `wo
 </body>
 ```
 
-Component has the component path _component_ and uses template fragment syntax to bind template editable, note `wood:template="template#section"` operator.
+Component has the component path _compo/section_ and uses template fragment syntax to bind template editable, note `wood:template="compo/article#section"` operator.
+
 ```html
 <!-- compo/section/section.htm -->
-<!-- child component for page component -->
-<!-- content component for template component -->
+<!-- child component for page/article component -->
+<!-- content component for compo/article template -->
 <section wood:template="compo/article#section" xmlns:wood="js-lib.com/wood">
 	<h2>Section Title</h2>
 	<p>Section content...</p>
 </article>
 ```
 
-Template has the template path _template_ and declares an editable named _section_. This editable is referenced by content component.
+Template has the template path _compo/article_ and declares an editable named _section_. This editable is referenced by content component.
+
 ```html
 <!-- compo/article/article.htm --> 
 <!-- template component -->
@@ -34,6 +39,7 @@ Template has the template path _template_ and declares an editable named _sectio
 ```
 
 Page resulted from build.
+
 ```html
 <body>
 	<h1>Page Title</h1>
