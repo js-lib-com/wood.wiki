@@ -93,9 +93,62 @@ And here is the resulting page:
 ```
 
 ## Inline Template
+```html
+<!-- page/article/article.htm -->
+<!-- page component -->
+<body xmlns:wood="js-lib.com/wood">
+	<h1>Page Title</h1>
+	<!-- inline template -->
+	<article wood:template="compo/article">
+		<!-- inline content for first editable -->
+		<section wood:content="section1">
+			<h2>Section1 Title</h2>
+			<p>Section1 content...</p>
+		</section>	
+		<!-- inline content for second editable -->
+		<section wood:content="section2">
+			<h2>Section2 Title</h2>
+			<p>Section2 content...</p>
+		</section>	
+	</article>
+</body>
+```
+
+Template with two editable elements named _section1_, respective _section2_.
+```html
+<!-- compo/article/article.htm -->
+<!-- template component -->
+<article xmlns:wood="js-lib.com/wood">
+	<h2>Article Title</h2>
+	<p>Article description.</p>
+	<!-- first editable element -->
+	<section wood:editable="section1"></section>
+	<!-- second editable element -->
+	<section wood:editable="section2"></section>
+</article>
+```
+
+Resulting layout will include both editable elements.
+```html
+<body>
+	<h1>Page Title</h1>
+	<article>
+		<h2>Article Title</h2>
+		<p>Article description.</p>
+		<section>
+			<h2>Section1 Title</h2>
+			<p>Section1 content...</p>
+		</section>
+		<section>
+			<h2>Section2 Title</h2>
+			<p>Section2 content...</p>
+		</section>
+	</article>
+</body>
+```
 
 ## Inline Fragment
-Inline fragment is a template with a single editable referred from content component by [template fragment](Template-Fragment) syntax. Attributes from inline template element on parent component are merged with attributes from template editable element.
+Inline fragment is an inline template with a single editable referred from content component by [template fragment](Template-Fragment) syntax. Attributes from inline template element on parent component are merged with attributes from template editable element.
 
 In this case _target_ is the parent component whereas _embedded_ is the template. Therefore, on attribute name collision inline template element from parent component takes precedence.
 
