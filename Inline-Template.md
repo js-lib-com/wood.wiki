@@ -26,7 +26,7 @@ Component has the component path _compo/section_ and uses [template fragment](Te
 </article>
 ```
 
-Template has the template path _compo/article_ and declares an editable named _section_. This editable is referenced by content component.
+Template has the template path _compo/article_ and declares an editable named _section_. This editable is referenced by content component _compo/section_.
 
 ```html
 <!-- compo/article/article.htm --> 
