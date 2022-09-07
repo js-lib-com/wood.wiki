@@ -7,7 +7,7 @@ Parent define the component path to child and optional relation parameters. Chil
 Generated layout has content from both parent and child components.
 
 ## Aggregation Anatomy
-Parent component has an empty child reference element used to define child component path using `wood:compo="component/path"` operator and, optionally, to declare relation parameters - note `wood:param="name:value;*"` operator.
+Parent component has an empty child reference element used to define child component path using `wood:compo="component/path"` operator and, optionally, to declare relation parameters - note `wood:param="name:value;*"` operator. See [Operators](Operators) for syntax details.
 
 Child reference element from parent and child component root should have the same tag; attributes from both elements are merged. See [Attributes Merging](Attributes-Merging).
 
