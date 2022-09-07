@@ -1,6 +1,6 @@
 Aggregation is the process of including a child component into a parent. It can be a recursive process allowing creation of trees of components with arbitrary complexity.
 
-Parent component define the component path to child and optional relation parameters. Child component has references for parameters provided by parent, if any.
+Parent define the component path to child and optional relation parameters. Child component has references for parameters provided by parent, if any.
 
 ![](images/aggregation-concept.svg)
 
