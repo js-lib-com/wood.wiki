@@ -7,7 +7,7 @@ Page includes the content component with standard aggregation syntax `wood:compo
 <body xmlns:wood="js-lib.com/wood">
 	<h1>Page Title</h1>
 	<!-- child reference element -->
-	<article wood:compo="component"></article>
+	<section wood:compo="compo/section"></section>
 </body>
 ```
 
@@ -16,7 +16,7 @@ Component has the component path _component_ and uses template fragment syntax t
 <!-- compo/section/section.htm -->
 <!-- child component for page component -->
 <!-- content component for template component -->
-<section wood:template="template#section" xmlns:wood="js-lib.com/wood">
+<section wood:template="compo/article#section" xmlns:wood="js-lib.com/wood">
 	<h2>Section Title</h2>
 	<p>Section content...</p>
 </article>
