@@ -1,12 +1,16 @@
-In both aggregation and inheritance we have source and target elements involved in relation definition. These elements can have attributes and build tool takes care to merge them into resulting layout.
+In both aggregation and inheritance we have a _target_ component that embeds a reusable component, in this context named _embedded_ component. Consequently, elements involved into relation definition from those two containers are named target and embedded elements.
+
+These elements can have attributes and build tool takes care to merge them into resulting layout.
 
 Merging algorithm follow these rules:
-- all attributes from both source and target elements are copied into resulting layout,
-- if attribute name collides source to takes precedence,
-- for _class_ attributes add together all classes from both source and target elements, in no particular order.
+- all attributes from both target and embedded elements are copied into resulting layout,
+- if attribute name collides target element takes precedence,
+- for _class_ attributes add together all classes from both target and embedded elements, in no particular order.
 
 ## Aggregation
-On aggregation attributes from child reference element on parent are merged with attributes from child component root element. On attribute name collision parent takes precedence.
+On aggregation, attributes from child reference element on parent are merged with attributes from child component root element. On attribute name collision parent takes precedence.
+
+In this case _target_ is the parent component whereas _embedded_ is the child component. Therefore, on attribute name collision child reference element from parent takes precedence.
 
 ```html
 <!-- compo/article/article.htm -->
