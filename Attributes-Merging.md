@@ -93,16 +93,19 @@ And here is the resulting page:
 ```
 
 ## Inline Template
+Attributes from inline content elements on parent component are merged with attributes from template editable elements, matching editable name.
+
+In this case _target_ is the parent component whereas _embedded_ is the template. Therefore, on attribute name collision inline content elements from parent component takes precedence.
 
 ```html
 <!-- page/article/article.htm -->
 <!-- page component -->
 <body xmlns:wood="js-lib.com/wood">
-	<!-- inline template -->
+	<!-- inline template element -->
 	<article wood:template="template/article">
-		<!-- inline content for first editable -->
+		<!-- inline content element -->
 		<section id="article1" class="inline1" wood:content="section1"></section>	
-		<!-- inline content for second editable -->
+		<!-- inline content element -->
 		<section id="article2" class="inline2" wood:content="section2"></section>	
 	</article>
 </body>
@@ -112,14 +115,15 @@ And here is the resulting page:
 <!-- template/article/article.htm -->
 <!-- template component -->
 <article xmlns:wood="js-lib.com/wood">
-	<!-- first editable element -->
+	<!-- editable element -->
 	<section id="section1" class="editable1" wood:editable="section1"></section>
-	<!-- second editable element -->
+	<!-- editable element -->
 	<section id="section2" class="editable2"  wood:editable="section2"></section>
 </article>
 ```
 
-Resulting layout will include both editable elements.
+On resulting layout, colliding _id_ attributes has value from parent component and _class_ attributes sum up both parent and template classes.
+
 ```html
 <body>
 	<article>
@@ -138,7 +142,7 @@ In this case _target_ is the parent component whereas _embedded_ is the template
 <!-- page/index/index.htm -->
 <!-- parent component -->
 <body xmlns:wood="js-lib.com/wood">
-	<!-- inline template -->
+	<!-- inline template element -->
 	<section id="article" class="inline" wood:template="template/article#section"></section>
 </body>
 ```
@@ -152,7 +156,7 @@ In this case _target_ is the parent component whereas _embedded_ is the template
 </article>
 ```
 
-On resulting layout, colliding _id_ attribute has value from parent component and _class_ attribute sum up both parent and child classes.
+On resulting layout, colliding _id_ attribute has value from parent component and _class_ attribute sum up both parent and template classes.
 
 ```html
 <body>
