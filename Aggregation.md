@@ -56,3 +56,6 @@ And here is the resulting layout. Elements from both parent and child components
 	</section>
 </article>
 ```
+
+---
+Last updated 7/9/2022.
