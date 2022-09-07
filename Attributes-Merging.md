@@ -58,3 +58,27 @@ And here is the resulting page:
 	<section id="content2" class="section2 text2"></section>
 </body>
 ```
+
+## Template Fragment
+
+```html
+<!-- template component template/page -->
+<body xmlns:wood="js-lib.com/wood">
+	<!-- editable element -->
+	<section id="section" class="section" wood:editable="section"></section>
+</body>
+```
+
+```html
+<!-- content component -->
+<section id="content" class="text" wood:template="template/page#section" xmlns:wood="js-lib.com/wood"></section>
+```
+
+And here is the resulting page:
+```html
+<body>
+	<section id="content" class="section text"></section>
+</body>
+```
+
+## Inline Template
