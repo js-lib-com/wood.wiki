@@ -5,7 +5,7 @@ These elements can have attributes and build tool takes care to merge them into 
 Merging algorithm follow these rules:
 - all attributes from both target and embedded elements are copied into resulting layout,
 - if attribute name collides target element takes precedence,
-- for _class_ attributes add together all classes from both target and embedded elements, in no particular order.
+- for _class_ attributes create a set from all classes from both target and embedded elements, in no particular order.
 
 ## Aggregation
 On aggregation, attributes from child reference element on parent are merged with attributes from child component root element. On attribute name collision parent takes precedence.
