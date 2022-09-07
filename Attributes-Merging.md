@@ -97,6 +97,8 @@ And here is the resulting page:
 ## Inline Fragment
 Inline fragment is a template with a single editable referred from content component by [template fragment](Template-Fragment) syntax.
 
+In this case _target_ is the parent component whereas _embedded_ is the template. Therefore, on attribute name collision inline template element from parent component takes precedence.
+
 ```html
 <!-- page/index/index.htm -->
 <!-- parent component -->
