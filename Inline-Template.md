@@ -2,6 +2,7 @@ It is allowed to aggregate a component that on its turn implements a template, i
 
 Page includes the content component with standard aggregation syntax `wood:compo="component"`, see [Aggregation](Aggregation).
 ```html
+<!-- page/article/article.htm -->
 <!-- parent component -->
 <body xmlns:wood="js-lib.com/wood">
 	<h1>Page Title</h1>
@@ -12,6 +13,7 @@ Page includes the content component with standard aggregation syntax `wood:compo
 
 Component has the component path _component_ and uses template fragment syntax to bind template editable, note `wood:template="template#section"` operator.
 ```html
+<!-- compo/section/section.htm -->
 <!-- child component for page component -->
 <!-- content component for template component -->
 <section wood:template="template#section" xmlns:wood="js-lib.com/wood">
