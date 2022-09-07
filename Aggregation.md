@@ -18,41 +18,31 @@ Beside merging layout files build tool also copy scripts, styles and resources t
 Here is the HTML code for above diagram.
 
 ```html
-<!-- parent component res/template/page/page.htm -->
-<body xmlns:wood="js-lib.com/wood">
-	<h1>Page Title</h1>
+<!-- parent component res/compo/article -->
+<article xmlns:wood="js-lib.com/wood">
+	<h1>Article Title</h1>
 	<!-- child reference element -->
-	<div wood:compo="res/compo/dialog" wood:param="title:Dialog Title"></section>
-</body>
+	<section wood:compo="res/compo/section" wood:param="title:Section Title"></section>
+</article>
 ```
 
 ```html
-<!-- child component res/compo/dialog/dialog.htm -->
-<div>
-	<div class="close"></div>
+<!-- child component res/compo/section -->
+<section>
 	<!-- parameter reference -->
-	<h3>@param/title</h3>
-	<form>
-		<input type="text" name="user-name" />
-		<input type="password" name="password" />
-	</form>	
-	<button>Save</button>
-</div>
+	<h2>@param/title</h2>
+	<p>Section content</p>
+</section>
 ```
 
 And here is the resulting page:
 
 ```html
-<body>
-	<h1>Page Title</h1>
-	<div>
-		<div class="close"></div>
-		<h3>Dialog Title</h3>
-		<form>
-			<input type="text" name="user-name" />
-			<input type="password" name="password" />
-		</form>	
-		<button>Save</button>
-	</div>
-</body>
+<article>
+	<h1>Article Title</h1>
+	<section>
+		<h2>Section Title</h2>
+		<p>Section content</p>
+	</section>
+</article>
 ```
