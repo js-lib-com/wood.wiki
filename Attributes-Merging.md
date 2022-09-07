@@ -9,7 +9,8 @@ Merging algorithm follow these rules:
 On aggregation attributes from child reference element on parent are merged with attributes from child component root element. On attribute name collision parent takes precedence.
 
 ```html
-<!-- parent component compo/article -->
+<!-- compo/article/article.htm -->
+<!-- parent component -->
 <article xmlns:wood="js-lib.com/wood">
 	<!-- child reference element -->
 	<section id="parent" class="text" wood:compo="compo/section"></section>
@@ -17,7 +18,8 @@ On aggregation attributes from child reference element on parent are merged with
 ```
 
 ```html
-<!-- child component compo/section -->
+<!-- compo/section/section.htm -->
+<!-- child component -->
 <section id="child" class="section"></section>
 ```
 
@@ -32,7 +34,8 @@ On resulting layout, colliding _id_ attribute has value from parent component an
 ## Template
 
 ```html
-<!-- template component template/page -->
+<!-- template/page/page.htm -->
+<!-- template component -->
 <body xmlns:wood="js-lib.com/wood">
 	<!-- editable element -->
 	<section id="first-section" class="section1" wood:editable="section1"></section>
@@ -42,6 +45,7 @@ On resulting layout, colliding _id_ attribute has value from parent component an
 ```
 
 ```html
+<!-- page/index/index.htm -->
 <!-- content component -->
 <embed id="content" wood:template="template/page" xmlns:wood="js-lib.com/wood">
 	<!-- content element -->
@@ -62,7 +66,8 @@ And here is the resulting page:
 ## Template Fragment
 
 ```html
-<!-- template component template/page -->
+<!-- template/page/page.htm -->
+<!-- template component -->
 <body xmlns:wood="js-lib.com/wood">
 	<!-- editable element -->
 	<section id="section" class="section" wood:editable="section"></section>
@@ -70,6 +75,7 @@ And here is the resulting page:
 ```
 
 ```html
+<!-- page/index/index.htm -->
 <!-- content component -->
 <section id="content" class="text" wood:template="template/page#section" xmlns:wood="js-lib.com/wood"></section>
 ```
@@ -84,14 +90,16 @@ And here is the resulting page:
 ## Inline Template
 
 ```html
+<!-- page/index/index.htm -->
 <!-- parent component -->
 <body xmlns:wood="js-lib.com/wood">
 	<!-- inline template -->
-	<section id="article" class="inline" wood:template="template#section"></section>
+	<section id="article" class="inline" wood:template="template/article#section"></section>
 </body>
 ```
 
 ```html
+<!-- template/article/article.htm -->
 <!-- template component -->
 <article xmlns:wood="js-lib.com/wood">
 	<!-- editable element -->
