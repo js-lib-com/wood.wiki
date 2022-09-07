@@ -22,7 +22,7 @@ Here is the HTML code for above diagram. Parent component _compo/article_ uses c
 <article xmlns:wood="js-lib.com/wood">
 	<h1>Article Title</h1>
 	<!-- child reference element -->
-	<section wood:compo="compo/section" wood:param="title:Section Title"></section>
+	<section id="first" class="text" wood:compo="compo/section" wood:param="title:Section Title"></section>
 </article>
 ```
 
@@ -30,19 +30,19 @@ Child component _compo/section_ has a parameter reference with the name matching
 
 ```html
 <!-- child component compo/section -->
-<section>
+<section class="section">
 	<!-- parameter reference -->
 	<h2>@param/title</h2>
 	<p>Section content</p>
 </section>
 ```
 
-And here is the resulting page:
+And here is the resulting page. Elements from both parent and child components are included into resulting layout, an attributes from parent child reference and child component root elements are merged. Parameter reference from child component is replaced with value provided by parent.
 
 ```html
 <article>
 	<h1>Article Title</h1>
-	<section>
+	<section id="first" class="section text">
 		<h2>Section Title</h2>
 		<p>Section content</p>
 	</section>
