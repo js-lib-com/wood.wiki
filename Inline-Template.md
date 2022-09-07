@@ -1,6 +1,6 @@
-It is allowed to aggregate a component that on its turn implements a template, in which case we have three files: aggregating page where component is included, component itself and component template.
+It is allowed to include a component that on its turn implements a template, in which case we have three files: parent page where component is included, component itself and component template.
 
-In our example article page includes the child component with standard aggregation syntax `wood:compo="compo/section"`, see [Aggregation](Aggregation). Page does not care that _compo/section_ component uses a template.
+In our example, article page includes the child component with standard aggregation syntax `wood:compo="compo/section"`, see [Aggregation](Aggregation). Page does not care that _compo/section_ component uses a template.
 
 Note that page includes the _compo/section_ component that will be replaced by _compo/article_ template with _compo/section_ component inside.
 
