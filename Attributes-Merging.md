@@ -64,6 +64,7 @@ And here is the resulting page:
 ```
 
 ## Template Fragment
+If template has a single editable there is the [template fragment](Template-Fragment) syntax. In this case content component uses a single operator instead of two.
 
 ```html
 <!-- template/page/page.htm -->
