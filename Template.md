@@ -8,6 +8,8 @@ In OOP sense, template is an abstract component and cannot be be used by itself 
 
 Build tool gets the component path for content component and loads defined template; for that content component define a reference to parent template. Then build tool copy content to template editable identified by name. Resulting file contains both template inherited layout and injected editable content.
 
+Template is live; all changes performed on a template are reflected into all implementing content components, of course on next build.
+
 ## Template Anatomy
 Template is a component and has the same files set on its own directory. The only particularity is that template layout file has editable elements.
 
