@@ -1,6 +1,6 @@
 When content component is referring to a template using canonical syntax there are two operators involved: `wood:template="template/path"` to declare template path and `wood:content="editable-name"` to bind content to template editable element. 
 
-For templates with a single editable element is possible to merge those two operators into `wood:template="template/path#editable-name"`. Please not the hash (#) character.
+For templates with a single editable element is possible to merge those two operators into a single one: `wood:template="template/path#editable-name"`. Please not the hash (#) character.
 
 ## Canonical Syntax
 Be it a template with a single editable element named _section_. Template path is _res/template/page_.
