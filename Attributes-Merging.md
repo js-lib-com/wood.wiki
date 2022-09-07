@@ -82,3 +82,27 @@ And here is the resulting page:
 ```
 
 ## Inline Template
+
+```html
+<!-- parent component -->
+<body xmlns:wood="js-lib.com/wood">
+	<!-- inline template -->
+	<section id="article" class="inline" wood:template="template#section"></section>
+</body>
+```
+
+```html
+<!-- template component -->
+<article xmlns:wood="js-lib.com/wood">
+	<!-- editable element -->
+	<section id="section" class="editable" wood:editable="section"></section>
+</article>
+```
+
+```html
+<body>
+	<article>
+		<section id="article" class="inline editable"></section>
+	</article>
+</body>
+```
