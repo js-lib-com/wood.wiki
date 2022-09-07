@@ -43,7 +43,7 @@ On resulting layout, colliding _id_ attribute has value from parent component an
 
 ```html
 <!-- content component -->
-<embed wood:template="template/page" xmlns:wood="js-lib.com/wood">
+<embed id="content" wood:template="template/page" xmlns:wood="js-lib.com/wood">
 	<!-- content element -->
 	<section id="content1" class="text1" wood:content="section1"></section>
 	<!-- content element -->
