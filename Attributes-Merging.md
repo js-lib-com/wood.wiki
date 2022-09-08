@@ -143,7 +143,7 @@ On resulting layout, colliding _id_ attributes has value from parent component a
 ```
 
 ## Inline Fragment
-Inline fragment is an inline template with a single editable referred from parent component using [template fragment](Template-Fragment) syntax. Attributes from inline template element on parent component are merged with attributes from template editable element.
+Inline fragment is an inline template with a single editable referred from parent component with [template fragment](Template-Fragment) syntax. Attributes from inline template element on parent component are merged with attributes from template editable element.
 
 In this case _target_ is the parent component whereas _source_ is the template. Therefore, on attribute name collision inline template element from parent component takes precedence.
 
