@@ -36,6 +36,9 @@ On resulting layout, colliding _id_ attribute has value from parent component an
 ```
 
 ## Template
+Inheritance is implemented via templates, on which attributes from editable element on template are merged with attributes from child content element.
+
+In this case _target_ is the parent component whereas _embedded_ is the child. Therefore, on attribute name collision child reference element from parent takes precedence.
 
 ```html
 <!-- template/page/page.htm -->
@@ -59,7 +62,8 @@ On resulting layout, colliding _id_ attribute has value from parent component an
 </embed>
 ```
 
-And here is the resulting page:
+On resulting layout, colliding _id_ attribute has value from parent component and _class_ attribute sum up both parent and child classes.
+
 ```html
 <body>
 	<section id="content1" class="section1 text1"></section>
