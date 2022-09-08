@@ -6,7 +6,7 @@ A reusable component, template or child component, can be designed for in place 
 
 Parent component should define values for all parameter references using `wood:param="name:value;*"` operator. This operator accepts as argument a list of parameters separated by semicolon (;). A parameter is a name, value tuplu separated by colon (:). Semicolon at the list end is optional.
 
-## Inclusion Parameters
+## Inclusion
 
 In example, child component has a parameter reference named _title_ used heading text content. This way section heading will be defined by parent component; is possible that may
 
@@ -36,7 +36,7 @@ In example, child component has a parameter reference named _title_ used heading
 </article>
 ```
 
-## Template Parameters
+## Template
 
 ```html
 <!-- template/page/page.htm -->
@@ -69,6 +69,35 @@ And here is the resulting page:
 <body>
 	<h1>Page Title</h1>
 	<section></section>
+	<section></section>
+</body>
+```
+
+## Template Fragment
+
+```html
+<!-- template/page/page.htm -->
+<!-- template component -->
+<body xmlns:wood="js-lib.com/wood">
+	<!-- parameter reference -->
+	<h1>@param/title</h1>
+	<!-- editable element -->
+	<section wood:editable="section"></section>
+</body>
+```
+
+Content component provides content for template editables. Layout root has `embed` tag and is not included into built layout.
+
+```html
+<!-- page/index/index.htm -->
+<!-- content component -->
+<section wood:template="template/page#section" wood:param="title:Page Title" xmlns:wood="js-lib.com/wood"></section>
+```
+
+And here is the resulting page:
+```html
+<body>
+	<h1>Page Title</h1>
 	<section></section>
 </body>
 ```
