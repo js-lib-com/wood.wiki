@@ -18,7 +18,7 @@ Reusable child component _compo/section_ is created with customizable section ti
 </section>
 ```
 
-Parent component uses child reference element to declare relation parameter value, with name _title_ (the name defined by child component).
+Parent component _compo/article_ uses child reference element to declare relation parameter value, with name _title_ (the name defined by child component).
 
 ```html
 <!-- compo/article/article.htm -->
