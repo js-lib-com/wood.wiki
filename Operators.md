@@ -122,7 +122,7 @@ Here is an example for an aggregation. On templates inheritance is similar.
 </body>
 ```
 
-On _res/compo/dialog_ child component, parameter reference `@param/title` is text replaced with value provided by parent component - _Dialog Title_. Parameter name should also match, in our example _title_.
+On _compo/dialog_ child component, parameter reference `@param/title` is text replaced with value provided by parent component - _Dialog Title_. Parameter name should also match, in our example _title_.
 
 ```html
 <!-- child component -->
