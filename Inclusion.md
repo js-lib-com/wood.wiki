@@ -1,13 +1,13 @@
 OOP aggregation, inclusion in WOOD parlance, is the process of inserting a child component into a parent. It can be a recursive process allowing creation of trees of arbitrary complexity.
 
-Parent define the component path to child and optional relation parameters. Child component has references for parameters provided by parent, if any.
+Parent defines the component path to child and optional relation parameters. Child component has references for parameters provided by parent, if any.
 
 ![](images/aggregation-concept.svg)
 
 Generated layout has content from both parent and child components.
 
-## Aggregation Anatomy
-Parent component has an empty child reference element used to define child component path using `wood:compo="component/path"` operator and, optionally, to declare relation parameters - note `wood:param="name:value;*"` operator. See [Operators](Operators) for syntax details.
+## Inclusion Anatomy
+Parent component has an empty child reference element used to define child component path with `wood:compo="component/path"` operator and, optionally, to declare relation parameters - note `wood:param="name:value;*"` operator. See [Operators](Operators) for syntax details.
 
 Child reference element from parent and child component root should have the same tag; attributes from both elements are merged. See [Attributes Merging](Attributes-Merging).
 
