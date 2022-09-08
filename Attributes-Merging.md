@@ -38,9 +38,9 @@ On resulting layout, colliding _id_ attribute has value from parent component an
 ```
 
 ## Template
-When using templates, attributes from editable element on template are merged with attributes from child content element, matching editable name.
+When using templates, attributes from editable elements on template are merged with attributes from content elements (from content component), matching editable name.
 
-In this case _target_ is the content component whereas _source_ is the template. Therefore, on attribute name collision content elements from content component takes precedence.
+In this case _target_ is the content component whereas _source_ is the template. Therefore, on attribute name collision content elements from content component take precedence.
 
 ```html
 <!-- template/page/page.htm -->
@@ -74,11 +74,13 @@ On resulting layout, colliding _id_ attribute has value from content component a
 ```
 
 ## Template Fragment
-If template has a single editable there is the [template fragment](Template-Fragment) syntax. In this case content component uses a single operator instead of two.
+If template has a single editable there is the [template fragment](Template-Fragment) syntax. When using template fragment, attributes from editable element on template are merged with attributes from content element (from content component).
+
+In this case _target_ is the content component whereas _source_ is the template. Therefore, on attribute name collision content element from content component takes precedence.
 
 ```html
 <!-- template/page/page.htm -->
-<!-- template component -->
+<!-- source template component -->
 <body xmlns:wood="js-lib.com/wood">
 	<!-- editable element -->
 	<section id="section" class="section" wood:editable="section"></section>
@@ -87,11 +89,12 @@ If template has a single editable there is the [template fragment](Template-Frag
 
 ```html
 <!-- page/index/index.htm -->
-<!-- content component -->
+<!-- target content component -->
 <section id="content" class="text" wood:template="template/page#section" xmlns:wood="js-lib.com/wood"></section>
 ```
 
-And here is the resulting page:
+On resulting layout, colliding _id_ attribute has value from content component and _class_ attribute sum up both template and content classes.
+
 ```html
 <body>
 	<section id="content" class="section text"></section>
