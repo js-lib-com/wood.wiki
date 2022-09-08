@@ -19,7 +19,7 @@ WOOD builder creates site files from project components - resulting files being 
 ![](images/build-concept.svg)
 
 ## Operators
-The two OOP relations, inheritance and aggregation, supported by WOOD are declared with operators. Nn WOOD parlance these OOP terms are called template, respective inclusion. 
+The two OOP relations, inheritance and aggregation, supported by WOOD are declared with operators. In WOOD parlance these OOP terms are called template, respective inclusion. 
 
 Use `wood:editable` to declare editable elements on template, and `wood:template` to declare template path on component that extends the template. For child components inclusion use `wood:compo` operator. There is also the option to define layout parameters with `wood:param` when declare template or child components. Layout parameters are used on template and child component allowing customizing a component reused in multiple places. 
 
