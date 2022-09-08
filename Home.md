@@ -127,4 +127,4 @@ It focuses on component relations that are represented as arrows, simple arrow f
 ![](images/components-sample.svg)
 
 ---
-Last updated 5/9/2022.
+Last updated 9/5/2022.
