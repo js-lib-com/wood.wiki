@@ -28,7 +28,9 @@ WOOD builder first includes child components tree, in depth-first order, then in
 ![](images/components-relations.svg)
 
 ## Code Sample
-Here is the HTML code for above diagram. Note that WOOD actually codes components relations into component layout files. We talk about _component relations_ but strictly speaking is about _layout relations_. Anyway, since component has one and only one layout file we can apply layout files relations to components.
+Here is the HTML code for above diagram. Note that WOOD actually codes components relations into component layout files. 
+
+We talk about _component relations_ but strictly speaking is about _layout relations_. Anyway, since component has one and only one layout file we can apply layout files relations to components.
 
 ```html
 <!-- template/page/page.htm -->
