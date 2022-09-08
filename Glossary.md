@@ -89,4 +89,4 @@ A primitive [component](#component) that has only layout file therefore does not
 WOOD stands for __Web Object Oriented Development__ and is a command line [build](#build-process) tool for user interfaces, based on W3C technologies - HTML and CSS, and plain ECMA Script. Its main goals are fighting complexity via decomposition and improved code reusability.
 
 ---
-Last updated 5/9/2022.
+Last updated 9/5/2022.
