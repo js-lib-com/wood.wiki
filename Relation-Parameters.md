@@ -81,6 +81,7 @@ Builder tool text replace parameter reference from template component with value
 ```
 
 ## Template Fragment
+Reusable template component _template/page_ is created with customizable page title; parameter name is _title_.
 
 ```html
 <!-- template/page/page.htm -->
@@ -93,7 +94,7 @@ Builder tool text replace parameter reference from template component with value
 </body>
 ```
 
-Content component provides content for template editables. Layout root has `embed` tag and is not included into built layout.
+Content component _page/index_ uses component root element to declare relation parameter value, with name _title_ (the name defined by template component _template/page_).
 
 ```html
 <!-- page/index/index.htm -->
@@ -101,7 +102,8 @@ Content component provides content for template editables. Layout root has `embe
 <section wood:template="template/page#section" wood:param="title:Page Title" xmlns:wood="js-lib.com/wood"></section>
 ```
 
-And here is the resulting page:
+Builder tool text replace parameter reference from template component with value provided by content component.
+
 ```html
 <body>
 	<h1>Page Title</h1>
@@ -110,7 +112,7 @@ And here is the resulting page:
 ```
 
 ## Inline Template
-Reusable template component _template/article_ is created with customizable article title.
+Reusable template component _template/article_ is created with customizable article title; parameter name is _title_.
 
 ```html
 <!-- template/article/article.htm -->
@@ -125,9 +127,7 @@ Reusable template component _template/article_ is created with customizable arti
 </article>
 ```
 
-Attributes from inline content elements on parent component are merged with attributes from template editable elements, matching editable name.
-
-In this case _target_ is the parent component whereas _source_ is the template. Therefore, on attribute name collision inline content elements from parent component takes precedence.
+Parent component _page/article_ uses inline template element to declare relation parameter value, with name _title_ (the name defined by template component _template/article_).
 
 ```html
 <!-- page/article/article.htm -->
@@ -143,8 +143,7 @@ In this case _target_ is the parent component whereas _source_ is the template. 
 </body>
 ```
 
-
-On resulting layout, colliding _id_ attributes has value from parent component and _class_ attributes sum up both parent and template classes.
+Builder tool text replace parameter reference from template component with value provided by parent component.
 
 ```html
 <body>
@@ -157,7 +156,9 @@ On resulting layout, colliding _id_ attributes has value from parent component a
 ```
 
 ## Inline Fragment
-Reusable template component _template/article_ is created with customizable article title.
+Inline fragment is an inline template with a single editable referred from parent component using [template fragment](Template-Fragment) syntax.
+
+Reusable template component _template/article_ is created with customizable article title; parameter name is _title_.
 
 ```html
 <!-- template/article/article.htm -->
@@ -170,9 +171,7 @@ Reusable template component _template/article_ is created with customizable arti
 </article>
 ```
 
-Attributes from inline content elements on parent component are merged with attributes from template editable elements, matching editable name.
-
-In this case _target_ is the parent component whereas _source_ is the template. Therefore, on attribute name collision inline content elements from parent component takes precedence.
+Parent component _page/article_ uses inline template element to declare relation parameter value, with name _title_ (the name defined by template component _template/article_).
 
 ```html
 <!-- page/article/article.htm -->
@@ -183,8 +182,7 @@ In this case _target_ is the parent component whereas _source_ is the template. 
 </body>
 ```
 
-
-On resulting layout, colliding _id_ attributes has value from parent component and _class_ attributes sum up both parent and template classes.
+Builder tool text replace parameter reference from template component with value provided by parent component.
 
 ```html
 <body>
