@@ -101,3 +101,79 @@ And here is the resulting page:
 	<section></section>
 </body>
 ```
+## Inline Template
+Attributes from inline content elements on parent component are merged with attributes from template editable elements, matching editable name.
+
+In this case _target_ is the parent component whereas _source_ is the template. Therefore, on attribute name collision inline content elements from parent component takes precedence.
+
+```html
+<!-- page/article/article.htm -->
+<!-- target page component -->
+<body xmlns:wood="js-lib.com/wood">
+	<!-- inline template element -->
+	<article wood:template="template/article">
+		<!-- inline content element -->
+		<section id="section1" class="inline1" wood:content="section1"></section>	
+		<!-- inline content element -->
+		<section id="section2" class="inline2" wood:content="section2"></section>	
+	</article>
+</body>
+```
+
+```html
+<!-- template/article/article.htm -->
+<!-- source template component -->
+<article xmlns:wood="js-lib.com/wood">
+	<!-- editable element -->
+	<section id="article1" class="editable1" wood:editable="section1"></section>
+	<!-- editable element -->
+	<section id="article2" class="editable2"  wood:editable="section2"></section>
+</article>
+```
+
+On resulting layout, colliding _id_ attributes has value from parent component and _class_ attributes sum up both parent and template classes.
+
+```html
+<body>
+	<article>
+		<section id="section1" class="inline1 editable1"></section>
+		<section id="section2" class="inline2 editable2"></section>
+	</article>
+</body>
+```
+
+## Inline Fragment
+Inline fragment is an inline template with a single editable referred from content component by [template fragment](Template-Fragment) syntax. Attributes from inline template element on parent component are merged with attributes from template editable element.
+
+In this case _target_ is the parent component whereas _source_ is the template. Therefore, on attribute name collision inline template element from parent component takes precedence.
+
+```html
+<!-- page/index/index.htm -->
+<!-- target parent component -->
+<body xmlns:wood="js-lib.com/wood">
+	<!-- inline template element -->
+	<section id="section" class="inline" wood:template="template/article#section"></section>
+</body>
+```
+
+```html
+<!-- template/article/article.htm -->
+<!-- source template component -->
+<article xmlns:wood="js-lib.com/wood">
+	<!-- editable element -->
+	<section id="article" class="editable" wood:editable="section"></section>
+</article>
+```
+
+On resulting layout, colliding _id_ attribute has value from parent component and _class_ attribute sum up both parent and template classes.
+
+```html
+<body>
+	<article>
+		<section id="section" class="inline editable"></section>
+	</article>
+</body>
+```
+
+---
+Last updated 8/9/2022.
