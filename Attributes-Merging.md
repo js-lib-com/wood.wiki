@@ -174,3 +174,6 @@ On resulting layout, colliding _id_ attribute has value from parent component an
 	</article>
 </body>
 ```
+
+---
+Last updated 8/9/2022.
