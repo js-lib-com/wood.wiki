@@ -66,4 +66,4 @@ Template fragment syntax can also be used for inline templating. Here we provide
 For details see [Inline Template](Inline-Template).
 
 ---
-Last updated 5/9/2022.
+Last updated 9/5/2022.
