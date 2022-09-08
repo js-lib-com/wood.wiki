@@ -35,6 +35,7 @@ For templates with a single editable element there is shorter syntax using a sin
 It declares both template path and the editable name with a single operator. Also there is no need for `embed` root element.
 
 ```html
+<!-- page/index/index.htm -->
 <!-- content component -->
 <!-- component root element is also content element -->
 <section class="section" wood:template="template/page#section" xmlns:wood="js-lib.com/wood">
