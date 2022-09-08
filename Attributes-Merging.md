@@ -99,11 +99,11 @@ And here is the resulting page:
 ## Inline Template
 Attributes from inline content elements on parent component are merged with attributes from template editable elements, matching editable name.
 
-In this case _target_ is the parent component whereas _embedded_ is the template. Therefore, on attribute name collision inline content elements from parent component takes precedence.
+In this case _target_ is the parent component whereas _source_ is the template. Therefore, on attribute name collision inline content elements from parent component takes precedence.
 
 ```html
 <!-- page/article/article.htm -->
-<!-- page component -->
+<!-- target page component -->
 <body xmlns:wood="js-lib.com/wood">
 	<!-- inline template element -->
 	<article wood:template="template/article">
@@ -117,7 +117,7 @@ In this case _target_ is the parent component whereas _embedded_ is the template
 
 ```html
 <!-- template/article/article.htm -->
-<!-- template component -->
+<!-- source template component -->
 <article xmlns:wood="js-lib.com/wood">
 	<!-- editable element -->
 	<section id="article1" class="editable1" wood:editable="section1"></section>
@@ -140,11 +140,11 @@ On resulting layout, colliding _id_ attributes has value from parent component a
 ## Inline Fragment
 Inline fragment is an inline template with a single editable referred from content component by [template fragment](Template-Fragment) syntax. Attributes from inline template element on parent component are merged with attributes from template editable element.
 
-In this case _target_ is the parent component whereas _embedded_ is the template. Therefore, on attribute name collision inline template element from parent component takes precedence.
+In this case _target_ is the parent component whereas _source_ is the template. Therefore, on attribute name collision inline template element from parent component takes precedence.
 
 ```html
 <!-- page/index/index.htm -->
-<!-- parent component -->
+<!-- target parent component -->
 <body xmlns:wood="js-lib.com/wood">
 	<!-- inline template element -->
 	<section id="section" class="inline" wood:template="template/article#section"></section>
@@ -153,7 +153,7 @@ In this case _target_ is the parent component whereas _embedded_ is the template
 
 ```html
 <!-- template/article/article.htm -->
-<!-- template component -->
+<!-- source template component -->
 <article xmlns:wood="js-lib.com/wood">
 	<!-- editable element -->
 	<section id="article" class="editable" wood:editable="section"></section>
