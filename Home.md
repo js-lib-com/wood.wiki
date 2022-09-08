@@ -38,11 +38,13 @@ Here is the HTML code for above diagram.
 	<section wood:editable="section"></section>
 </body>
 ```
-`res/compo/dialog/dialog.htm`
 
 ```html
+<!-- compo/dialog/dialog.htm -->
+<!-- child component -->
 <div>
 	<div class="close"></div>
+	<!-- parameter reference -->
 	<h3>@param/title</h3>
 	<form>
 		<input type="text" name="user-name" />
@@ -54,6 +56,8 @@ Here is the HTML code for above diagram.
 
 ```html
 <!-- page/home/home.htm -->
+<!-- content component for template/page -->
+<!-- parent component for compo/dialog -->
 <section wood:template="template/page" wood:param="title:Page Title" xmlns:wood="js-lib.com/wood">
 	<h2>Section Title</h2>
 	<p>Section content...</p>
