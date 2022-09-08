@@ -38,3 +38,37 @@ In example, child component has a parameter reference named _title_ used heading
 
 ## Template Parameters
 
+```html
+<!-- template/page/page.htm -->
+<!-- template component -->
+<body xmlns:wood="js-lib.com/wood">
+	<!-- parameter reference -->
+	<h1>@param/title</h1>
+	<!-- editable element -->
+	<section wood:editable="section1"></section>
+	<!-- editable element -->
+	<section wood:editable="section2"></section>
+</body>
+```
+
+Content component provides content for template editables. Layout root has `embed` tag and is not included into built layout.
+
+```html
+<!-- page/index/index.htm -->
+<!-- content component -->
+<embed wood:template="template/page" wood:param="title:Page Title" xmlns:wood="js-lib.com/wood">
+	<!-- content element -->
+	<section wood:content="section1"></section>
+	<!-- content element -->
+	<section wood:content="section2"></section>
+</embed>
+```
+
+And here is the resulting page:
+```html
+<body>
+	<h1>Page Title</h1>
+	<section></section>
+	<section></section>
+</body>
+```
