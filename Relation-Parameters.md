@@ -112,7 +112,7 @@ In this case _target_ is the parent component whereas _source_ is the template. 
 <!-- parent component -->
 <body xmlns:wood="js-lib.com/wood">
 	<!-- inline template element -->
-	<article wood:template="template/article" wood:param="Article Title">
+	<article wood:template="template/article" wood:param="title:Article Title">
 		<!-- inline content element -->
 		<section wood:content="section1"></section>	
 		<!-- inline content element -->
