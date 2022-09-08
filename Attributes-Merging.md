@@ -108,7 +108,7 @@ In this case _target_ is the parent component whereas _source_ is the template. 
 
 ```html
 <!-- page/article/article.htm -->
-<!-- target page component -->
+<!-- target parent component -->
 <body xmlns:wood="js-lib.com/wood">
 	<!-- inline template element -->
 	<article wood:template="template/article">
