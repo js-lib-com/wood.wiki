@@ -9,7 +9,7 @@ A page is just a component that has the `<body>` element.
 
 ![](images/components-overview.svg)
 
-There is no formal limitation on templates inheritance hierarchy. A template can inherit from another template creating an arbitrary long templates chain. The same goes for child components. A component can aggregate more that one single child component that can aggregate its own components, creating a tree of not restricted complexity. And since template is indeed a component it can aggregate its own components tree. 
+There is no formal limitation on templates inheritance hierarchy. A template can inherit from another template creating an arbitrary long templates chain. The same goes for child components. A component can include more that one single child component that can include its own components, creating a tree of not restricted complexity. And since template is indeed a component it can include its own components tree. 
 
 Components can be exported and imported to / from another projects and can be distributed in libraries. Moving components around is  just a mater of copying the component directory.
 
