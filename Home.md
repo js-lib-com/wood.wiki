@@ -60,7 +60,7 @@ Here is the HTML code for above diagram.
 <!-- page/home/home.htm -->
 <!-- content component for template/page -->
 <!-- parent component for compo/dialog -->
-<section wood:template="template/page" wood:param="title:Page Title" xmlns:wood="js-lib.com/wood">
+<section wood:template="template/page#section" wood:param="title:Page Title" xmlns:wood="js-lib.com/wood">
 	<h2>Section Title</h2>
 	<p>Section content...</p>
 	<!-- child reference element -->
