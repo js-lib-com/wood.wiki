@@ -4,6 +4,8 @@ A component that is not completely defined and cannot be used for pages generati
 ### Aggregation
 An [WOOD](#wood) [component](#component) can include child components in a tree hierarchy of not limited complexity. Child components are referenced by their [component path](#component-path) using WOOD operator `wood:compo="component/path"`.
 
+Aggregation is an OOP term whereas in WOOD parlance is known as inclusion.
+
 ### Build Process
 [WOOD](#wood) build process creates web site files from project components - resulting files being standard HTML and related styles, scripts and media files. Build process reads [component](#component) source files and resources from project, consolidates them into pages and write to the [target file system](#target-file-system). Takes care to include style and script files into the proper order on generated page header.
 
@@ -43,8 +45,13 @@ This root element has the tag `embed`, from which it borrows the name. Its only 
 ### Editable Element
 An element from a [template](#template) marked with operator `wood:editable="editable-name"`. It is a placeholder and should be empty. Template layout supports multiple editable elements but their name should be unique on template scope.
 
+### Inclusion
+WOOD term for OOP [aggregation](#aggregation).
+
 ### Inheritance
 Is a concept borrowed from [OOP](#oop). We can say that a [content component](#content-component) _inherits_ layout elements declared on [template](#template).
+
+[Template](#template) is the WOOD term for OOP inheritance.
 
 ### Inline Template
 A [template](#template) used inside a [component](#component) with content declared inline. It is a simplified syntax replacing an aggregation and an inheritance. See [Inline Template](Inline-Template).
