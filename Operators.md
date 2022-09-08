@@ -136,4 +136,4 @@ On _compo/dialog_ child component, parameter reference `@param/title` is text re
 Parameter reference is allowed anywhere XML syntax allows a string.
 
 ---
-Last updated 6/9/2022.
+Last updated 9/6/2022.
