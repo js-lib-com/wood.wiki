@@ -21,14 +21,14 @@ WOOD builder creates site files from project components - resulting files being 
 ## Operators
 The two OOP relations, inheritance and aggregation, supported by WOOD are declared with operators. In WOOD parlance these OOP terms are called template, respective inclusion. 
 
-Use `wood:editable` to declare editable elements on template, and `wood:template` to declare template path on component that extends the template. For child components inclusion use `wood:compo` operator. There is also the option to define relation parameters with `wood:param` when declare template or child components. Layout parameters are used on template and child component allowing customizing a component reused in multiple places. 
+Use `wood:editable` to declare editable elements on template, and `wood:template` to declare template path on component that extends the template. For child components inclusion use `wood:compo` operator. There is also the option to define relation parameters with `wood:param` when declare template or child components. Relation parameters are used on template and child component allowing customizing a component reused in multiple places. 
 
 WOOD builder first includes child components tree, in depth-first order, then inject content into editable areas from templates chain, bottom-up. Top template should have `<body>` element.
 
 ![](images/components-relations.svg)
 
 ## Code Sample
-Here is the HTML code for above diagram.
+Here is the HTML code for above diagram. Note that WOOD actually codes components relations into component layout files. We talk about _component relations_ but strictly speaking is about _layout relations_. Anyway, since component has one and only one layout file we can apply layout files relations to components.
 
 ```html
 <!-- template/page/page.htm -->
