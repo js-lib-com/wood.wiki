@@ -103,6 +103,21 @@ And here is the resulting page:
 ```
 
 ## Inline Template
+Reusable template component _template/article_ is created with customizable article title.
+
+```html
+<!-- template/article/article.htm -->
+<!-- template component -->
+<article xmlns:wood="js-lib.com/wood">
+	<!-- parameter reference -->
+	<h2>@param/title</h2>
+	<!-- editable element -->
+	<section wood:editable="section1"></section>
+	<!-- editable element -->
+	<section wood:editable="section2"></section>
+</article>
+```
+
 Attributes from inline content elements on parent component are merged with attributes from template editable elements, matching editable name.
 
 In this case _target_ is the parent component whereas _source_ is the template. Therefore, on attribute name collision inline content elements from parent component takes precedence.
@@ -121,18 +136,6 @@ In this case _target_ is the parent component whereas _source_ is the template. 
 </body>
 ```
 
-```html
-<!-- template/article/article.htm -->
-<!-- template component -->
-<article xmlns:wood="js-lib.com/wood">
-	<!-- parameter reference -->
-	<h1>@param/title</h1>
-	<!-- editable element -->
-	<section wood:editable="section1"></section>
-	<!-- editable element -->
-	<section wood:editable="section2"></section>
-</article>
-```
 
 On resulting layout, colliding _id_ attributes has value from parent component and _class_ attributes sum up both parent and template classes.
 
@@ -147,34 +150,40 @@ On resulting layout, colliding _id_ attributes has value from parent component a
 ```
 
 ## Inline Fragment
-Inline fragment is an inline template with a single editable referred from content component by [template fragment](Template-Fragment) syntax. Attributes from inline template element on parent component are merged with attributes from template editable element.
-
-In this case _target_ is the parent component whereas _source_ is the template. Therefore, on attribute name collision inline template element from parent component takes precedence.
-
-```html
-<!-- page/index/index.htm -->
-<!-- target parent component -->
-<body xmlns:wood="js-lib.com/wood">
-	<!-- inline template element -->
-	<section id="section" class="inline" wood:template="template/article#section"></section>
-</body>
-```
+Reusable template component _template/article_ is created with customizable article title.
 
 ```html
 <!-- template/article/article.htm -->
-<!-- source template component -->
+<!-- template component -->
 <article xmlns:wood="js-lib.com/wood">
+	<!-- parameter reference -->
+	<h2>@param/title</h2>
 	<!-- editable element -->
-	<section id="article" class="editable" wood:editable="section"></section>
+	<section wood:editable="section"></section>
 </article>
 ```
 
-On resulting layout, colliding _id_ attribute has value from parent component and _class_ attribute sum up both parent and template classes.
+Attributes from inline content elements on parent component are merged with attributes from template editable elements, matching editable name.
+
+In this case _target_ is the parent component whereas _source_ is the template. Therefore, on attribute name collision inline content elements from parent component takes precedence.
+
+```html
+<!-- page/article/article.htm -->
+<!-- parent component -->
+<body xmlns:wood="js-lib.com/wood">
+	<!-- inline template element -->
+	<article wood:template="template/article#section" wood:param="title:Article Title"></article>
+</body>
+```
+
+
+On resulting layout, colliding _id_ attributes has value from parent component and _class_ attributes sum up both parent and template classes.
 
 ```html
 <body>
 	<article>
-		<section id="section" class="inline editable"></section>
+		<h2>Article Title</h2>
+		<section></section>
 	</article>
 </body>
 ```
