@@ -60,4 +60,4 @@ And here is the resulting layout. Elements from both parent and child components
 ```
 
 ---
-Last updated 7/9/2022.
+Last updated 9/7/2022.
