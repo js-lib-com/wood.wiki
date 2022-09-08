@@ -156,7 +156,7 @@ Builder tool text replace parameter reference from template component with value
 ```
 
 ## Inline Fragment
-Inline fragment is an inline template with a single editable referred from parent component using [template fragment](Template-Fragment) syntax.
+Inline fragment is an inline template with a single editable referred from parent component with [template fragment](Template-Fragment) syntax.
 
 Reusable template component _template/article_ is created with customizable article title; parameter name is _title_.
 
