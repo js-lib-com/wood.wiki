@@ -7,8 +7,7 @@ A reusable component, template or child component, can be designed for in place 
 Parent component should define values for all parameter references using `wood:param="name:value;*"` operator. This operator accepts as argument a list of parameters separated by semicolon (;). A parameter is a name, value tuplu separated by colon (:). Semicolon at the list end is optional.
 
 ## Inclusion
-
-In example, child component has a parameter reference named _title_ used heading text content. This way section heading will be defined by parent component; is possible that may
+Reusable child component _compo/section_ is created with customizable section title; parameter name _title_.
 
 ```html
 <!-- compo/section/section.htm -->
@@ -19,6 +18,8 @@ In example, child component has a parameter reference named _title_ used heading
 </section>
 ```
 
+Parent component uses child reference element to declare relation parameter value, with name _title_ (the name defined by child component).
+
 ```html
 <!-- compo/article/article.htm -->
 <!-- parent component -->
@@ -27,6 +28,8 @@ In example, child component has a parameter reference named _title_ used heading
 	<section wood:compo="compo/section" wood:param="title:Section Title"></section>
 </article>
 ```
+
+Builder tool text replace parameter reference from child component with value provided by parent component.
 
 ```html
 <article>
