@@ -28,11 +28,13 @@ WOOD builder first aggregates child components tree, in depth-first order, then 
 ## Code Sample
 Here is the HTML code for above diagram.
 
-`res/template/page/page.htm`
-
 ```html
+<!-- template/page/page.htm -->
+<!-- template component -->
 <body xmlns:wood="js-lib.com/wood">
+	<!-- parameter reference -->
 	<h1>@param/title</h1>
+	<!-- editable element -->
 	<section wood:editable="section"></section>
 </body>
 ```
@@ -49,13 +51,14 @@ Here is the HTML code for above diagram.
 	<button>Save</button>
 </div>
 ```
-`res/page/home/home.htm`
 
 ```html
-<section wood:template="res/template/page" wood:param="title:Page Title" xmlns:wood="js-lib.com/wood">
+<!-- page/home/home.htm -->
+<section wood:template="template/page" wood:param="title:Page Title" xmlns:wood="js-lib.com/wood">
 	<h2>Section Title</h2>
 	<p>Section content...</p>
-	<div wood:compo="res/compo/dialog" wood:param="title:Dialog Title"></div>
+	<!-- child reference element -->
+	<div wood:include="compo/dialog" wood:param="title:Dialog Title"></div>
 </section>
 ```
 
