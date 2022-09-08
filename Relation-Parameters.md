@@ -101,6 +101,7 @@ And here is the resulting page:
 	<section></section>
 </body>
 ```
+
 ## Inline Template
 Attributes from inline content elements on parent component are merged with attributes from template editable elements, matching editable name.
 
@@ -108,26 +109,28 @@ In this case _target_ is the parent component whereas _source_ is the template. 
 
 ```html
 <!-- page/article/article.htm -->
-<!-- target page component -->
+<!-- parent component -->
 <body xmlns:wood="js-lib.com/wood">
 	<!-- inline template element -->
-	<article wood:template="template/article">
+	<article wood:template="template/article" wood:param="Article Title">
 		<!-- inline content element -->
-		<section id="section1" class="inline1" wood:content="section1"></section>	
+		<section wood:content="section1"></section>	
 		<!-- inline content element -->
-		<section id="section2" class="inline2" wood:content="section2"></section>	
+		<section wood:content="section2"></section>	
 	</article>
 </body>
 ```
 
 ```html
 <!-- template/article/article.htm -->
-<!-- source template component -->
+<!-- template component -->
 <article xmlns:wood="js-lib.com/wood">
+	<!-- parameter reference -->
+	<h1>@param/title</h1>
 	<!-- editable element -->
-	<section id="article1" class="editable1" wood:editable="section1"></section>
+	<section wood:editable="section1"></section>
 	<!-- editable element -->
-	<section id="article2" class="editable2"  wood:editable="section2"></section>
+	<section wood:editable="section2"></section>
 </article>
 ```
 
@@ -136,8 +139,9 @@ On resulting layout, colliding _id_ attributes has value from parent component a
 ```html
 <body>
 	<article>
-		<section id="section1" class="inline1 editable1"></section>
-		<section id="section2" class="inline2 editable2"></section>
+		<h2>Article Title</h2>
+		<section></section>
+		<section></section>
 	</article>
 </body>
 ```
