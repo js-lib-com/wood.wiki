@@ -42,6 +42,7 @@ Builder tool text replace parameter reference from child component with value pr
 ```
 
 ## Template
+Reusable template component _template/page_ is created with customizable page title; parameter name is _title_.
 
 ```html
 <!-- template/page/page.htm -->
@@ -56,7 +57,7 @@ Builder tool text replace parameter reference from child component with value pr
 </body>
 ```
 
-Content component provides content for template editables. Layout root has `embed` tag and is not included into built layout.
+Content component _page/index_ uses component root element to declare relation parameter value, with name _title_ (the name defined by template component _template/page_).
 
 ```html
 <!-- page/index/index.htm -->
@@ -69,7 +70,8 @@ Content component provides content for template editables. Layout root has `embe
 </embed>
 ```
 
-And here is the resulting page:
+Builder tool text replace parameter reference from template component with value provided by content component.
+
 ```html
 <body>
 	<h1>Page Title</h1>
