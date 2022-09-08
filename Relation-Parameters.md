@@ -4,7 +4,7 @@ A reusable component, template or child component, can be designed for in place 
 <h2>@param/name</h2>
 ```
 
-Parent component should define values for all parameter references using `wood:param="name:value;*"` operator. This operator accepts as argument a list of parameters separated by semicolon (;). A parameter is a name, value tuplu separated by colon (:). Semicolon at the list end is optional.
+Parent component should define values for all parameter references using `wood:param="name:value;*"` operator. This operator accepts as argument a list of parameters separated by semicolon (;). A parameter is a (name, value) tuplu separated by colon (:). Semicolon at the list end is optional.
 
 ## Inclusion
 Reusable child component _compo/section_ is created with customizable section title; parameter name _title_.
