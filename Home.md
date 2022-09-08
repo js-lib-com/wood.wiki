@@ -62,7 +62,7 @@ Here is the HTML code for above diagram.
 	<h2>Section Title</h2>
 	<p>Section content...</p>
 	<!-- child reference element -->
-	<div wood:include="compo/dialog" wood:param="title:Dialog Title"></div>
+	<div wood:compo="compo/dialog" wood:param="title:Dialog Title"></div>
 </section>
 ```
 
