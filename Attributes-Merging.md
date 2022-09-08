@@ -7,6 +7,8 @@ Merging algorithm follow these rules:
 - if attribute name collides target element takes precedence,
 - for _class_ attributes create a set from all classes from both target and source elements, in no particular order.
 
+On attributes name collision, the goal is to allow target component to overwrite reused component attributes enabling in place customization.
+
 ## Inclusion
 On components inclusion, attributes from child reference element on parent are merged with attributes from child component root element.
 
