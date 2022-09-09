@@ -42,8 +42,8 @@ When using templates, attributes from editable elements on template are merged w
 
 In this case _target_ is the content component whereas _source_ is the template. Therefore, on attribute name collision content elements from content component take precedence.
 
+- template/page/page.htm
 ```html
-<!-- template/page/page.htm -->
 <!-- source template component -->
 <body xmlns:wood="js-lib.com/wood">
 	<!-- editable element -->
@@ -53,8 +53,8 @@ In this case _target_ is the content component whereas _source_ is the template.
 </body>
 ```
 
+- page/index/index.htm
 ```html
-<!-- page/index/index.htm -->
 <!-- target content component -->
 <embed id="content" wood:template="template/page" xmlns:wood="js-lib.com/wood">
 	<!-- content element -->
@@ -78,8 +78,8 @@ If template has a single editable there is the [template fragment](Template-Frag
 
 In this case _target_ is the content component whereas _source_ is the template. Therefore, on attribute name collision content element from content component takes precedence.
 
+- template/page/page.htm
 ```html
-<!-- template/page/page.htm -->
 <!-- source template component -->
 <body xmlns:wood="js-lib.com/wood">
 	<!-- editable element -->
@@ -87,8 +87,8 @@ In this case _target_ is the content component whereas _source_ is the template.
 </body>
 ```
 
+- page/index/index.htm
 ```html
-<!-- page/index/index.htm -->
 <!-- target content component -->
 <section id="content" class="text" wood:template="template/page#section" xmlns:wood="js-lib.com/wood"></section>
 ```
@@ -106,8 +106,8 @@ Attributes from inline content elements on parent component are merged with attr
 
 In this case _target_ is the parent component whereas _source_ is the template. Therefore, on attribute name collision inline content elements from parent component takes precedence.
 
+- page/article/article.htm
 ```html
-<!-- page/article/article.htm -->
 <!-- target parent component -->
 <body xmlns:wood="js-lib.com/wood">
 	<!-- inline template element -->
@@ -120,8 +120,8 @@ In this case _target_ is the parent component whereas _source_ is the template. 
 </body>
 ```
 
+- template/article/article.htm
 ```html
-<!-- template/article/article.htm -->
 <!-- source template component -->
 <article xmlns:wood="js-lib.com/wood">
 	<!-- editable element -->
@@ -147,8 +147,8 @@ Inline fragment is an inline template with a single editable referred from paren
 
 In this case _target_ is the parent component whereas _source_ is the template. Therefore, on attribute name collision inline template element from parent component takes precedence.
 
+- page/index/index.htm
 ```html
-<!-- page/index/index.htm -->
 <!-- target parent component -->
 <body xmlns:wood="js-lib.com/wood">
 	<!-- inline template element -->
@@ -156,8 +156,8 @@ In this case _target_ is the parent component whereas _source_ is the template. 
 </body>
 ```
 
+- template/article/article.htm
 ```html
-<!-- template/article/article.htm -->
 <!-- source template component -->
 <article xmlns:wood="js-lib.com/wood">
 	<!-- editable element -->
