@@ -2,7 +2,7 @@ Web components, as used by WOOD tools are based on W3C custom elements that allo
 
 Usual way to declare a custom element is to use a self-executing anonymous function. By W3C convention, custom elements name should be a compound name and have at least one dash.
 
-- lib/nav-separator.js
+-- lib/nav-separator.js
 ```javascript
 (function () {
     class NavSeparator extends HTMLElement {
