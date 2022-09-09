@@ -25,8 +25,8 @@ Beside merging layout files build tool also copy scripts, styles and resources t
 ## Code Sample
 Here is the HTML code for above diagram. Parent component _compo/article_ uses child reference element to declare child component path and to declare parameter _title_. Note that child reference element is empty.
 
+- compo/article/article.htm
 ```html
-<!-- compo/article/article.htm -->
 <!-- parent component -->
 <article xmlns:wood="js-lib.com/wood">
 	<h1>Article Title</h1>
@@ -37,8 +37,8 @@ Here is the HTML code for above diagram. Parent component _compo/article_ uses c
 
 Child component _compo/section_ has a parameter reference with the name matching parent parameter name, _title_. Parameter reference is text replaced with value provided by parent.
 
+- compo/section/section.htm
 ```html
-<!-- compo/section/section.htm -->
 <!-- child component -->
 <section class="section">
 	<!-- parameter reference -->
