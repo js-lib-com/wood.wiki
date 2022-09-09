@@ -14,6 +14,7 @@ Usual way to declare a custom element is to use a self-executing anonymous funct
 })();
 ```
 
+- lib/nav-separator.xml
 ```xml
 <compo>
     <groupId>com.js-lib.web</groupId>
