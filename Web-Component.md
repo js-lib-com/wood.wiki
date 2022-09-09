@@ -31,8 +31,8 @@ This way is enough to include the script and newly defined custom tag name is re
 </page>
 ```
 
-- `page/index/index.htm`
 ```html
+page/index/index.htm
 <body>
     <nav>
         ...
