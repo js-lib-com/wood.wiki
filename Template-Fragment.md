@@ -5,8 +5,8 @@ For templates with a single editable element is possible to merge those two oper
 ## Canonical Syntax
 Be it a template with a single editable element named _section_. Template path is _template/page_.
 
+- template/page/page.htm
 ```html
-<!-- template/page/page.htm -->
 <!-- template component -->
 <body xmlns:wood="js-lib.com/wood">
 	<h1>Body Title</h1>
@@ -18,8 +18,8 @@ Be it a template with a single editable element named _section_. Template path i
 
 On canonical syntax there are two operators and content component should declare `embed` root element.
 
+- page/index/index.htm
 ```html
-<!-- page/index/index.htm -->
 <!-- content component -->
 <embed wood:template="template/page" xmlns:wood="js-lib.com/wood">
 	<!-- content element -->
@@ -34,8 +34,8 @@ For templates with a single editable element there is shorter syntax using a sin
 
 It declares both template path and the editable name with a single operator. Also there is no need for `embed` root element.
 
+- page/index/index.htm
 ```html
-<!-- page/index/index.htm -->
 <!-- content component -->
 <!-- component root element is also content element -->
 <section class="section" wood:template="template/page#section" xmlns:wood="js-lib.com/wood">
