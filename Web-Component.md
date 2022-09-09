@@ -24,7 +24,14 @@ Usual way to declare a custom element is to use a self-executing anonymous funct
 ```
 
 This way is enough to include the script and newly defined custom tag name is ready to use.
+`page/index/index.xml`
+```xml
+<page>
+	<script src="lib/table-view.js"></script>
+</page>
+```
 
+`page/index/index.htm`
 ```html
 <body>
     <nav>
