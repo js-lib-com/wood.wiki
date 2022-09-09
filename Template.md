@@ -30,8 +30,8 @@ Beside merging layout files build tool also copy scripts, styles and resources t
 ## Sample Code
 Here is a page template that provides navigation bar, page title and footer. It has two editable elements for text section and a dialog box named _text_, respectiv _dialog_. Template path is _template/page_.
 
+- template/page/page.htm
 ```html
-<!-- template/page/page.htm -->
 <!-- template component -->
 <body xmlns:wood="js-lib.com/wood">
 	<nav><a href="home">Home</a><a href="about">About</a></nav>	
@@ -46,8 +46,8 @@ Here is a page template that provides navigation bar, page title and footer. It 
 
 Content component provides content for template editables. Layout root has `embed` tag and is not included into built layout.
 
+- page/index/index.htm
 ```html
-<!-- page/index/index.htm -->
 <!-- content component -->
 <embed wood:template="template/page" xmlns:wood="js-lib.com/wood">
 	<!-- content element -->
