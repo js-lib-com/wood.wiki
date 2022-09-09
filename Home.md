@@ -32,8 +32,8 @@ Here is the HTML code for above diagram. Note that WOOD actually codes component
 
 We talk about _component relations_ but strictly speaking is about _layout relations_. Anyway, since component has one and only one layout file we can apply layout files relations to components.
 
+- template/page/page.htm
 ```html
-<!-- template/page/page.htm -->
 <!-- template component -->
 <body xmlns:wood="js-lib.com/wood">
 	<!-- parameter reference -->
@@ -43,8 +43,8 @@ We talk about _component relations_ but strictly speaking is about _layout relat
 </body>
 ```
 
+- compo/dialog/dialog.htm
 ```html
-<!-- compo/dialog/dialog.htm -->
 <!-- child component -->
 <div>
 	<div class="close"></div>
@@ -58,8 +58,8 @@ We talk about _component relations_ but strictly speaking is about _layout relat
 </div>
 ```
 
+- page/home/home.htm
 ```html
-<!-- page/home/home.htm -->
 <!-- content component for template/page -->
 <!-- parent component for compo/dialog -->
 <section wood:template="template/page#section" wood:param="title:Page Title" xmlns:wood="js-lib.com/wood">
@@ -93,6 +93,7 @@ And here is the resulting page:
 ## Web Components
 W3C has a suite of technologies allowing to create reusable custom elements, named _Web Components_. On this suite there is an API named _Custom Elements_ that help in creating new tags with custom behavior, somewhat similar with WOOD component.
 
+-- script/nav-separator.js
 ```javascript
 (function () {
     class NavSeparator extends HTMLElement {
