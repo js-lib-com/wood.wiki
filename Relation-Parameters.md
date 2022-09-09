@@ -11,8 +11,8 @@ Is parent component responsibility to match parameter names and number. Order is
 ## Inclusion
 Reusable child component _compo/section_ is created with customizable section title; parameter name is _title_.
 
+- compo/section/section.htm
 ```html
-<!-- compo/section/section.htm -->
 <!-- child component -->
 <section class="section">
 	<!-- parameter reference -->
@@ -22,8 +22,8 @@ Reusable child component _compo/section_ is created with customizable section ti
 
 Parent component _compo/article_ uses child reference element to declare relation parameter value, with name _title_ (the name defined by child component _compo/section_).
 
+- compo/article/article.htm
 ```html
-<!-- compo/article/article.htm -->
 <!-- parent component -->
 <article xmlns:wood="js-lib.com/wood">
 	<!-- child reference element -->
@@ -44,8 +44,8 @@ Builder tool text replace parameter reference from child component with value pr
 ## Template
 Reusable template component _template/page_ is created with customizable page title; parameter name is _title_.
 
+- template/page/page.htm
 ```html
-<!-- template/page/page.htm -->
 <!-- template component -->
 <body xmlns:wood="js-lib.com/wood">
 	<!-- parameter reference -->
@@ -59,8 +59,8 @@ Reusable template component _template/page_ is created with customizable page ti
 
 Content component _page/index_ uses component root element to declare relation parameter value, with name _title_ (the name defined by template component _template/page_).
 
+- page/index/index.htm
 ```html
-<!-- page/index/index.htm -->
 <!-- content component -->
 <embed wood:template="template/page" wood:param="title:Page Title" xmlns:wood="js-lib.com/wood">
 	<!-- content element -->
@@ -83,8 +83,8 @@ Builder tool text replace parameter reference from template component with value
 ## Template Fragment
 Reusable template component _template/page_ is created with customizable page title; parameter name is _title_.
 
+- template/page/page.htm
 ```html
-<!-- template/page/page.htm -->
 <!-- template component -->
 <body xmlns:wood="js-lib.com/wood">
 	<!-- parameter reference -->
@@ -96,8 +96,8 @@ Reusable template component _template/page_ is created with customizable page ti
 
 Content component _page/index_ uses component root element to declare relation parameter value, with name _title_ (the name defined by template component _template/page_).
 
+- page/index/index.htm
 ```html
-<!-- page/index/index.htm -->
 <!-- content component -->
 <section wood:template="template/page#section" wood:param="title:Page Title" xmlns:wood="js-lib.com/wood"></section>
 ```
@@ -114,8 +114,8 @@ Builder tool text replace parameter reference from template component with value
 ## Inline Template
 Reusable template component _template/article_ is created with customizable article title; parameter name is _title_.
 
+- template/article/article.htm
 ```html
-<!-- template/article/article.htm -->
 <!-- template component -->
 <article xmlns:wood="js-lib.com/wood">
 	<!-- parameter reference -->
@@ -129,8 +129,8 @@ Reusable template component _template/article_ is created with customizable arti
 
 Parent component _page/article_ uses inline template element to declare relation parameter value, with name _title_ (the name defined by template component _template/article_).
 
+- page/article/article.htm
 ```html
-<!-- page/article/article.htm -->
 <!-- parent component -->
 <body xmlns:wood="js-lib.com/wood">
 	<!-- inline template element -->
@@ -160,8 +160,8 @@ Inline fragment is an inline template with a single editable referred from paren
 
 Reusable template component _template/article_ is created with customizable article title; parameter name is _title_.
 
+- template/article/article.htm
 ```html
-<!-- template/article/article.htm -->
 <!-- template component -->
 <article xmlns:wood="js-lib.com/wood">
 	<!-- parameter reference -->
@@ -173,8 +173,8 @@ Reusable template component _template/article_ is created with customizable arti
 
 Parent component _page/article_ uses inline template element to declare relation parameter value, with name _title_ (the name defined by template component _template/article_).
 
+- page/article/article.htm
 ```html
-<!-- page/article/article.htm -->
 <!-- parent component -->
 <body xmlns:wood="js-lib.com/wood">
 	<!-- inline template element -->
