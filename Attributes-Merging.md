@@ -14,8 +14,8 @@ On components inclusion, attributes from child reference element on parent are m
 
 In this case _target_ is the parent component whereas _source_ is the child. Therefore, on attribute name collision child reference element from parent takes precedence.
 
+- compo/article/article.htm
 ```html
-<!-- compo/article/article.htm -->
 <!-- target parent component -->
 <article xmlns:wood="js-lib.com/wood">
 	<!-- child reference element -->
@@ -23,8 +23,8 @@ In this case _target_ is the parent component whereas _source_ is the child. The
 </article>
 ```
 
+- compo/section/section.htm
 ```html
-<!-- compo/section/section.htm -->
 <!-- source child component -->
 <section id="child" class="section"></section>
 ```
