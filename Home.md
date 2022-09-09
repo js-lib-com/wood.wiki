@@ -93,7 +93,7 @@ And here is the resulting page:
 ## Web Components
 W3C has a suite of technologies allowing to create reusable custom elements, named _Web Components_. On this suite there is an API named _Custom Elements_ that help in creating new tags with custom behavior, somewhat similar with WOOD component.
 
--- script/nav-separator.js
+- script/nav-separator.js
 ```javascript
 (function () {
     class NavSeparator extends HTMLElement {
