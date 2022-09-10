@@ -6,7 +6,7 @@ All component files are stored in a single directory; by convention directory na
 |--------------|------|-----------|-------------|
 | ${compo-name}.htm | [HTML Layout](#html-layout) | .htm | graphical elements description |
 | ${compo-name}.css | [CSS Style](#css-style) | .css | styles regarding layout |
-| ${compo-name}.js  | [JavaScript](#javascript) | .js  | behavior and dynamic layout manipulations |
+| ${compo-name}.js  | [JavaScript](#javascript) | .js  | component behavior and dynamic layout manipulations |
 | ${compo-name}.xml | [Descriptor](#descriptor) | .xml | component descriptor |
 | \*.xml  | [Variables](#variables) | .xml | variables declared with reference, e.g. `@string/name` |
 | \*.\*    | [Resources](#resources) | .\*   | resource files, e.g. media files |
