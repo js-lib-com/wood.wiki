@@ -57,6 +57,6 @@ Here we have a parent component _compo/article_. Inside its directory we store a
 </select>
 ```
 
-Using subcomponents allows to 'hide private components' but there is no formal constraint. It is merely a good practice recommendation nut not enforced by build tool.
+Using subcomponents allows to 'hide private components' but there is no formal constraint. It is merely a good practice recommendation but not enforced by build tool.
 
 Note that subcomponents, be it component directories or widget files, are not strictly part of component; when searching for component files subcomponents are ignored.
