@@ -9,7 +9,7 @@ All component files are stored in a single directory; by convention directory na
 | ${compo-name}.js  | [JavaScript](#javascript) | .js  | component behavior and dynamic layout manipulations |
 | ${compo-name}.xml | [Descriptor](#descriptor) | .xml | component descriptor |
 | \*.xml  | [Variables](#variables) | .xml | variables declared with variable reference, e.g. `@string/name` |
-| \*.\*    | [Resources](#resources) | .\*   | resource (mostly media) files declared with resource references, @image/icon |
+| \*.\*    | [Resources](#resources) | .\*   | resource files declared with resource references, e.g. @image/icon |
 
 ```
 ./compo/section/section.htm
