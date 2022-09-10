@@ -10,10 +10,11 @@ All component files are stored in a single directory; by convention directory na
 ```
 
 ## Widget
-A primitive [component](#component) that has only layout file therefore does not require a separated directory. For example a select with options initialized and reused in multiple pages. An widget can be used only for inclusion and uses the same `wood:compo="component/path"` operator as normal component.
+A primitive [component](#component) that has only layout file therefore does not require a separated directory. For example a select with options initialized and reused in multiple pages. An widget can be used only for inclusion and uses the same `wood:compo="component/path"` operator as the normal component.
 
-## Subdirectories
-It is allowed to store a component directory inside another component. Usually these components are in an aggregation relation but is not mandatory; for this reason we do not use subcomponent term.
+
+## Subcomponent
+It is allowed to store a component directory inside another component. Usually these components are in an aggregation relation but is not mandatory. Subcomponents can be used for [widgets](#widget) too: it is allowed to store the widget file inside a component directory.
 
 Here we have a parent component _compo/article_. Inside its directory we store a child component _compo/article/section_.
 
@@ -32,5 +33,5 @@ Here we have a parent component _compo/article_. Inside its directory we store a
 <section></section>
 ```
 
-Using subdirectories allow to 'hide private' components but there is no formal constraint. It is merely a good practice recommendation nut not enforced by build tool.
- 
+Using subcomponents allows to 'hide private components' but there is no formal constraint. It is merely a good practice recommendation nut not enforced by build tool.
+
