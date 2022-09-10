@@ -21,6 +21,7 @@ All component files are stored in a single directory; by convention directory na
 ## HTML Layout
 
 ## CSS Style
+Component style regarding user interface layout, that is, dimensions and positions for graphical elements. It is forbidden to include visual (aspect) CSS styles into component style file. These rules should be managed by theme styles, global per application.
 
 ## JavaScript
 
