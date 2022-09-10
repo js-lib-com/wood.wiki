@@ -8,7 +8,7 @@ All component files are stored in a single directory; by convention directory na
 | section.css | [CSS Style](#css-style) | .css | component styles regarding layout; visual (theme) styles are not allowed |
 | section.js  | [JavaScript](#javascript) | .js  | component behavior and dynamic layout manipulations |
 | section.xml | [Descriptor](#descriptor) | .xml | component descriptor |
-| string.xml  | [String Variables](#string-variables) | .xml | strings variables declared with string reference `@string/name` |
+| *.xml  | [Variables](#variables) | .xml | variables declared with reference, e.g. `@string/name` |
  
 
 ```
@@ -27,7 +27,16 @@ All component files are stored in a single directory; by convention directory na
 ## Descriptor
 Component descriptor is a XML file storing component properties. Descriptor root element has a tag consistent with component type: `page`, `template` and `compo`. 
 
-## String Variables
+## Variables
+
+| Type | Description |
+|------|-------------|
+| string | Plain string values mainly for multi-languages support |
+| text   | Same as string but allows for HTML format. Text variable value is a HTML fragment that is imported in place of variable reference. For this reason it is valid only in places where child elements are legal. |
+| color  | A reusable color, mainly for styles. Color format is that defined by CSS standard. |
+| dimen  | A style dimension or position. It is a numeric value and units with format defined by CSS standard. |
+| link   | Links references to local or third part resources, mainly for <code>href</code> attribute. |
+| tip    | Tool-tip value. |
 
 ## Widget
 Widget is a primitive [component](#component) that has only layout file therefore does not require a separated directory. For this reason we commonly refer widget's layout file as _widget file_.
