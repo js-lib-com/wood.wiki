@@ -2,14 +2,14 @@ WOOD component, for short component, is a reusable unit similar to object from O
 
 All component files are stored in a single directory; by convention directory name is the component name. If component has only layout file there is no need for separated directory and such simplified component is known as [widget](#widget).
 
-| File | Type | Extension | Description |
-|------|------|-----------|-------------|
-| section.htm | [HTML Layout](#html-layout) | .htm | component graphical elements description |
-| section.css | [CSS Style](#css-style) | .css | component styles regarding layout; visual (theme) styles are not allowed |
-| section.js  | [JavaScript](#javascript) | .js  | component behavior and dynamic layout manipulations |
-| section.xml | [Descriptor](#descriptor) | .xml | component descriptor |
+| File Pattern | Type | Extension | Description |
+|--------------|------|-----------|-------------|
+| ${compo-name}.htm | [HTML Layout](#html-layout) | .htm | component graphical elements description |
+| ${compo-name}.css | [CSS Style](#css-style) | .css | component styles regarding layout; visual (theme) styles are not allowed |
+| ${compo-name}.js  | [JavaScript](#javascript) | .js  | component behavior and dynamic layout manipulations |
+| ${compo-name}.xml | [Descriptor](#descriptor) | .xml | component descriptor |
 | *.xml  | [Variables](#variables) | .xml | variables declared with reference, e.g. `@string/name` |
- 
+| *.*    | [Resources](#resources) | .*   | resource files, e.g. media files |
 
 ```
 ./compo/section/section.htm
@@ -37,6 +37,9 @@ Component descriptor is a XML file storing component properties. Descriptor root
 | dimen  | A style dimension or position. It is a numeric value and units with format defined by CSS standard. |
 | link   | Links references to local or third part resources, mainly for <code>href</code> attribute. |
 | tip    | Tool-tip value. |
+
+## Resources
+
 
 ## Widget
 Widget is a primitive [component](#component) that has only layout file therefore does not require a separated directory. For this reason we commonly refer widget's layout file as _widget file_.
