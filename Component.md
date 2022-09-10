@@ -40,6 +40,13 @@ Component descriptor is a XML file storing component properties. Descriptor root
 
 ## Resources
 
+| Type | Description |
+|------|-------------|
+| image | Image file stored on server and linked via URLs from source files, be it layout, style or script. |
+| audio | The same as image but with audio content. |
+| video | The same as image but with video content. |
+| font  | Font family file loaded from server and declared by <code>@font-face</code> style rule. |
+| file  | Generic file, for example license text file. |
 
 ## Widget
 Widget is a primitive [component](#component) that has only layout file therefore does not require a separated directory. For this reason we commonly refer widget's layout file as _widget file_.
