@@ -4,9 +4,9 @@ All component files are stored in a single directory; by convention directory na
 
 | File Pattern | Type | Extension | Description |
 |--------------|------|-----------|-------------|
-| ${compo-name}.htm | [HTML Layout](#html-layout) | .htm | component graphical elements description |
-| ${compo-name}.css | [CSS Style](#css-style) | .css | component styles regarding layout; visual (theme) styles are not allowed |
-| ${compo-name}.js  | [JavaScript](#javascript) | .js  | component behavior and dynamic layout manipulations |
+| ${compo-name}.htm | [HTML Layout](#html-layout) | .htm | graphical elements description |
+| ${compo-name}.css | [CSS Style](#css-style) | .css | styles regarding layout |
+| ${compo-name}.js  | [JavaScript](#javascript) | .js  | behavior and dynamic layout manipulations |
 | ${compo-name}.xml | [Descriptor](#descriptor) | .xml | component descriptor |
 | \*.xml  | [Variables](#variables) | .xml | variables declared with reference, e.g. `@string/name` |
 | \*.\*    | [Resources](#resources) | .\*   | resource files, e.g. media files |
