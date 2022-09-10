@@ -4,11 +4,11 @@ All component files are stored in a single directory; by convention directory na
 
 | File | Type | Extension | Description |
 |------|------|-----------|-------------|
-| section.htm | HTML layout      | .htm | component graphical elements description |
-| section.css | CSS style        | .css | component styles regarding layout; visual (theme) styles are not allowed |
-| section.js  | JavaScript       | .js  | component behavior and dynamic layout manipulations |
-| section.xml | Descriptor       | .xml | component descriptor |
-| string.xml  | String variables | .xml | strings variables declared with string reference `@string/name` |
+| section.htm | [HTML Layout](#html-layout) | .htm | component graphical elements description |
+| section.css | [CSS Style](#css-style) | .css | component styles regarding layout; visual (theme) styles are not allowed |
+| section.js  | [JavaScript](#javascript) | .js  | component behavior and dynamic layout manipulations |
+| section.xml | [Descriptor](#descriptor) | .xml | component descriptor |
+| string.xml  | [String Variables](#string-variables) | .xml | strings variables declared with string reference `@string/name` |
  
 
 ```
@@ -18,8 +18,16 @@ All component files are stored in a single directory; by convention directory na
                +section.xml    
 ```
 
+## HTML Layout
+
+## CSS Style
+
+## JavaScript
+
 ## Descriptor
 Component descriptor is a XML file storing component properties. Descriptor root element has a tag consistent with component type: `page`, `template` and `compo`. 
+
+## String Variables
 
 ## Widget
 Widget is a primitive [component](#component) that has only layout file therefore does not require a separated directory. For this reason we commonly refer widget's layout file as _widget file_.
