@@ -15,6 +15,8 @@ A primitive [component](#component) that has only layout file therefore does not
 ## Subdirectories
 It is allowed to store a component directory inside another component. Usually these components are in an aggregation relation but is not mandatory; for this reason we do not use subcomponent term.
 
+Here we have a parent component _compo/article_. Inside its directory we store a child component _compo/article/section_.
+
 - compo/article/article.htm
 ```html
 <!-- parent component -->
