@@ -4,7 +4,12 @@ All component files are stored in a single directory; by convention directory na
 
 | File | Type | Extension | Description |
 |------|------|-----------|-------------|
-| section.htm | layout file | .HTM | component graphical elements description |
+| section.htm | HTML layout      | .htm | component graphical elements description |
+| section.css | CSS style        | .css | component styles regarding layout; visual (theme) styles are not allowed |
+| section.js  | JavaScript       | .js  | component behavior and dynamic layout manipulations |
+| section.xml | Descriptor       | .xml | component descriptor |
+| string.xml  | String variables | .xml | strings variables declared with string reference `@string/name` |
+ 
 
 ```
 ./compo/section/section.htm
