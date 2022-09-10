@@ -10,7 +10,9 @@ All component files are stored in a single directory; by convention directory na
 ```
 
 ## Widget
-A primitive [component](#component) that has only layout file therefore does not require a separated directory. For example a select with options initialized and reused in multiple pages. An widget can be used only for inclusion and uses the same `wood:compo="component/path"` operator as the normal component.
+Widget is a primitive [component](#component) that has only layout file therefore does not require a separated directory. For this reason we commonly refer layout files as _widget file_.
+
+For example a select with options initialized and reused in multiple pages. An widget can be used only for inclusion and uses the same `wood:compo="component/path"` operator as the normal component.
 
 Even if an widget is not reused between multiple parent components, using a widget instead of inline coding helps in HTML code maintainability, e.g. a select with a long list of options. It is recommended to store such 'private' widget inside component directory, although strictly speaking widget is not one of the component files, see [Subcomponent](#subcomponent).
 
