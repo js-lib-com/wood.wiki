@@ -12,6 +12,20 @@ All component files are stored in a single directory; by convention directory na
 ## Widget
 A primitive [component](#component) that has only layout file therefore does not require a separated directory. For example a select with options initialized and reused in multiple pages. An widget can be used only for inclusion and uses the same `wood:compo="component/path"` operator as normal component.
 
-## Subcomponent
-It is allowed to store a component directory inside another component. Usually these components are in an aggregation relation but is not mandatory; for this reason the term subcomponent is not promoted.
+## Subdirectories
+It is allowed to store a component directory inside another component. Usually these components are in an aggregation relation but is not mandatory; for this reason we do not use subcomponent term.
 
+- compo/article/article.htm
+```html
+<!-- parent component -->
+<article xmlns:wood="js-lib.com/wood">
+	<!-- child reference element -->
+	<section wood:compo="compo/article/section"></section>
+</article>
+```
+
+- compo/article/section/section.htm
+```html
+<!-- child component -->
+<section></section>
+```
