@@ -29,3 +29,6 @@ It is allowed to store a component directory inside another component. Usually t
 <!-- child component -->
 <section></section>
 ```
+
+Using subdirectories allow to 'hide private' components but there is no formal constraint. It is merely a good practice recommendation nut not enforced by build tool.
+ 
