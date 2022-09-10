@@ -2,6 +2,10 @@ WOOD component, for short component, is a reusable unit similar to object from O
 
 All component files are stored in a single directory; by convention directory name is the component name. If component has only layout file there is no need for separated directory and such simplified component is known as [widget](#widget).
 
+| File | Type | Extension | Description |
++------+------+-----------+-------------+
+| section.htm | layout file | .HTM | component graphical elements description |
+
 ```
 ./compo/section/section.htm
                +section.css
