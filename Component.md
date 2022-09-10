@@ -2,14 +2,14 @@ WOOD component, for short component, is a reusable unit similar to object from O
 
 All component files are stored in a single directory; by convention directory name is the component name. If component has only layout file there is no need for separated directory and such simplified component is known as [widget](#widget).
 
-| File Pattern | Type | Extension | Description |
-|--------------|------|-----------|-------------|
-| ${compo-name}.htm | [HTML Layout](#html-layout) | .htm | graphical elements description |
-| ${compo-name}.css | [CSS Style](#css-style) | .css | styles regarding layout |
-| ${compo-name}.js  | [JavaScript](#javascript) | .js  | component behavior and dynamic layout manipulations |
-| ${compo-name}.xml | [Descriptor](#descriptor) | .xml | component descriptor |
-| \*.xml  | [Variables](#variables) | .xml | variables declared with variable reference, e.g. `@string/name` |
-| \*.\*    | [Resources](#resources) | .\*   | resource files declared with resource references, e.g. @image/icon |
+| File Pattern | Type | Description |
+|--------------|------|-------------|
+| ${compo-name}.htm | [HTML Layout](#html-layout) | graphical elements description |
+| ${compo-name}.css | [CSS Style](#css-style) | styles regarding layout |
+| ${compo-name}.js  | [JavaScript](#javascript) | component behavior and dynamic layout manipulations |
+| ${compo-name}.xml | [Descriptor](#descriptor) | component descriptor |
+| \*.xml  | [Variables](#variables) | variables declared with variable reference, e.g. `@string/name` |
+| \*.\*    | [Resources](#resources) | resource files declared with resource references, e.g. @image/icon |
 
 ```
 ./compo/section/section.htm
