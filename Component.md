@@ -14,7 +14,7 @@ A primitive [component](#component) that has only layout file therefore does not
 
 
 ## Subcomponent
-It is allowed to store a component directory inside another component. Usually these components are in an aggregation relation but is not mandatory. Subcomponents can be used for [widgets](#widget) too: it is allowed to store the widget file inside a component directory.
+It is allowed to store a component directory inside another component. Usually these components are in an aggregation relation but is not mandatory. 
 
 Here we have a parent component _compo/article_. Inside its directory we store a child component _compo/article/section_.
 
@@ -31,6 +31,27 @@ Here we have a parent component _compo/article_. Inside its directory we store a
 ```html
 <!-- child component -->
 <section></section>
+```
+
+Subcomponents can be used for [widgets](#widget) too: it is allowed to store the widget file inside a component directory.
+
+Here we have a parent component _compo/article_. Inside its directory we store a widget file _compo/article/select/select.htm_, with component path  _compo/article/select_.
+
+- compo/article/article.htm
+```html
+<!-- parent component -->
+<article xmlns:wood="js-lib.com/wood">
+	<!-- child reference element -->
+	<section wood:compo="compo/article/select"></section>
+</article>
+```
+
+- compo/article/select/select.htm
+```html
+<!-- child component -->
+<select>
+	<option>...</option>
+</select>
 ```
 
 Using subcomponents allows to 'hide private components' but there is no formal constraint. It is merely a good practice recommendation nut not enforced by build tool.
