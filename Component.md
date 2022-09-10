@@ -8,8 +8,8 @@ All component files are stored in a single directory; by convention directory na
 | ${compo-name}.css | [CSS Style](#css-style) | .css | styles regarding layout |
 | ${compo-name}.js  | [JavaScript](#javascript) | .js  | component behavior and dynamic layout manipulations |
 | ${compo-name}.xml | [Descriptor](#descriptor) | .xml | component descriptor |
-| \*.xml  | [Variables](#variables) | .xml | variables declared with reference, e.g. `@string/name` |
-| \*.\*    | [Resources](#resources) | .\*   | resource files, e.g. media files |
+| \*.xml  | [Variables](#variables) | .xml | variables declared with variable reference, e.g. `@string/name` |
+| \*.\*    | [Resources](#resources) | .\*   | resource (mostly media) files declared with resource references, @image/icon |
 
 ```
 ./compo/section/section.htm
