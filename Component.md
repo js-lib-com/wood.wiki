@@ -13,7 +13,7 @@ All component files are stored in a single directory; by convention directory na
 | \*.xml  | [Variables](#variables) | variables declared with variable reference, e.g. `@string/name` |
 | \*.\*    | [Resources](#resources) | resource files declared with resource references, e.g. @image/icon |
 
-There are two kinds component files: source files and resource files. Source files are those four with component name as base name plus variables definition files. All source files contain resource references to 
+There are two major kinds of component files: source files and resource files. Source files are those four with component name as base name plus variables definition files. All source files may contain [references](Reference) to variables or resource files - mostly media files.
 
 When scanning project file for components, WOOD uses above file patterns, in listed order:
 - searches for files with base name the same as parent directory name and with exact extension; these are core component files,
