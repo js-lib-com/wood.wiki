@@ -17,7 +17,7 @@ First four file types, those with component name as base name are collectively k
 
 When scanning project file for components, WOOD uses next logic:
 - core files are loaded by file name with extension form above table,
-- variables definition files are XML files (of course exception descriptor file) that have root element tag recognized as a variable; see [Variables](#variables) for supported types.
+- variables definition files are XML files (of course excepting descriptor file) that have root element tag recognized as a variable; see [Variables](#variables) for supported types.
 
 ## HTML Layout
 
