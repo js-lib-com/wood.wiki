@@ -95,6 +95,6 @@ As stated layout parameters are the operand for <code>wood:param</code> operator
 ### Expression Evaluation
 Evaluation syntax is described above, here is a sample: `@eval(add @dimen/div-height 2px)`. It has two parts: evaluation at-mark and expression using LISP prefix notation. Source reader uses a meta builder to detect evaluations and extract expression that is passed to interpreter. 
 
-At this point is legal for expression to contain resource references - note `@dimen/div-height` from example; source reader uses references resolver to resolve them before passing expression to interpreter. Note that reference resolver is step 4. from recursive reference scanning described by resource reference section.
+At this point is legal for expression to contain resource references - note `@dimen/div-height` from example; source reader uses references resolver to resolve them before passing expression to interpreter. Note that reference resolver is step 4 from recursive reference scanning described by resource reference section.
 
 Interpreter performs the actual expression evaluation and returns a not null and not empty value that is used by this class to replace evaluation annotation from source file.
