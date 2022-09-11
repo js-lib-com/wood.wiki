@@ -97,4 +97,4 @@ Evaluation syntax is described above, here is a sample: `@eval(add @dimen/div-he
 
 At this point is legal for expression to contain resource references - note `@dimen/div-height` from example; source reader uses references resolver to resolve them before passing expression to interpreter. Note that reference resolver is step 4 from recursive reference scanning described by resource reference section.
 
-Interpreter performs the actual expression evaluation and returns a not null and not empty value that is used by this class to replace evaluation annotation from source file.
+Interpreter performs the actual expression evaluation and returns a not null and not empty value that is used by source reader to replace, on the fly, evaluation annotation from source file.
