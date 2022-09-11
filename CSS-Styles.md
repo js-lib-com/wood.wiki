@@ -82,7 +82,7 @@ In order to avoid accidental overriding WOOD uses namespace for component CSS st
 
 When including child widgets, parent should avoiding using global namespace. Instead every parent section should use namespace on its direct scope. In example below do not use `ro-gnotis-userpage` class on `body` element but to first and last `div` elements.
 
-```text
+```
     +------------------------------+    &lt;body&gt;                                       user-page.css
     | +--------------------------+ |      &lt;div class="ro-gnotis-userpage"&gt;           .ro-gnotis-userpage .header {
     | | .ro-gnotis-userpage      | |        &lt;div class="header"&gt;&lt;/div&gt;                 background-color: red;
