@@ -21,7 +21,7 @@ Child reference operator is used into parent component, that is, the component t
 <body xmlns:wood="js-lib.com/wood">
 	...
 	<!-- child reference element -->
-	<div wood:compo="res/compo/dialog"></div>
+	<div wood:compo="compo/dialog"></div>
 	...
 </body>
 ```
@@ -48,7 +48,7 @@ In order for content components to provide implementation for template editables
 
 ```html
 <!-- content component -->
-<embed wood:template="res/template/page" xmlns:wood="js-lib.com/wood">
+<embed wood:template="template/page" xmlns:wood="js-lib.com/wood">
 	...
 </embed>
 ```
@@ -67,7 +67,7 @@ Syntax is identical with template reference, `wood:template="template/path"`. Bu
 <body xmlns:wood="js-lib.com/wood">
 	...
 	<!-- inline template -->
-	<section wood:template="res/template/page">
+	<section wood:template="template/page">
 		<!-- inline content -->
 	</section>
 	...
@@ -83,7 +83,7 @@ This operator is always used in conjunction with [template reference](#template-
 
 ```html
 <!-- content component -->
-<embed wood:template="res/template/page" xmlns:wood="js-lib.com/wood">
+<embed wood:template="template/page" xmlns:wood="js-lib.com/wood">
 	<!-- content element -->
 	<section wood:content="section">
 		...
@@ -100,7 +100,7 @@ Resulting operator has syntax `wood:template="template/path#editable-name"`, ins
 
 ```html
 <!-- content component -->
-<section wood:template="res/template/page#section" xmlns:wood="js-lib.com/wood">
+<section wood:template="template/page#section" xmlns:wood="js-lib.com/wood">
 	...
 </section>
 ```
@@ -117,12 +117,12 @@ Here is an example for an aggregation. On templates inheritance is similar.
 <body xmlns:wood="js-lib.com/wood">
 	...
 	<!-- child component reference with parameter -->
-	<div wood:compo="res/compo/dialog" wood:param="title:Dialog Title"></section>
+	<div wood:compo="compo/dialog" wood:param="title:Dialog Title"></section>
 	...
 </body>
 ```
 
-On _res/compo/dialog_ child component, parameter reference `@param/title` is text replaced with value provided by parent component - _Dialog Title_. Parameter name should also match, in our example _title_.
+On _compo/dialog_ child component, parameter reference `@param/title` is text replaced with value provided by parent component - _Dialog Title_. Parameter name should also match, in our example _title_.
 
 ```html
 <!-- child component -->
@@ -136,4 +136,4 @@ On _res/compo/dialog_ child component, parameter reference `@param/title` is tex
 Parameter reference is allowed anywhere XML syntax allows a string.
 
 ---
-Last updated 6/9/2022.
+Last updated 9/6/2022.

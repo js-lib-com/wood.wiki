@@ -1,4 +1,4 @@
-OOP aggregation, inclusion in WOOD parlance, is the process of inserting a child component into a parent. It can be a recursive process allowing creation of trees of arbitrary complexity.
+OOP aggregation, component inclusion or simply inclusion in WOOD parlance, is the process of inserting a child component into a parent. It can be a recursive process allowing creation of trees of arbitrary complexity.
 
 Parent defines the component path to child and optional relation parameters. Child component has references for parameters provided by parent, if any.
 
@@ -25,8 +25,9 @@ Beside merging layout files build tool also copy scripts, styles and resources t
 ## Code Sample
 Here is the HTML code for above diagram. Parent component _compo/article_ uses child reference element to declare child component path and to declare parameter _title_. Note that child reference element is empty.
 
+- compo/article/article.htm
 ```html
-<!-- parent component compo/article -->
+<!-- parent component -->
 <article xmlns:wood="js-lib.com/wood">
 	<h1>Article Title</h1>
 	<!-- child reference element -->
@@ -36,8 +37,9 @@ Here is the HTML code for above diagram. Parent component _compo/article_ uses c
 
 Child component _compo/section_ has a parameter reference with the name matching parent parameter name, _title_. Parameter reference is text replaced with value provided by parent.
 
+- compo/section/section.htm
 ```html
-<!-- child component compo/section -->
+<!-- child component -->
 <section class="section">
 	<!-- parameter reference -->
 	<h2>@param/title</h2>
@@ -58,4 +60,4 @@ And here is the resulting layout. Elements from both parent and child components
 ```
 
 ---
-Last updated 7/9/2022.
+Last updated 9/7/2022.

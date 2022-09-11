@@ -3,7 +3,9 @@ When content component is referring to a template using canonical syntax there a
 For templates with a single editable element is possible to merge those two operators into a single one: `wood:template="template/path#editable-name"`. Please not the hash (#) character.
 
 ## Canonical Syntax
-Be it a template with a single editable element named _section_. Template path is _res/template/page_.
+Be it a template with a single editable element named _section_. Template path is _template/page_.
+
+- template/page/page.htm
 ```html
 <!-- template component -->
 <body xmlns:wood="js-lib.com/wood">
@@ -15,9 +17,11 @@ Be it a template with a single editable element named _section_. Template path i
 ```
 
 On canonical syntax there are two operators and content component should declare `embed` root element.
+
+- page/index/index.htm
 ```html
 <!-- content component -->
-<embed wood:template="res/template/page" xmlns:wood="js-lib.com/wood">
+<embed wood:template="template/page" xmlns:wood="js-lib.com/wood">
 	<!-- content element -->
 	<section wood:content="section">
 		<h2>Section Title</h2>
@@ -26,14 +30,15 @@ On canonical syntax there are two operators and content component should declare
 </embed>
 ```
 ## Fragment Syntax
-For templates with a single editable element there is shorter syntax using a single operator `wood:template="res/template/page#section"`. Syntax for this operator is using URL fragment notation with hash (#) separator, hence its name. 
+For templates with a single editable element there is shorter syntax using a single operator `wood:template="template/page#section"`. Syntax for this operator is using URL fragment notation with hash (#) separator, hence its name. 
 
 It declares both template path and the editable name with a single operator. Also there is no need for `embed` root element.
 
+- page/index/index.htm
 ```html
 <!-- content component -->
 <!-- component root element is also content element -->
-<section class="section" wood:template="res/template/page#section" xmlns:wood="js-lib.com/wood">
+<section class="section" wood:template="template/page#section" xmlns:wood="js-lib.com/wood">
 	<h2>Section Title</h2>
 	<p>Section content...</p>
 </section>
@@ -61,4 +66,4 @@ Template fragment syntax can also be used for inline templating. Here we provide
 For details see [Inline Template](Inline-Template).
 
 ---
-Last updated 5/9/2022.
+Last updated 9/5/2022.

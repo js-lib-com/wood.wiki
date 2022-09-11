@@ -1,29 +1,31 @@
-In both aggregation and inheritance we have a _target_ component that embeds a reusable component, in this context named _embedded_ component. Consequently, elements involved into relation definition from those two containers are named target and embedded elements.
+In both aggregation and inheritance we have a _target_ component that reuses a component, in this context named _source_ component. Consequently, elements involved into these relations definition are named target and source elements.
 
 These elements can have attributes and build tool takes care to merge them into resulting layout.
 
 Merging algorithm follow these rules:
-- all attributes from both target and embedded elements are copied into resulting layout,
+- all attributes from both target and source elements are copied into resulting layout,
 - if attribute name collides target element takes precedence,
-- for _class_ attributes create a set from all classes from both target and embedded elements, in no particular order.
+- for _class_ attributes create a set from all classes from both target and source elements, in no particular order.
+
+On attributes name collision, the goal is to allow target component to overwrite reused component attributes, enabling in place customization.
 
 ## Inclusion
 On components inclusion, attributes from child reference element on parent are merged with attributes from child component root element.
 
-In this case _target_ is the parent component whereas _embedded_ is the child. Therefore, on attribute name collision child reference element from parent takes precedence.
+In this case _target_ is the parent component whereas _source_ is the child. Therefore, on attribute name collision child reference element from parent takes precedence.
 
+- compo/article/article.htm
 ```html
-<!-- compo/article/article.htm -->
-<!-- parent component -->
+<!-- target parent component -->
 <article xmlns:wood="js-lib.com/wood">
 	<!-- child reference element -->
 	<section id="parent" class="text" wood:compo="compo/section"></section>
 </article>
 ```
 
+- compo/section/section.htm
 ```html
-<!-- compo/section/section.htm -->
-<!-- child component -->
+<!-- source child component -->
 <section id="child" class="section"></section>
 ```
 
@@ -36,21 +38,24 @@ On resulting layout, colliding _id_ attribute has value from parent component an
 ```
 
 ## Template
+When using templates, attributes from editable elements on template are merged with attributes from content elements (from content component), matching editable name.
 
+In this case _target_ is the content component whereas _source_ is the template. Therefore, on attribute name collision content elements from content component take precedence.
+
+- template/page/page.htm
 ```html
-<!-- template/page/page.htm -->
-<!-- template component -->
+<!-- source template component -->
 <body xmlns:wood="js-lib.com/wood">
 	<!-- editable element -->
-	<section id="first-section" class="section1" wood:editable="section1"></section>
+	<section id="section1" class="section1" wood:editable="section1"></section>
 	<!-- editable element -->
-	<section id="second-section" class="section2" wood:editable="section2"></section>
+	<section id="section2" class="section2" wood:editable="section2"></section>
 </body>
 ```
 
+- page/index/index.htm
 ```html
-<!-- page/index/index.htm -->
-<!-- content component -->
+<!-- target content component -->
 <embed id="content" wood:template="template/page" xmlns:wood="js-lib.com/wood">
 	<!-- content element -->
 	<section id="content1" class="text1" wood:content="section1"></section>
@@ -59,7 +64,8 @@ On resulting layout, colliding _id_ attribute has value from parent component an
 </embed>
 ```
 
-And here is the resulting page:
+On resulting layout, colliding _id_ attribute has value from content component and _class_ attribute sum up both template and content classes.
+
 ```html
 <body>
 	<section id="content1" class="section1 text1"></section>
@@ -68,24 +74,27 @@ And here is the resulting page:
 ```
 
 ## Template Fragment
-If template has a single editable there is the [template fragment](Template-Fragment) syntax. In this case content component uses a single operator instead of two.
+If template has a single editable there is the [template fragment](Template-Fragment) syntax. When using template fragment, attributes from editable element on template are merged with attributes from content element (from content component).
 
+In this case _target_ is the content component whereas _source_ is the template. Therefore, on attribute name collision content element from content component takes precedence.
+
+- template/page/page.htm
 ```html
-<!-- template/page/page.htm -->
-<!-- template component -->
+<!-- source template component -->
 <body xmlns:wood="js-lib.com/wood">
 	<!-- editable element -->
 	<section id="section" class="section" wood:editable="section"></section>
 </body>
 ```
 
+- page/index/index.htm
 ```html
-<!-- page/index/index.htm -->
-<!-- content component -->
+<!-- target content component -->
 <section id="content" class="text" wood:template="template/page#section" xmlns:wood="js-lib.com/wood"></section>
 ```
 
-And here is the resulting page:
+On resulting layout, colliding _id_ attribute has value from content component and _class_ attribute sum up both template and content classes.
+
 ```html
 <body>
 	<section id="content" class="section text"></section>
@@ -95,11 +104,11 @@ And here is the resulting page:
 ## Inline Template
 Attributes from inline content elements on parent component are merged with attributes from template editable elements, matching editable name.
 
-In this case _target_ is the parent component whereas _embedded_ is the template. Therefore, on attribute name collision inline content elements from parent component takes precedence.
+In this case _target_ is the parent component whereas _source_ is the template. Therefore, on attribute name collision inline content elements from parent component takes precedence.
 
+- page/article/article.htm
 ```html
-<!-- page/article/article.htm -->
-<!-- page component -->
+<!-- target parent component -->
 <body xmlns:wood="js-lib.com/wood">
 	<!-- inline template element -->
 	<article wood:template="template/article">
@@ -111,9 +120,9 @@ In this case _target_ is the parent component whereas _embedded_ is the template
 </body>
 ```
 
+- template/article/article.htm
 ```html
-<!-- template/article/article.htm -->
-<!-- template component -->
+<!-- source template component -->
 <article xmlns:wood="js-lib.com/wood">
 	<!-- editable element -->
 	<section id="article1" class="editable1" wood:editable="section1"></section>
@@ -134,22 +143,22 @@ On resulting layout, colliding _id_ attributes has value from parent component a
 ```
 
 ## Inline Fragment
-Inline fragment is an inline template with a single editable referred from content component by [template fragment](Template-Fragment) syntax. Attributes from inline template element on parent component are merged with attributes from template editable element.
+Inline fragment is an inline template with a single editable referred from parent component with [template fragment](Template-Fragment) syntax. Attributes from inline template element on parent component are merged with attributes from template editable element.
 
-In this case _target_ is the parent component whereas _embedded_ is the template. Therefore, on attribute name collision inline template element from parent component takes precedence.
+In this case _target_ is the parent component whereas _source_ is the template. Therefore, on attribute name collision inline template element from parent component takes precedence.
 
+- page/index/index.htm
 ```html
-<!-- page/index/index.htm -->
-<!-- parent component -->
+<!-- target parent component -->
 <body xmlns:wood="js-lib.com/wood">
 	<!-- inline template element -->
 	<section id="section" class="inline" wood:template="template/article#section"></section>
 </body>
 ```
 
+- template/article/article.htm
 ```html
-<!-- template/article/article.htm -->
-<!-- template component -->
+<!-- source template component -->
 <article xmlns:wood="js-lib.com/wood">
 	<!-- editable element -->
 	<section id="article" class="editable" wood:editable="section"></section>
@@ -165,3 +174,6 @@ On resulting layout, colliding _id_ attribute has value from parent component an
 	</article>
 </body>
 ```
+
+---
+Last updated 9/8/2022.

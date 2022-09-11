@@ -4,8 +4,8 @@ In our example, article page includes the child component with standard [aggrega
 
 Note that page includes the _compo/section_ component that will be replaced by _compo/article_ template with _compo/section_ component inside.
 
+- page/article/article.htm
 ```html
-<!-- page/article/article.htm -->
 <!-- parent component -->
 <body xmlns:wood="js-lib.com/wood">
 	<h1>Page Title</h1>
@@ -16,8 +16,8 @@ Note that page includes the _compo/section_ component that will be replaced by _
 
 Component has the component path _compo/section_ and uses [template fragment](Template-Fragment) syntax to bind template editable, note `wood:template="compo/article#section"` operator.
 
+- compo/section/section.htm
 ```html
-<!-- compo/section/section.htm -->
 <!-- child component for page/article component -->
 <!-- content component for compo/article template -->
 <section wood:template="compo/article#section" xmlns:wood="js-lib.com/wood">
@@ -28,8 +28,8 @@ Component has the component path _compo/section_ and uses [template fragment](Te
 
 Template has the template path _compo/article_ and declares an editable named _section_. This editable is referenced by content component _compo/section_.
 
+- compo/article/article.htm
 ```html
-<!-- compo/article/article.htm --> 
 <!-- template component -->
 <article xmlns:wood="js-lib.com/wood">
 	<h2>Article Title</h2>
@@ -61,8 +61,8 @@ There is a simplified syntax that uses only two files: aggregating page and the 
 
 Page layout includes template and defines its content inline. Template syntax is the same as standard template but it applies to a descendant element, not on layout root, see [Template](Template). This example template has a single editable element; for multiple editables see [Multiple Editables](#multiple-editables).
 
+- page/article/article.htm
 ```html
-<!-- page/article/article.htm -->
 <!-- parent component -->
 <body xmlns:wood="js-lib.com/wood">
 	<h1>Page Title</h1>
@@ -77,8 +77,9 @@ Page layout includes template and defines its content inline. Template syntax is
 ```
 
 Layout file for inline template uses the same syntax as with standard template: it has a root element and one or more editable elements.
+
+- compo/article/article.htm
 ```html
-<!-- compo/article/article.htm -->
 <!-- template component -->
 <article xmlns:wood="js-lib.com/wood">
 	<h2>Article Title</h2>
@@ -91,6 +92,7 @@ Layout file for inline template uses the same syntax as with standard template: 
 Build tool gets the page component and detect there is an inline template because it discover `wood:template` operator on a descendant element, not on layout root. From `wood:template` operator extracts template path and loads it then inject inline content from page component into template. Finally replace inline template element from page component with resolved template.
 
 Resulting built page is the same as in explicit syntax.
+
 ```html
 <body>
 	<h1>Page Title</h1>
@@ -109,8 +111,8 @@ Resulting built page is the same as in explicit syntax.
 ## Multiple Editables
 For template with multiple editable elements  is pretty much the same just replace template fragment syntax - `wood:template="template/path#editable-name"`, with separated `wood:template="template/path"` operator for template path and one `wood:content="editable-name"` for each template editable.
 
+- page/article/article.htm
 ```html
-<!-- page/article/article.htm -->
 <!-- page component -->
 <body xmlns:wood="js-lib.com/wood">
 	<h1>Page Title</h1>
@@ -131,8 +133,9 @@ For template with multiple editable elements  is pretty much the same just repla
 ```
 
 Template with two editable elements named _section1_, respective _section2_.
+
+- compo/article/article.htm
 ```html
-<!-- compo/article/article.htm -->
 <!-- template component -->
 <article xmlns:wood="js-lib.com/wood">
 	<h2>Article Title</h2>
@@ -145,6 +148,7 @@ Template with two editable elements named _section1_, respective _section2_.
 ```
 
 Resulting layout will include both editable elements.
+
 ```html
 <body>
 	<h1>Page Title</h1>
@@ -164,4 +168,4 @@ Resulting layout will include both editable elements.
 ```
 
 ---
-Last updated 6/9/2022.
+Last updated 9/6/2022.

@@ -3,13 +3,13 @@ WOOD stands for **Web Object Oriented Development** and is a command line build 
 It is based on HTML components, linked in structures of  arbitrary complexity by only six WOOD operators. Operators are declared using well known HTML attributes syntax. There is no programing language mixed in the HTML components using some fancy syntax - just pure HTML. Final HTML pages are created by build tool at development phase, __not on runtime__.
 
 ## Component
-WOOD promotes an object oriented development paradigm using decomposition of complex user interfaces into user interface components - for short, components. Component is the base unit for code reusability that keeps all its files together, in the component directory. A component can inherit from a component with editable elements - named template, and can aggregate child components. A child component can be reused between multiple parent components. 
+WOOD promotes an object oriented development paradigm using decomposition of complex user interfaces into user interface components - for short, components. Component is the base unit for code reusability that keeps all its files together, in the component directory. A component can inherit from a component with editable elements - named template, and can include child components. A child component can be reused between multiple parent components. 
 
 A page is just a component that has the `<body>` element.
 
 ![](images/components-overview.svg)
 
-There is no formal limitation on templates inheritance hierarchy. A template can inherit from another template creating an arbitrary long templates chain. The same goes for child components. A component can aggregate more that one single child component that can aggregate its own components, creating a tree of not restricted complexity. And since template is indeed a component it can aggregate its own components tree. 
+There is no formal limitation on templates inheritance hierarchy. A template can inherit from another template creating an arbitrary long templates chain. The same goes for child components. A component can include more that one single child component that can include its own components, creating a tree of not restricted complexity. And since template is indeed a component it can include its own components tree. 
 
 Components can be exported and imported to / from another projects and can be distributed in libraries. Moving components around is  just a mater of copying the component directory.
 
@@ -19,17 +19,21 @@ WOOD builder creates site files from project components - resulting files being 
 ![](images/build-concept.svg)
 
 ## Operators
-The two OOP relations, inheritance and aggregation, supported by WOOD are declared with operators. Use `wood:editable` to declare editable elements on template, and `wood:template` to declare template path on component that extends the template. For child components aggregation use `wood:compo` operator. There is also the option to define layout parameters with `wood:param` when declare template or child components. Layout parameters are used on template and child component allowing customizing a component reused in multiple places. 
+The two OOP relations, inheritance and aggregation, supported by WOOD are declared with operators. In WOOD parlance these OOP terms are called template, respective inclusion. 
 
-WOOD builder first aggregates child components tree, in depth-first order, then inject content into editable areas from templates chain, bottom-up. Top template should have `<body>` element.
+Use `wood:editable` to declare editable elements on template, and `wood:template` to declare template path on component that extends the template. For child components inclusion use `wood:compo` operator. There is also the option to define relation parameters with `wood:param` when declare template or child components. Relation parameters are used on template and child component allowing customizing a component reused in multiple places. 
+
+WOOD builder first includes child components tree, in depth-first order, then inject content into editable areas from templates chain, bottom-up. Top template should have `<body>` element.
 
 ![](images/components-relations.svg)
 
 ## Code Sample
-Here is the HTML code for above diagram.
+Here is the HTML code for above diagram. Note that WOOD actually codes components relations into component layout files. 
 
+We talk about _component relations_ but strictly speaking is about _layout relations_. Anyway, since component has one and only one layout file we can apply layout files relations to components.
+
+- template/page/page.htm
 ```html
-<!-- template/page/page.htm -->
 <!-- template component -->
 <body xmlns:wood="js-lib.com/wood">
 	<!-- parameter reference -->
@@ -39,8 +43,8 @@ Here is the HTML code for above diagram.
 </body>
 ```
 
+- compo/dialog/dialog.htm
 ```html
-<!-- compo/dialog/dialog.htm -->
 <!-- child component -->
 <div>
 	<div class="close"></div>
@@ -54,11 +58,11 @@ Here is the HTML code for above diagram.
 </div>
 ```
 
+- page/home/home.htm
 ```html
-<!-- page/home/home.htm -->
 <!-- content component for template/page -->
 <!-- parent component for compo/dialog -->
-<section wood:template="template/page" wood:param="title:Page Title" xmlns:wood="js-lib.com/wood">
+<section wood:template="template/page#section" wood:param="title:Page Title" xmlns:wood="js-lib.com/wood">
 	<h2>Section Title</h2>
 	<p>Section content...</p>
 	<!-- child reference element -->
@@ -89,6 +93,7 @@ And here is the resulting page:
 ## Web Components
 W3C has a suite of technologies allowing to create reusable custom elements, named _Web Components_. On this suite there is an API named _Custom Elements_ that help in creating new tags with custom behavior, somewhat similar with WOOD component.
 
+- script/nav-separator.js
 ```javascript
 (function () {
     class NavSeparator extends HTMLElement {
@@ -123,4 +128,4 @@ It focuses on component relations that are represented as arrows, simple arrow f
 ![](images/components-sample.svg)
 
 ---
-Last updated 5/9/2022.
+Last updated 9/5/2022.

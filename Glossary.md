@@ -83,10 +83,10 @@ For templates with a single editable element it is allowed to merge those two op
 [Component path](#component-path) when referring to a [template](#template) component.
 
 ### Widget
-A primitive [component](#component) that has only layout file therefore does not require a separated directory. For example a select with options initialized and reused in multiple pages. An widget can be used only for aggregation and uses the same syntax `wood:compo="component/path"`, see [Component Path](#component-path).
+A primitive [component](#component) that has only layout file therefore does not require a separated directory. For example a select with options initialized and reused in multiple pages. An widget can be used only for inclusion and uses the same `wood:compo="component/path"` operator as normal component.
 
 ### WOOD
 WOOD stands for __Web Object Oriented Development__ and is a command line [build](#build-process) tool for user interfaces, based on W3C technologies - HTML and CSS, and plain ECMA Script. Its main goals are fighting complexity via decomposition and improved code reusability.
 
 ---
-Last updated 5/9/2022.
+Last updated 9/5/2022.

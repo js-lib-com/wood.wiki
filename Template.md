@@ -28,7 +28,9 @@ Then build tool copy content to template editable identified by name and takes c
 Beside merging layout files build tool also copy scripts, styles and resources to site file system, for both template and content component.
 
 ## Sample Code
-Here is a page template that provides navigation bar, page title and footer. It has two editable elements for text section and a dialog box named _text_, respectiv _dialog_. Template path is _res/template/page_.
+Here is a page template that provides navigation bar, page title and footer. It has two editable elements for text section and a dialog box named _text_, respectiv _dialog_. Template path is _template/page_.
+
+- template/page/page.htm
 ```html
 <!-- template component -->
 <body xmlns:wood="js-lib.com/wood">
@@ -43,9 +45,11 @@ Here is a page template that provides navigation bar, page title and footer. It 
 ```
 
 Content component provides content for template editables. Layout root has `embed` tag and is not included into built layout.
+
+- page/index/index.htm
 ```html
 <!-- content component -->
-<embed wood:template="res/template/page" xmlns:wood="js-lib.com/wood">
+<embed wood:template="template/page" xmlns:wood="js-lib.com/wood">
 	<!-- content element -->
 	<section wood:content="text">
 		<h2>Section Title</h2>
@@ -85,4 +89,4 @@ And here is the resulting page:
 ```
 
 ---
-Last updated 6/9/2022.
+Last updated 9/6/2022.
