@@ -80,17 +80,16 @@ Source files can contain references to variables. Is legal for variable values t
 Note that variables value getter, at point 3, implements recursive loop level guard.
  
 ### Layout Parameters
-Component layouts can contain layout parameters defined by <code>@param</code> parameter references. When source reader discover a parameter reference uses {@link #layoutParameters} to retrieve named parameter value and text replace parameter reference with its value. Layout parameters map is initialized beforehand and injected via constructor {@link SourceReader#SourceReader(FilePath, LayoutParameters, IReferenceHandler)}.
+Component layouts can contain layout parameters defined by `@param/name` parameter reference. When source reader discovers a parameter reference, retrieves named parameter value from layout parameters map and text replace parameter reference with its value. Layout parameters map is initialized beforehand and injected at source file reader instantiation.
 
-Layout parameters map is initialized from <code>wood:param</code> operator at component creation.
- 
+Layout parameters map is initialized from `wood:param="name:value;*"` operator at component creation.
+
+Example of layout parameters usage for component inclusion and template. 
 ```html
 <div wood:compo="compo/list-view" wood:param="caption:Users Info"></div>
  
-<div wood:template="template/dialog#body" wood:param="name:user-edit;caption:Edit User;class:js.dialog.Dialog"></div>
+<div wood:template="template/dialog#body" wood:param="name:user-edit;caption:Edit User;"></div>
 ```
-
-As stated layout parameters are the operand for <code>wood:param</code> operator; see {@link LayoutParameters} for layout parameters syntax.
 
 ### Expression Evaluation
 Evaluation syntax is described above, here is a sample: `@eval(add @dimen/div-height 2px)`. It has two parts: evaluation at-mark and expression using LISP prefix notation. Source reader uses a meta builder to detect evaluations and extract expression that is passed to interpreter. 
