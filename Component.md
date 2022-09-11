@@ -13,7 +13,7 @@ All component files are stored in a single directory; by convention directory na
 | \*.xml  | [Variables](#variables) | variables declared with variable reference, e.g. `@string/name` |
 | \*.\*    | [Resources](#resources) | resource files declared with resource references, e.g. @image/icon |
 
-First four file types with component name as base name are collectively known as component core files. Core files plus variables definition files are all component source files. All source files may contain [references](Reference) to variables; core files only may contain references also to resource files.
+First four file types, those with component name as base name are collectively known as component core files. Core files plus variables definition files are component's source files. All source files may contain references to variables but only core files may contain references also to resource files.
 
 There are two major kinds of component files: source files and resource files. Source files are those four with component name as base name plus variables definition files. All source files may contain [references](Reference) to variables or resource files - mostly media files.
 
