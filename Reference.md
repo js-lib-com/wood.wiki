@@ -93,7 +93,7 @@ Layout parameters map is initialized from <code>wood:param</code> operator at co
 As stated layout parameters are the operand for <code>wood:param</code> operator; see {@link LayoutParameters} for layout parameters syntax.
 
 ### Expression Evaluation
-Expression evaluation syntax has two parts: evaluation and expression, e.g. @eval(add @dimen/div-height 2px). Source reader uses a meta builder to detect evaluations and extract expression, that is passed to interpreter. 
+Expression evaluation syntax has two parts: evaluation and expression. Source reader uses a meta builder to detect evaluations and extract expression, e.g. @eval(add @dimen/div-height 2px), that is passed to interpreter. 
 
 At this stage is legal for expression to contain resource references; this class uses references resolver to resolve them before passing expression to interpreter. Note that reference resolver is step 4. from recursive reference scanning described by resource reference section.
 
