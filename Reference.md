@@ -71,13 +71,14 @@ EVAL  = "eval"   ; expression evaluation identifier
 
 ### Resource Reference
 Source files can contain references to variables. Is legal for variable values to also contain references; this creates a tree of references that is traversed recursively in depth-first order. There are a number of methods invoked in a chain that creates this recursive reference scanning.
+
 1. source reader discovers a variable reference and delegates reference handler,
 2. reference handler retrieves value from variables instance,
-3. Variables#get(String, Reference, FilePath, IReferenceHandler) invokes value references resolver with found value,
+3. invokes references resolver with found value and return resolved value,
 4. references resolver discovers a variable reference and delegates reference handler, back to 2,
 5. repeat 2..4 till entire values tree is resolved.
 
-Note that variables value getter, at point 3, implements recursive loop level guard.
+Note references resolver invocation, at point 3, implements recursive loop level guard.
  
 ### Layout Parameters
 Component layouts can contain layout parameters defined by `@param/name` parameter reference. When source reader discovers a parameter reference, retrieves named parameter value from layout parameters map and text replace parameter reference with its value. Layout parameters map is initialized beforehand and injected at source file reader instantiation.
