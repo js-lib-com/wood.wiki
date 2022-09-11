@@ -74,6 +74,7 @@ header {
 		text-align: left;
 	}
 }
+```
 
 ## Style Namespace
 HTML styling is intrinsically complex. WOOD component based approach breaks complexity in manageable units but is prone to name collision and style overriding. Now, overriding can be on purpose but also by accident and for complex sites can be hard to detect.
@@ -82,7 +83,7 @@ In order to avoid accidental overriding WOOD uses namespace for component CSS st
 
 When including child widgets, parent should avoiding using global namespace. Instead every parent section should use namespace on its direct scope. In example below do not use `ro-gnotis-userpage` class on `body` element but to first and last `div` elements.
 
-```
+```ascii
     +------------------------------+    &lt;body&gt;                                       user-page.css
     | +--------------------------+ |      &lt;div class="ro-gnotis-userpage"&gt;           .ro-gnotis-userpage .header {
     | | .ro-gnotis-userpage      | |        &lt;div class="header"&gt;&lt;/div&gt;                 background-color: red;
