@@ -84,17 +84,17 @@ In order to avoid accidental overriding WOOD uses namespace for component CSS st
 When including child widgets, parent should avoiding using global namespace. Instead every parent section should use namespace on its direct scope. In example below do not use `ro-gnotis-userpage` class on `body` element but to first and last `div` elements.
 
 ```ascii
-    +------------------------------+    &lt;body&gt;                                       user-page.css
-    | +--------------------------+ |      &lt;div class="ro-gnotis-userpage"&gt;           .ro-gnotis-userpage .header {
-    | | .ro-gnotis-userpage      | |        &lt;div class="header"&gt;&lt;/div&gt;                 background-color: red;
-    | | +----------------------+ | |      &lt;/div&gt;                                     } 
+    +------------------------------+    <body>                                       user-page.css
+    | +--------------------------+ |      <div class="ro-gnotis-userpage">           .ro-gnotis-userpage .header {
+    | | .ro-gnotis-userpage      | |        <div class="header"></div>                 background-color: red;
+    | | +----------------------+ | |      </div>                                     } 
     | | | .header              | | |       
-    | | +----------------------+ | |      &lt;div wood:widget="lib/list-view"&gt;&lt;/div&gt;    list-view.css
+    | | +----------------------+ | |      <div wood:widget="lib/list-view"></div>    list-view.css
     | +--------------------------+ |                                                 .js-widget-listview .header {
-    |                              |      &lt;div class="ro-gnotis-userpage"&gt;             background-color: green;
-    | +--------------------------+ |        &lt;div class="footer"&gt;&lt;/div&gt;               }
-    | | .js-widget-listview      | |      &lt;/div&gt;    
-    | | +----------------------+ | |    &lt;/body&gt;
+    |                              |      <div class="ro-gnotis-userpage">             background-color: green;
+    | +--------------------------+ |        <div class="footer"></div>               }
+    | | .js-widget-listview      | |      </div>    
+    | | +----------------------+ | |    </body>
     | | | .header              | | |
     | | +----------------------+ | |
     | +--------------------------+ | 
