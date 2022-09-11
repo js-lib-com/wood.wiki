@@ -1,8 +1,7 @@
-WOOD component, for short component, is a reusable unit similar to object from OOP. Component has visual appearance and properties, and behavior described in separated files: mandatory layout (.HTML) file and optional style (.CSS), script (.JS), descriptor (.XML) and resources (content files - mostly media, and variables definition) files.
+WOOD component, for short component, is a reusable unit similar to object from OOP. Component has visual appearance and properties, and behavior described in separated files: mandatory layout (.HTM) file and optional style (.CSS), script (.JS), descriptor (.XML) and resources (files - mostly media, and variables definition) files.
 
 ![](images/component-structure.svg)
 
-Resources all
 All component files are stored in a single directory; by convention directory name is the component name. If component has only layout file there is no need for separated directory and such simplified component is known as [widget](#widget).
 
 | File Pattern | Type | Description |
@@ -13,6 +12,11 @@ All component files are stored in a single directory; by convention directory na
 | ${compo-name}.xml | [Descriptor](#descriptor) | component descriptor |
 | \*.xml  | [Variables](#variables) | variables declared with variable reference, e.g. `@string/name` |
 | \*.\*    | [Resources](#resources) | resource files declared with resource references, e.g. @image/icon |
+
+When scanning project file for components, WOOD uses above file patterns, in listed order:
+- searches for files with base name the same as parent directory name and with exact extension; these are core component files,
+- read all other XML files and if root element tag is one recognized as variable, e.g. `string`; see [Variables](#variables) for supported types,
+- 
 
 ## HTML Layout
 
