@@ -1,7 +1,8 @@
-WOOD component, for short component, is a reusable unit similar to object from OOP. Component has visual appearance and properties, and behavior described in separated files: mandatory layout (.HTML) file and optional style (.CSS), script (.JS), descriptor (.XML) and resources (e.g. media files but not limited to) and files.
+WOOD component, for short component, is a reusable unit similar to object from OOP. Component has visual appearance and properties, and behavior described in separated files: mandatory layout (.HTML) file and optional style (.CSS), script (.JS), descriptor (.XML) and resources (media and variables definition) files.
 
 ![](images/component-structure.svg)
 
+Resources all
 All component files are stored in a single directory; by convention directory name is the component name. If component has only layout file there is no need for separated directory and such simplified component is known as [widget](#widget).
 
 | File Pattern | Type | Description |
