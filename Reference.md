@@ -1,4 +1,4 @@
-Simply put, a reference is a pointer from a source file to a resource, be it variable or resource file - mostly media files. It has a resource type and a name - uniquely identifying the resource in its scope. Resource reference scope is the source file defining the reference plus global assets scope.
+Simply put, a reference is a pointer from a source file to a resource, be it variable, or resource file - mostly media files. It has a resource type and a name - uniquely identifying the resource in its scope. Resource reference scope is the source file defining the reference plus global assets scope.
 
 Regarding media files, resource reference is a sort of abstract addressing. It does not identify precisely the file; extension and variants are not included into media reference name. Also media file can be stored private into component directory or global into assets. Anyway, media file references support sub-directories, for example `@image/icon/logo`.
 
