@@ -34,6 +34,7 @@ As stated, variables and media files can be referenced from any source file: lay
 ```css 
 body {
 	width: @dimen/page-width;
+	height: @eval(mul @dimen/page-width 0.5);
 	background-image: url("@image/page-bg");
 	background-color: @color/page-color;
 	...
