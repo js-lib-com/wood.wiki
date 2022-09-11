@@ -13,6 +13,11 @@ All component files are stored in a single directory; by convention directory na
 | \*.xml  | [Variables](#variables) | variables declared with variable reference, e.g. `@string/name` |
 | \*.\*    | [Resources](#resources) | resource files declared with resource references, e.g. @image/icon |
 
+When scanning project file for components, WOOD uses above file patterns, in listed order:
+- searches for files with base name the same as parent directory name and with exact extension; these are core component files,
+- read all other XML files and if root element tag is one recognized as variable, e.g. `string`; see [Variables](#variables) for supported types,
+- 
+
 ## HTML Layout
 
 ## CSS Style
