@@ -25,7 +25,7 @@ As stated variables and media files can be referenced from any source file: layo
 	<h1>@string/title</h1>
 	<img src="@image/logo" />
 	<p>@text/message</p>
-	. . .
+	...
 </body>
 ```
 
@@ -35,7 +35,7 @@ body {
 	width: {@literal @}dimen/page-width;
 	background-image: url("@image/page-bg");
 	background-color: {@literal @}color/page-color;
-	. . .
+	...
 }
 ```
 
