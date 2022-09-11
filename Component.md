@@ -13,13 +13,6 @@ All component files are stored in a single directory; by convention directory na
 | \*.xml  | [Variables](#variables) | variables declared with variable reference, e.g. `@string/name` |
 | \*.\*    | [Resources](#resources) | resource files declared with resource references, e.g. @image/icon |
 
-```
-./compo/section/section.htm
-               +section.css
-               +section.js
-               +section.xml    
-```
-
 ## HTML Layout
 
 ## CSS Style
