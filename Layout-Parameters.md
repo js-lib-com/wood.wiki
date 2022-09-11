@@ -20,7 +20,7 @@ Reusable child component _compo/section_ is created with customizable section ti
 </section>
 ```
 
-Parent component _compo/article_ uses child reference element to declare relation parameter value, with name _title_ (the name defined by child component _compo/section_).
+Parent component _compo/article_ uses child reference element to declare layout parameter value, with name _title_ (the name defined by child component _compo/section_).
 
 - compo/article/article.htm
 ```html
@@ -57,7 +57,7 @@ Reusable template component _template/page_ is created with customizable page ti
 </body>
 ```
 
-Content component _page/index_ uses component root element to declare relation parameter value, with name _title_ (the name defined by template component _template/page_).
+Content component _page/index_ uses component root element to declare layout parameter value, with name _title_ (the name defined by template component _template/page_).
 
 - page/index/index.htm
 ```html
@@ -94,7 +94,7 @@ Reusable template component _template/page_ is created with customizable page ti
 </body>
 ```
 
-Content component _page/index_ uses component root element to declare relation parameter value, with name _title_ (the name defined by template component _template/page_).
+Content component _page/index_ uses component root element to declare layout parameter value, with name _title_ (the name defined by template component _template/page_).
 
 - page/index/index.htm
 ```html
@@ -127,7 +127,7 @@ Reusable template component _template/article_ is created with customizable arti
 </article>
 ```
 
-Parent component _page/article_ uses inline template element to declare relation parameter value, with name _title_ (the name defined by template component _template/article_).
+Parent component _page/article_ uses inline template element to declare layout parameter value, with name _title_ (the name defined by template component _template/article_).
 
 - page/article/article.htm
 ```html
@@ -171,7 +171,7 @@ Reusable template component _template/article_ is created with customizable arti
 </article>
 ```
 
-Parent component _page/article_ uses inline template element to declare relation parameter value, with name _title_ (the name defined by template component _template/article_).
+Parent component _page/article_ uses inline template element to declare layout parameter value, with name _title_ (the name defined by template component _template/article_).
 
 - page/article/article.htm
 ```html

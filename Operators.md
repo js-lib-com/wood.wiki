@@ -9,7 +9,7 @@ Operators are declared using well known HTML attributes syntax; there is no prog
 | [Template Reference](#template-reference) | wood:template="template/path" | Template binding from content component |
 | [Editable Content](#editable-content) | wood:content="editable-name" | Provide content for template editable element |
 | [Template Fragment](#template-fragment) | wood:template="template/path#editable-name" | Reference for single editable template |
-| [Relation Parameters](#relation-parameters) | wood:param="name:value;*" | Parameters for related components |
+| [Layout Parameters](#layout-parameters) | wood:param="name:value;*" | Parameters for related components |
 
 ## Child Reference
 In an aggregation relation, child reference operator is used by parent component to declare the child component path. It uses `wood:compo="component/path"` syntax; this operator has a single argument, the child [component path](Project#component-path).
@@ -107,8 +107,8 @@ Resulting operator has syntax `wood:template="template/path#editable-name"`, ins
 
 This syntax can replace both [template reference](#template-reference) and [inline template](#inline-template). For details see [Template Fragment](Template-Fragment).
 
-## Relation Parameters
-In both aggregation and inheritance relations is possible for parent to define relation parameters using `wood:param="name:value;*"` operator. This operator accepts as argument a list of parameters separated by semicolon (;). A parameter is a name, value tuplu separated by colon (:). Semicolon at the list end is optional.
+## Layout Parameters
+In both aggregation and inheritance relations is possible for parent to define layout parameters using `wood:param="name:value;*"` operator. This operator accepts as argument a list of parameters separated by semicolon (;). A parameter is a name, value tuplu separated by colon (:). Semicolon at the list end is optional.
 
 Here is an example for an aggregation. On templates inheritance is similar. 
 
