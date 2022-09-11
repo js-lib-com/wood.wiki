@@ -60,28 +60,29 @@ header {
 }
 ```
 
-Resulting style file will merge both base and variant style files with media query prefix for styles from variant. For details about media query processing see {@link js.wood.StyleReader}.</p>
-    <pre>
-    compo.css
-    header {
-        position: absolute;
-        text-align: center;
-    }
+Resulting style file will merge both base and variant style files with media query prefix for styles from variant. For details about media query processing see [Style Reader](#style-reader).
     
-    {@literal @}media screen and (max-width : 800px) {
-    header {
-        text-align: left;
-    }
-    }
-    </pre>
+- compo.css
+```css
+header {
+	position: absolute;
+	text-align: center;
+}
+    
+@media screen and (max-width : 800px) {
+	header {
+		text-align: left;
+	}
+}
 
-    <h5>Style Namespace</h5>
-    <p>HTML styling is intrinsically complex. WOOD component based approach breaks complexity in manageable units but is prone to name collision and style overriding. Now, overriding can be on purpose but also by accident and for complex sites can be hard to detect.</p>
-    <p>In order to avoid accidental overriding WOOD uses namespace for component CSS style file. A namespace is simple an unique name used as element class that prefixes all style rules related to component. Name uniqueness should be ensured by developer but a good practice is to use component script class converted to dash case. For example ro.gnotis.UserPage is converted to ro-gnotis-userpage.</p>
-    <p>
-        When including child widgets, parent should avoiding using global namespace. Instead every parent section should use namespace on its direct scope. In example below do not use <code>ro-gnotis-userpage</code> class on <code>body</code> element but to first and last <code>div</code> elements.
-    </p>
-    <pre>
+## Style Namespace
+HTML styling is intrinsically complex. WOOD component based approach breaks complexity in manageable units but is prone to name collision and style overriding. Now, overriding can be on purpose but also by accident and for complex sites can be hard to detect.
+
+In order to avoid accidental overriding WOOD uses namespace for component CSS style file. A namespace is simple an unique name used as element class that prefixes all style rules related to component. Name uniqueness should be ensured by developer but a good practice is to use component script class converted to dash case. For example ro.gnotis.UserPage is converted to ro-gnotis-userpage.
+
+When including child widgets, parent should avoiding using global namespace. Instead every parent section should use namespace on its direct scope. In example below do not use `ro-gnotis-userpage` class on `body` element but to first and last `div` elements.
+
+```text
     +------------------------------+    &lt;body&gt;                                       user-page.css
     | +--------------------------+ |      &lt;div class="ro-gnotis-userpage"&gt;           .ro-gnotis-userpage .header {
     | | .ro-gnotis-userpage      | |        &lt;div class="header"&gt;&lt;/div&gt;                 background-color: red;
@@ -101,28 +102,22 @@ Resulting style file will merge both base and variant style files with media que
     | | .ro-gnotis-userpage      | | 
     | +--------------------------+ |
     +------------------------------+
-    </pre>
-    <p>In depicted context, user page has an header section and include a list view widget somewhere below. List view has its own header. Into generated page, WOOD includes widget style before parent style. This way parent is able to customize widget style, although this technique may be controversial since breaks encapsulation.</p>
-    <p>Resulting style, after browser processing, may look like:</p>
-    <pre>
-    .js-widget-listview .header {
-      background-color: green;
-    }
-    .ro-gnotis-userpage .header {
-      background-color: red;
-    }    
-    </pre>
-    <p>
-        If <code>ro-gnotis-userpage</code> class would be global on <code>body</code> element the parent header style would override list view header and its color would be red instead of green.
-    </p>
+```
 
-    <h5>Encapsulation and Privacy</h5>
-    <p>
-        Encapsulation is achieved by structuring project user interface in self-containing components. A component is fully defined and possess all resources it needs. A direct side effect is that an component is unit testing friendly, see <a href="#testing">Unit Testing</a> section. Also component acts as a name space. For example, an image from a component may have the same name as an image from another component.
-    </p>
-    <p>
-        Build and preview processes search for variables and media files only inside component directory. This ensure one can freely change resources from a component without the risk of breaking other components. Anyway, if one really needs global resources there is project <code>asset</code> directory just for that.
-    </p>
+In depicted context, user page has an header section and include a list view widget somewhere below. List view has its own header. Into generated page, WOOD includes widget style before parent style. This way parent is able to customize widget style, although this technique may be controversial since breaks encapsulation.
+
+Resulting style, after browser processing, may look like:
+
+```css
+.js-widget-listview .header {
+	background-color: green;
+}
+.ro-gnotis-userpage .header {
+	background-color: red;
+}    
+```
+
+If `ro-gnotis-userpage` class would be global on `body` element the parent header style would override list view header and its color would be red instead of green.
 
 ## Style Reader
 Style file reader adds style variants, as media queries sections, to given base style file. This class is used in conjunction with SourceReader, see sample code below. Style reader appends media sections to style file and source reader resolves at-meta references. Both tasks are processed on the fly, while style file content is reading.
