@@ -22,13 +22,14 @@ header {
 ```
     
 - styles.xml
+```xml
 <window>
 	<background-color>@color/page-header-bg</background-color>
 	<width>50%</width>
 	<height>@dimen/page-header-height</height>
 </window>
 ```
-After processing resulting style file will look like:</p>
+After processing resulting style file will look like:
 
 ```css
 header {
@@ -45,18 +46,21 @@ There is also support for responsive design, styles based on media queries - for
 In example, base style has center text align and styles for devices less than 800px uses left align.
     
 - compo.css
-    compo.css
-    header {
-        position: absolute;
-        text-align: center;
-    }
+```css
+header {
+	position: absolute;
+	text-align: center;
+}
+```
     
-    compo_w800.css
-    header {
-        text-align: left;
-    }
-    </pre>
-    <p>Resulting style file will merge both base and variant style files with media query prefix for styles from variant. For details about media query processing see {@link js.wood.StyleReader}.</p>
+- compo_w800.css
+```css
+header {
+	text-align: left;
+}
+```
+
+Resulting style file will merge both base and variant style files with media query prefix for styles from variant. For details about media query processing see {@link js.wood.StyleReader}.</p>
     <pre>
     compo.css
     header {
