@@ -13,9 +13,9 @@ meta       = reference | parameter | evaluation
 reference  = resource-type SEP ?(path SEP) name
 parameter  = PARAM SEP name 
 evaluation = EVAL expression
-; for complete reference description see [Resource Reference](#resource-reference)
-; for parameters details see [Layout Parameters](#layout-parameters)
-; expression is defined by [Expression Evaluation](#expression-evaluation)
+; for complete reference description see Resource Reference section
+; for parameters details see Layout Parameters section
+; expression is defined by Expression Evaluation section
 
 ; terminal symbols definition
 AT    = "@"      ; at-meta mark
