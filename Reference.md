@@ -75,7 +75,7 @@ As mentioned, at-meta annotations define both references (to variables, resource
 reference = MARK resource-type SEP ?(path SEP) name
 path      = 1*CH           ; optional path, for media files only
 name      = 1*CH           ; resource name
-; resource-type is defined by ResourceType enumeration, to lower case
+; resource-type is defined in reference type description table
 
 ; terminal symbols definition
 MARK = "@"                 ; reference mark
@@ -84,6 +84,8 @@ CH   = ALPHA / DIGIT / "-" ; character is US-ASCII alphanumeric and dash
 
 ; ALPHA and DIGIT are described by RFC5234, Appendix B.1
 ```
+
+Here are supported reference types:
 
 | Type | Description |
 |------|-------------|
