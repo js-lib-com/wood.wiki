@@ -85,6 +85,9 @@ For templates with a single editable element it is allowed to merge those two op
 ### Template Path
 [Component path](#component-path) when referring to a [template](#template) component.
 
+### Variables Definition File
+An XML file with a flat list of child elements, every element defining a variable: element tag is the variable name and element text content is the variable value. Variables are grouped by types: string, text, color, dimen, link and tip; XML root element tag is this variable type. A variable is referenced from component's source files using [at-meta](#at-meta-syntax) syntax.
+
 ### Widget
 A primitive [component](#component) that has only layout file therefore does not require a separated directory. For example a select with options initialized and reused in multiple pages. An widget can be used only for inclusion and uses the same `wood:compo="component/path"` operator as normal component.
 
