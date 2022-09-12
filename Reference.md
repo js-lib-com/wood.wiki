@@ -1,4 +1,4 @@
-A resource reference, or simply reference, is a pointer from a source file to a resource: variable or resource file - mostly media files. Reference uses [at-meta syntax](#at-meta-syntax), for example `@string/app-name` is the string variable _app-name_ with value defined into a variables definition file.
+A resource reference, or simply reference, is a pointer from a source file to a resource: variable or resource file - mostly media files. Reference uses [at-meta syntax](#at-meta-syntax), for example `@string/app-name` is the string variable _app-name_ with value defined into a [variables definition file](Component#variables).
 
 Note that, for uniformity, [at-meta syntax](#at-meta-syntax) is also used for layout parameters and expression evaluation. Anyway, when use term _reference_ is for resources references.
 
