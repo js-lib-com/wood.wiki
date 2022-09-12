@@ -6,7 +6,7 @@ Parameter reference is text replaced by build tool and can be defined anywhere X
 <h2 title="@param/toolip">@param/title</h2>
 ```
 
-Parent component should define values for all parameter references using `wood:param="name:value;*"` operator. This operator accepts as argument a list of parameters separated by semicolon. A parameter is a (name, value) tuplu separated by colon. Semicolon at the list end is optional.
+Parent component should define values for all parameter references, using `wood:param="name:value;*"` operator. This operator accepts as argument a list of parameters separated by semicolon. A parameter is a (name, value) tuplu separated by colon. Semicolon at the list end is optional.
 
 Is parent component responsibility to match parameter names and number. Order is not relevant.
 
