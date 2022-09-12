@@ -6,6 +6,8 @@ An [WOOD](#wood) [component](#component) can include child components in a tree 
 
 Aggregation is an OOP term whereas in WOOD parlance is known as inclusion.
 
+### __at-meta__ Syntax
+
 ### Build Process
 [WOOD](#wood) build process creates web site files from project components - resulting files being standard HTML and related styles, scripts and media files. Build process reads [component](#component) source files and resources from project, consolidates them into pages and write to the [target file system](#target-file-system). Takes care to include style and script files into the proper order on generated page header.
 
