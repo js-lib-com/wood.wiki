@@ -7,7 +7,7 @@ An [WOOD](#wood) [component](#component) can include child components in a tree 
 Aggregation is an OOP term whereas in WOOD parlance is known as inclusion.
 
 ### at-meta Syntax
-Syntax using _at_ character ('@') as prefix for references declarations. It is used on component's source files to declare references to variables, resource files, layout parameters and for expression evaluation. For example `@string/app-name` is the string variable _app-name_ with value defined into a variables definition file.
+Syntax using _at_ character ('@') as prefix for references declarations. It is used on component's source files to declare references to variables, resource files, layout parameters and for expression evaluation. For example `@string/app-name` is the string variable _app-name_ with value defined into a [variables definition file](#variables-definition-file).
 
 ### Build Process
 [WOOD](#wood) build process creates web site files from project components - resulting files being standard HTML and related styles, scripts and media files. Build process reads [component](#component) source files and resources from project, consolidates them into pages and write to the [target file system](#target-file-system). Takes care to include style and script files into the proper order on generated page header.
