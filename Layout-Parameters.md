@@ -1,4 +1,4 @@
-A reusable component, template or child component, can be designed for in place component customization. For that it defines named value placeholders using parameter references - `@param/name`. For uniformity, layout parameter references uses the same syntax as resource [references](Reference).
+A reusable component, template or child component, can be designed for in place component customization. For that it defines named value placeholders using parameter references - `@param/name`. For uniformity, layout parameter references uses the same at-meta syntax as resource [references](Reference).
 
 Parameter reference is text replaced by build tool and can be defined anywhere XML allows a text to appear.
 
