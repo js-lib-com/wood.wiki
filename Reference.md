@@ -1,15 +1,15 @@
 Simply put, a reference is a pointer from a source file to a resource, be it variable, or resource file - mostly media files. It has a resource type and a name - uniquely identifying the resource in its scope. Resource reference scope is the source file defining the reference plus global assets scope.
 
-Regarding media files, resource reference is a sort of abstract addressing. It does not identify precisely the file; extension and variants are not included into media reference name. Also media file can be stored private into component directory or global into assets. Anyway, media file references support sub-directories, for example `@image/icon/logo`.
+Regarding resource files, resource reference is a sort of abstract addressing. It does not identify precisely the file; extension and variants are not included into resource file reference name. Also resource file can be stored private into component directory or global into project assets. Anyway, resource file references support sub-directories, for example `@image/icon/logo`.
 
 ## Syntax
-Reference syntax is described below. This syntax is the same, no mater the source file type where reference is used: layout, style, script or descriptors.
+Reference syntax is described below. This syntax is the same for both variables and resource files, no mater the source file type where reference is used. Anyway, variables definition files can contain references only to variables.
 
 ```BNF
 reference = MARK resource-type SEP ?(path SEP) name
 path      = 1*CH           ; optional path, for media files only
 name      = 1*CH           ; resource name
-; resource-type is defined by {@link ResourceType}, to lower case
+; resource-type is defined by ResourceType enumeration, to lower case
 
 ; terminal symbols definition
 MARK = "@"                 ; reference mark
