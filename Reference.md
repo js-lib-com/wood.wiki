@@ -5,7 +5,7 @@ Regarding resource files, resource reference is a sort of abstract addressing. I
 ## at-meta Syntax
 Reference syntax uses _at_ character ('@') as prefix and is known as at-meta syntax. This syntax is the same for both variables and resource files, no mater the source file type where reference is used. Anyway, variables definition files can contain references only to variables.
 
-For uniformity, the same syntax is used for layout parameters and expression evaluation.
+For uniformity, the same syntax is also used for layout parameters and expression evaluation.
 
 ```BNF
 at-meta    = AT meta
