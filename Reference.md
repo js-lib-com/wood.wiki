@@ -85,6 +85,20 @@ CH   = ALPHA / DIGIT / "-" ; character is US-ASCII alphanumeric and dash
 ; ALPHA and DIGIT are described by RFC5234, Appendix B.1
 ```
 
+| Type | Description |
+|------|-------------|
+| string | Plain string values mainly for multi-languages support. |
+| text   | Same as string but allows for HTML format. Text variable value is a HTML fragment that is imported in place of variable reference. For this reason it is valid only in places where child elements are legal. |
+| color  | A reusable color, mainly for styles. Color format is that defined by CSS standard. |
+| dimen  | A style dimension or position. It is a numeric value and units with format defined by CSS standard. |
+| link   | Links references to local or third part resources, mainly for `href` attribute. |
+| tip    | Tool-tip value. |
+| image  | Image file stored on server and linked via URLs from source files, be it layout, style or script. |
+| audio  | The same as image but with audio content. |
+| video  | The same as image but with video content. |
+| font   | Font family file loaded from server and declared by `@font-face` style rule. |
+| file   | Generic file, for example license text file. |
+
 Source files can contain references to variables. Is legal for variable values to also contain references; this creates a tree of references that is traversed recursively in depth-first order. There are a number of methods invoked in a chain that creates this recursive reference scanning.
 
 1. source reader discovers a variable reference and delegates reference handler,
