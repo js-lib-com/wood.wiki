@@ -31,7 +31,6 @@ Here are sample usage cases. Note that references are text replaced and where so
 	<h1>@string/title</h1>
 	<img src="@image/logo" />
 	<p>@text/message</p>
-	...
 </body>
 ```
 
@@ -42,7 +41,6 @@ body {
 	height: @eval(mul @dimen/page-width 0.5);
 	background-image: url("@image/page-bg");
 	background-color: @color/page-color;
-	...
 }
 ```
 
@@ -51,6 +49,7 @@ js.ua.System.alert("@string/exception");
 this.setRichText("@text/message");
 this.logo.setSrc("@image/logo");
 this.audioPlayer.play("@audio/beep");
+document.title = "@string/app-name";
 ```
 
 ```xml
