@@ -17,7 +17,7 @@ First four file types, those with component name as base name are collectively k
 
 When processing project file for components, WOOD uses next rules:
 - core files are loaded by file name with __exact__ extension form above table,
-- variables definition files are XML files that have root element tag recognized as a variable; see [Variables](#variables) for supported types,
+- variables definition files are XML files that have root element tag recognized as a [variable](#variables),
 - all references from source files are resolved on the fly while reading file content - there is a special source file reader for that.
 
 ## HTML Layout
