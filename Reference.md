@@ -19,7 +19,7 @@ CH   = ALPHA / DIGIT / "-" ; character is US-ASCII alphanumeric and dash
 ; ALPHA and DIGIT are described by RFC5234, Appendix B.1
 ```
 
-As stated, variables and media files can be referenced from any source file: layout, style, script or descriptors. Here are sample usage cases. Note that references are text replaced and where source file syntax requires quotes (") they should be explicitly used.
+Here are sample usage cases. Note that references are text replaced and where source file syntax requires quotes (") they should be explicitly used.
  
 ```html
 <body>
@@ -46,6 +46,13 @@ js.ua.System.alert("@string/exception");
 this.setRichText("@text/message");
 this.logo.setSrc("@image/logo");
 this.audioPlayer.play("@audio/beep");
+```
+
+```xml
+<string>
+	<app-name>Application</app-name>
+	<app-description>@string/app-name description.</app-description>
+</string>
 ```
 
 ## Processing
