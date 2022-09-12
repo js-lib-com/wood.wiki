@@ -16,7 +16,7 @@ All component files are stored in a single directory; by convention directory na
 First four file types, those with component name as base name are collectively known as component's core files. Core files plus variables definition files are component's source files. All source files may contain [references](Reference) to variables but only core files may also contain references to resource files.
 
 When processing project file for components, WOOD uses next rules:
-- core files are loaded by file name with extension form above table,
+- core files are loaded by file name with exact extension form above table,
 - variables definition files are XML files (of course excepting descriptor file) that have root element tag recognized as a variable; see [Variables](#variables) for supported types,
 - all references from source files are resolved on the fly while reading file content - there is a special source file reader for that.
 
