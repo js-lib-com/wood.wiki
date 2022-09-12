@@ -2,7 +2,7 @@ Simply put, a reference is a pointer from a source file to a resource, be it var
 
 Regarding resource files, resource reference is a sort of abstract addressing. It does not identify precisely the file; extension and variants are not included into resource file reference name. Also resource file can be stored private into component directory or global into project assets. Anyway, resource file references support sub-directories, for example `@image/icon/logo`.
 
-## Syntax
+## at-meta Syntax
 Reference syntax - known as at-meta syntax, is described below. This syntax is the same for both variables and resource files, no mater the source file type where reference is used. Anyway, variables definition files can contain references only to variables.
 
 For uniformity, the same syntax is used for layout parameters and expression evaluation.
