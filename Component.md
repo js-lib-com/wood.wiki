@@ -41,6 +41,8 @@ Component descriptor is a XML file storing component properties. Descriptor root
 | link   | Links references to local or third part resources, mainly for <code>href</code> attribute. |
 | tip    | Tool-tip value. |
 
+TODO: variables definition files
+
 ## Resources
 
 | Type | Description |
