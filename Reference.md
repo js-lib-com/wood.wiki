@@ -7,7 +7,7 @@ Reference has a resource type and a name - uniquely identifying the resource in 
 Regarding resource files, resource reference is a sort of abstract addressing. It does not identify precisely the file; extension and variants are not included into resource file reference name. Also resource file can be stored private into component directory or global into project assets. Anyway, resource file references support sub-directories, for example `@image/icon/logo`.
 
 ## at-meta Syntax
-Reference syntax uses _at_ character ('@') as prefix and is known as at-meta syntax. This syntax is the same for both variables and resource files, no mater the source file type where reference is used. Anyway, variables definition files can contain references only to variables.
+Reference syntax uses _at_ character (@) as prefix and is known as at-meta syntax. This syntax is the same for both variables and resource files, no mater the source file type where reference is used. Anyway, variables definition files can contain references only to variables.
 
 For uniformity, the same syntax is also used for layout parameters and expression evaluation.
 
