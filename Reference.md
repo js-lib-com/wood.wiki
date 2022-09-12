@@ -1,4 +1,8 @@
-Simply put, a reference is a pointer from a source file to a resource, be it variable, or resource file - mostly media files. It has a resource type and a name - uniquely identifying the resource in its scope. Resource reference scope is the source file defining the reference plus global assets scope.
+A resource reference, or simply reference, is a pointer from a source file to a resource: variable or resource file - mostly media files. Reference uses [at-meta syntax](#at-meta-syntax), for example `@string/app-name` is the string variable _app-name_ with value defined into a variables definition file.
+
+Note that, for uniformity, [at-meta syntax](#at-meta-syntax) is also used for layout parameters and expression evaluation. Anyway, when use term _reference_ is for resources references.
+
+Reference has a resource type and a name - uniquely identifying the resource in its scope. Resource reference scope is the source file defining the reference plus project assets scope.
 
 Regarding resource files, resource reference is a sort of abstract addressing. It does not identify precisely the file; extension and variants are not included into resource file reference name. Also resource file can be stored private into component directory or global into project assets. Anyway, resource file references support sub-directories, for example `@image/icon/logo`.
 
