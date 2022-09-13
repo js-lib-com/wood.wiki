@@ -12,8 +12,8 @@ Currently supported at-meta annotations are: variables and resource files refere
 Here is the formal at-meta annotation syntax:
 
 ```BNF
-at-meta    = AT meta
-meta       = LITERAL | reference | parameter | evaluation
+at-meta    = AT (meta | LITERAL)
+meta       = reference | parameter | evaluation
 reference  = resource-type SEP ?(path SEP) name
 parameter  = PARAM SEP name 
 evaluation = EVAL expression
@@ -21,7 +21,7 @@ evaluation = EVAL expression
 ; terminal symbols definition
 AT      = "@"       ; at-meta mark
 SEP     = "/"       ; path separator
-LITERAL = "literal" ; uses _at_ character ad literam
+LITERAL = "literal" ; uses _at_ character ad litteram
 PARAM   = "param"   ; layout parameter reference
 EVAL    = "eval"    ; expression evaluation identifier
 ```
