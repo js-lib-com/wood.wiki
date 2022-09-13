@@ -27,6 +27,7 @@ EVAL    = "eval"    ; expression evaluation identifier
 ```
 
 All at-meta types start with _at_ character (@) but every at-meta type has its own syntax; see below sections for details. Current WOOD implementation does not require _at_ character escaping. 
+
 ---
 
 A resource reference, or simply reference, is a pointer from a source file to a resource: variable or resource file - mostly media files. Reference uses [at-meta syntax](#at-meta-syntax), for example `@string/app-name` is the string variable _app-name_ with value defined into a [variables definition file](Component#variables).
