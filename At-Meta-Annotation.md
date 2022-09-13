@@ -28,6 +28,8 @@ EVAL    = "eval"    ; expression evaluation identifier
 
 All at-meta types start with _at_ character (@) but every at-meta type has its own syntax; see below sections for details. If _at_ character is to be present into source file content ad litteram need to escape it using `@literal` syntax. 
 
+Anyway, build tool does silently ignore not recognized expressions starting with _at_ character. This is useful for example on CSS @media queries.
+
 ---
 
 A resource reference, or simply reference, is a pointer from a source file to a resource: variable or resource file - mostly media files. Reference uses [at-meta syntax](#at-meta-syntax), for example `@string/app-name` is the string variable _app-name_ with value defined into a [variables definition file](Component#variables).
