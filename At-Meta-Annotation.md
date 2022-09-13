@@ -13,20 +13,21 @@ Here is the formal at-meta annotation syntax:
 
 ```BNF
 at-meta    = AT meta
-meta       = reference | parameter | evaluation
+meta       = LITERAL | reference | parameter | evaluation
 reference  = resource-type SEP ?(path SEP) name
 parameter  = PARAM SEP name 
 evaluation = EVAL expression
-; for complete reference description see Resource Reference section
-; for parameters details see Layout Parameters section
-; expression is defined by Expression Evaluation section
 
 ; terminal symbols definition
-AT    = "@"      ; at-meta mark
-SEP   = "/"      ; path separator
-PARAM = "param"  ; layout parameter reference
-EVAL  = "eval"   ; expression evaluation identifier
+AT      = "@"       ; at-meta mark
+SEP     = "/"       ; path separator
+LITERAL = "literal" ; uses _at_ character ad literam
+PARAM   = "param"   ; layout parameter reference
+EVAL    = "eval"    ; expression evaluation identifier
 ```
+
+All at-meta types start with _at_ character (@) but every at-meta type has its own syntax; see below sections for details. Current WOOD implementation does not require _at_ character escaping. 
+---
 
 A resource reference, or simply reference, is a pointer from a source file to a resource: variable or resource file - mostly media files. Reference uses [at-meta syntax](#at-meta-syntax), for example `@string/app-name` is the string variable _app-name_ with value defined into a [variables definition file](Component#variables).
 
