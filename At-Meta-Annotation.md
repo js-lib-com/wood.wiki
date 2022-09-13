@@ -12,7 +12,7 @@ Currently supported at-meta annotations are: variables and resource files refere
 Here is the formal at-meta annotation syntax:
 
 ```BNF
-at-meta    = AT (meta | LITERAL)
+at-meta    = AT (meta | AT)
 meta       = reference | parameter | evaluation
 reference  = resource-type SEP ?(path SEP) name
 parameter  = PARAM SEP name 
@@ -21,12 +21,11 @@ evaluation = EVAL expression
 ; terminal symbols definition
 AT      = "@"       ; at-meta mark
 SEP     = "/"       ; path separator
-LITERAL = "literal" ; uses _at_ character ad litteram
 PARAM   = "param"   ; layout parameter reference
 EVAL    = "eval"    ; expression evaluation identifier
 ```
 
-All at-meta types start with _at_ character (@) but every at-meta type has its own syntax; see below sections for details. If _at_ character is to be present into source file content ad litteram need to escape it using `@literal` syntax. 
+All at-meta types start with _at_ character (@) but every at-meta type has its own syntax; see below sections for details. If _at_ character is to be present into source file content ad litteram need to repeating it, i.e. `@@`.
 
 Anyway, build tool does silently ignore not recognized expressions starting with _at_ character. This is useful for example on CSS @media queries.
 
