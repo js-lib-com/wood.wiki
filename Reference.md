@@ -1,3 +1,24 @@
+Component source files may contain variables and resource files references, layout parameters references and expression evaluations, all using the same [at-meta](#at-meta-syntax) syntax and collectively known as at-meta annotations, for short at-meta.
+
+## at-meta Syntax
+
+```BNF
+at-meta    = AT meta
+meta       = reference | parameter | evaluation
+reference  = resource-type SEP ?(path SEP) name
+parameter  = PARAM SEP name 
+evaluation = EVAL expression
+; for complete reference description see Resource Reference section
+; for parameters details see Layout Parameters section
+; expression is defined by Expression Evaluation section
+
+; terminal symbols definition
+AT    = "@"      ; at-meta mark
+SEP   = "/"      ; path separator
+PARAM = "param"  ; layout parameter reference
+EVAL  = "eval"   ; expression evaluation identifier
+```
+
 A resource reference, or simply reference, is a pointer from a source file to a resource: variable or resource file - mostly media files. Reference uses [at-meta syntax](#at-meta-syntax), for example `@string/app-name` is the string variable _app-name_ with value defined into a [variables definition file](Component#variables).
 
 Note that, for uniformity, [at-meta syntax](#at-meta-syntax) is also used for layout parameters and expression evaluation. Anyway, when use term _reference_ is for resources references.
