@@ -1,3 +1,5 @@
+Component source files may contain meta annotations, for example a string variable defined into a variables definition file. There are couple types of annotations but all starts with _at_ character (@), hence the name at-meta annotations, for short at-meta.
+
 Component source files may contain variables and resource files references, layout parameters references and expression evaluations, all using the same [at-meta](#at-meta-syntax) syntax and collectively known as at-meta annotations, for short at-meta.
 
 ## at-meta Syntax
