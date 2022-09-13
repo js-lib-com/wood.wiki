@@ -26,7 +26,7 @@ PARAM   = "param"   ; layout parameter reference
 EVAL    = "eval"    ; expression evaluation identifier
 ```
 
-All at-meta types start with _at_ character (@) but every at-meta type has its own syntax; see below sections for details. Current WOOD implementation does not require _at_ character escaping. 
+All at-meta types start with _at_ character (@) but every at-meta type has its own syntax; see below sections for details. If _at_ character is to be present into source file content ad litteram need to escape it using `@literal` syntax. 
 
 ---
 
