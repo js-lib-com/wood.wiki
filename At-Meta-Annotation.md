@@ -6,12 +6,10 @@ Component source files may contain meta annotations, for example a string variab
 </body>
 ```
 
-Currently supported at-meta annotations:
-- references to variables and resource files,
-- references to layout parameters,
-- expression evaluation.
+Currently supported at-meta annotations are: variables and resource files references, layout parameters references and expression evaluation.
 
 ## at-meta Syntax
+Here is the formal at-meta annotation syntax:
 
 ```BNF
 at-meta    = AT meta
