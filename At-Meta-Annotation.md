@@ -6,7 +6,10 @@ Component source files may contain meta annotations, for example a string variab
 </body>
 ```
 
-Component source files may contain variables and resource files references, layout parameters references and expression evaluations, all using the same [at-meta](#at-meta-syntax) syntax and collectively known as at-meta annotations, for short at-meta.
+Currently supported at-meta annotations:
+- references to variables and resource files,
+- references to layout parameters,
+- expression evaluation.
 
 ## at-meta Syntax
 
