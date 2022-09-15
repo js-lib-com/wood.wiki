@@ -30,6 +30,11 @@ All at-meta types start with _at_ character (@) but everyone has its own syntax;
 
 Anyway, build tool does silently ignore not recognized expressions starting with _at_ character so that escaping is necessary only if text matches the syntax described here.
 
+## Processing
+There is a source file reader with at-meta processing; this class is a decorator for a characters stream reader. Beside standard reading it looks for resource references and expressions evaluation described by at-meta syntax and invokes external reference handler, respective interpreter when discover them. Also inject layout parameters when encounter `@param/name` reference.
+
+As mentioned, at-meta annotations define both references (to variables, resource files and layout parameters) and evaluations.
+
 ---
 
 A resource reference, or simply reference, is a pointer from a source file to a resource: variable or resource file - mostly media files. Reference uses [at-meta syntax](#at-meta-syntax), for example `@string/app-name` is the string variable _app-name_ with value defined into a [variables definition file](Component#variables).
@@ -96,11 +101,6 @@ document.title = "@string/app-name";
 	<app-description>@string/app-name description.</app-description>
 </string>
 ```
-
-## Processing
-There is a source file reader with at-meta processing; this class is a decorator for a characters stream reader. Beside standard reading it looks for resource references and expressions evaluation described by at-meta syntax and invokes external reference handler, respective interpreter when discover them. Also inject layout parameters when encounter `@param/name` reference.
-
-As mentioned, at-meta annotations define both references (to variables, resource files and layout parameters) and evaluations.
 
 ### Resource Reference
 
