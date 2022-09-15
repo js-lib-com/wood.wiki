@@ -71,10 +71,10 @@ document.title = "@string/app-name";
 Being an at-meta annotation, resource reference syntax uses _at_ character (@) as prefix. Resource reference syntax is the same for both variables and resource files, no mater the source file type where reference is used. Anyway, variables definition files can contain references only to variables.
 
 ```BNF
-reference = AT resource-type SEP ?(path SEP) name
+reference = AT type SEP ?(path SEP) name
 path      = 1*CH           ; optional path, for media files only
 name      = 1*CH           ; resource name
-; resource-type is defined in reference type description table
+; type is defined in references description table
 
 ; terminal symbols definition
 AT  = "@"                 ; reference mark
