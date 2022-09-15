@@ -181,5 +181,22 @@ Interpreter performs the actual expression evaluation and returns a not null and
 
 Expression evaluation logic supports numeric values with measurement unit. If present in expression, measurement unit is preserved in computed value. Be aware that is not legal to mix up measurement units.
 
+Supported operations:
+
+| Opcode | Operation | Description |
+|--------|-----------|-------------|
+| add    | Addition  | Generic sum for numeric values, numeric with measurement units and string concatenation. |
+| sub    | Subtraction | Subtract one or more values, with optional measurement units from a given value. |
+| mul    | Multiplication | Multiply two or many numeric values, with optional measurement units. |
+
+Here are couple expressions sample and expected result. Notice it is illegal to use mixed measurement units.
+
+| Expression     | Result  |
+|----------------|---------|
+| (mul 2px 20px) | 40px    |
+| (mul 2 4 20px) | 160px   |
+| (mul 2 20)     | 40      |
+| (mul 2em 20px) | illegal |
+
 ---
 Last updated 9/15/2022.
