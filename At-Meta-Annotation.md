@@ -30,9 +30,6 @@ All at-meta types start with _at_ character (@) but everyone has its own syntax;
 
 Anyway, build tool does silently ignore not recognized expressions starting with _at_ character so that escaping is necessary only if text matches the syntax described here.
 
-## Processing
-There is a source file reader with at-meta processing; this class is a decorator for a characters stream reader. Beside standard reading it looks on the fly for resource references and expressions evaluation described by at-meta syntax and invokes external reference handler, respective interpreter when discover them. Also inject layout parameters when encounter `@param/name` reference.
-
 Here are sample usage cases. Note that at-meta annotations are text replaced and where source file syntax requires quotes (") they should be explicitly used.
  
 ```html
@@ -53,7 +50,6 @@ body {
 ```
 
 ```javascript
-js.ua.System.alert("@string/exception");
 this.setRichText("@text/message");
 this.logo.setSrc("@image/logo");
 this.audioPlayer.play("@audio/beep");
@@ -66,6 +62,9 @@ document.title = "@string/app-name";
 	<app-description>@string/app-name description.</app-description>
 </string>
 ```
+
+## Processing
+There is a source file reader with at-meta processing; this class is a decorator for a characters stream reader. Beside standard reading it looks on the fly for resource references and expressions evaluation described by at-meta syntax and invokes external reference handler, respective interpreter when discover them. Also inject layout parameters when encounter `@param/name` reference.
 
 ### Resource Reference
 Being an at-meta annotation, resource reference syntax uses _at_ character (@) as prefix. Resource reference syntax is the same for both variables and resource files, no mater the source file type where reference is used. Anyway, variables definition files can contain references only to variables.
