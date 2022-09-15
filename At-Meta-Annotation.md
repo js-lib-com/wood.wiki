@@ -156,6 +156,7 @@ Parent component should define values for all parameter references, using wood:p
 Evaluation syntax has two parts: evaluation at-mark and expression using LISP prefix notation, e.g. `@eval(add @dimen/div-height 2px)`. Source reader uses a meta builder to detect evaluations and extract expression that is passed to interpreter. 
 
 ```BNF
+evaluation = AT expression
 expression = OPEN opcode ?arguments CLOSE
 opcode     = ADD | SUB | MUL
 arguments  = SP argument *(SP argument) 
@@ -163,6 +164,7 @@ argument   = literal | expression
 literal    = 1*VCHAR
  
 ; terminal symbols definition
+AT    = "@"    ; at-meta annotation mark
 OPEN  = "("    ; mark for expression open
 CLOSE = ")"    ; mark for expression close
 ADD   = "add"  ; generic sum for numeric values and string concatenation
