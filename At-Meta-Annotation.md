@@ -139,7 +139,6 @@ Here is the formal syntax formal definition:
 ```BNF
 reference = AT PARAM SEP name
 name      = 1*CH            ; parameter name
-; type is defined in references description table
 
 ; terminal symbols definition
 AT    = "@"                 ; at-meta annotation mark
