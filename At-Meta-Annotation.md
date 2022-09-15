@@ -179,5 +179,7 @@ It is legal for expression to contain variable references - note `@dimen/div-hei
 
 Interpreter performs the actual expression evaluation and returns a not null and not empty value that is used by source reader to replace, on the fly, evaluation annotation from source file.
 
+Expression evaluation logic supports numeric values with measurement unit. If present in expression, measurement unit is preserved in computed value.
+
 ---
 Last updated 9/15/2022.
