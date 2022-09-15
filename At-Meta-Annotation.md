@@ -135,7 +135,7 @@ Layout parameters map is initialized from `wood:param="name:value;*"` operator a
 </body>
 ```
 
-Here is formal the syntax formal definition:
+Here is the formal syntax formal definition:
 ```BNF
 reference = AT PARAM SEP name
 name      = 1*CH            ; parameter name
