@@ -1,4 +1,4 @@
-Component source files may contain meta annotations, for example a string variable defined into a variables definition file. There are couple types of annotations but all starts with _at_ character (@), hence the name at-meta annotations, for short at-meta.
+Component source files may contain meta annotations, for example string variables defined into a variables definition file. There are couple types of annotations but all starts with _at_ character (@), hence the name at-meta annotations, for short at-meta.
 
 ```html
 <body>
