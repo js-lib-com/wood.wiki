@@ -33,38 +33,6 @@ Anyway, build tool does silently ignore not recognized expressions starting with
 ## Processing
 There is a source file reader with at-meta processing; this class is a decorator for a characters stream reader. Beside standard reading it looks on the fly for resource references and expressions evaluation described by at-meta syntax and invokes external reference handler, respective interpreter when discover them. Also inject layout parameters when encounter `@param/name` reference.
 
----
-
-A resource reference, or simply reference, is a pointer from a source file to a resource: variable or resource file - mostly media files. Reference uses [at-meta syntax](#at-meta-syntax), for example `@string/app-name` is the string variable _app-name_ with value defined into a [variables definition file](Component#variables).
-
-Note that, for uniformity, [at-meta syntax](#at-meta-syntax) is also used for layout parameters and expression evaluation. Anyway, when use term _reference_ is for resources references.
-
-Reference has a resource type and a name - uniquely identifying the resource in its scope. Resource reference scope is the source file defining the reference plus project assets scope.
-
-Regarding resource files, resource reference is a sort of abstract addressing. It does not identify precisely the file; extension and variants are not included into resource file reference name. Also resource file can be stored private into component directory or global into project assets. Anyway, resource file references support sub-directories, for example `@image/icon/logo`.
-
-## at-meta Syntax
-Reference syntax uses _at_ character (@) as prefix and is known as at-meta syntax. This syntax is the same for both variables and resource files, no mater the source file type where reference is used. Anyway, variables definition files can contain references only to variables.
-
-For uniformity, the same syntax is also used for layout parameters and expression evaluation.
-
-```BNF
-at-meta    = AT meta
-meta       = reference | parameter | evaluation
-reference  = resource-type SEP ?(path SEP) name
-parameter  = PARAM SEP name 
-evaluation = EVAL expression
-; for complete reference description see Resource Reference section
-; for parameters details see Layout Parameters section
-; expression is defined by Expression Evaluation section
-
-; terminal symbols definition
-AT    = "@"      ; at-meta mark
-SEP   = "/"      ; path separator
-PARAM = "param"  ; layout parameter reference
-EVAL  = "eval"   ; expression evaluation identifier
-```
-
 Here are sample usage cases. Note that references are text replaced and where source file syntax requires quotes (") they should be explicitly used.
  
 ```html
@@ -74,7 +42,6 @@ Here are sample usage cases. Note that references are text replaced and where so
 	<p>@text/message</p>
 </body>
 ```
-
 
 ```css 
 body {
@@ -101,21 +68,27 @@ document.title = "@string/app-name";
 ```
 
 ### Resource Reference
-
+Reference syntax uses _at_ character (@) as prefix and is known as at-meta syntax. This syntax is the same for both variables and resource files, no mater the source file type where reference is used. Anyway, variables definition files can contain references only to variables.
 
 ```BNF
-reference = MARK resource-type SEP ?(path SEP) name
+reference = AT resource-type SEP ?(path SEP) name
 path      = 1*CH           ; optional path, for media files only
 name      = 1*CH           ; resource name
 ; resource-type is defined in reference type description table
 
 ; terminal symbols definition
-MARK = "@"                 ; reference mark
-SEP  = "/"                 ; reference name separator
-CH   = ALPHA / DIGIT / "-" ; character is US-ASCII alphanumeric and dash
+AT  = "@"                 ; reference mark
+SEP = "/"                 ; reference name separator
+CH  = ALPHA / DIGIT / "-" ; character is US-ASCII alphanumeric and dash
 
 ; ALPHA and DIGIT are described by RFC5234, Appendix B.1
 ```
+
+A resource reference, or simply reference, is a pointer from a source file to a resource: variable or resource file - mostly media files. Reference uses [at-meta syntax](#at-meta-syntax), for example `@string/app-name` is the string variable _app-name_ with value defined into a [variables definition file](Component#variables).
+
+Reference has a resource type and a name - uniquely identifying the resource in its scope. Resource reference scope is the source file defining the reference plus project assets scope.
+
+Regarding resource files, resource reference is a sort of abstract addressing. It does not identify precisely the file; extension and variants are not included into resource file reference name. Also resource file can be stored private into component directory or global into project assets. Anyway, resource file references support sub-directories, for example `@image/icon/logo`.
 
 Here are supported reference types:
 
