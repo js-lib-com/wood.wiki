@@ -117,16 +117,42 @@ Source files can contain references to variables. Is legal for variable values t
 Note references resolver invocation, at point 3, implements recursive loop level guard.
  
 ### Layout Parameters
-Component layouts can contain layout parameters defined by `@param/name` parameter reference. When source reader discovers a parameter reference, retrieves named parameter value from layout parameters map and text replace parameter reference with its value. Layout parameters map is initialized beforehand and injected at source file reader instantiation.
+Component layouts can contain layout parameters defined by `@param/name` parameter reference syntax. For example child section title provided by parent component.
+ 
+```html
+<section>
+	<h1>@param/title</h1>
+</section>
+```
+
+When source reader discovers a parameter reference, retrieves named parameter value from layout parameters map and text replace parameter reference with its value. Layout parameters map is initialized beforehand and injected at source file reader instantiation.
 
 Layout parameters map is initialized from `wood:param="name:value;*"` operator at component creation.
 
-Example of layout parameters usage for component inclusion and template. 
 ```html
-<div wood:compo="compo/list-view" wood:param="caption:Users Info"></div>
- 
-<div wood:template="template/dialog#body" wood:param="name:user-edit;caption:Edit User;"></div>
+<body>
+	<div wood:compo="compo/section" wood:param="title:Section Title"></div>
+</body>
 ```
+
+Here is formal the syntax formal definition:
+```BNF
+reference = AT PARAM SEP name
+name      = 1*CH            ; parameter name
+; type is defined in references description table
+
+; terminal symbols definition
+AT    = "@"                 ; at-meta annotation mark
+PARAM = "param"             ; parameter reference 
+SEP   = "/"                 ; reference name separator
+CH    = ALPHA / DIGIT / "-" ; character is US-ASCII alphanumeric and dash
+
+; ALPHA and DIGIT are described by RFC5234, Appendix B.1
+```
+
+Parent component should define values for all parameter references, using wood:param="name:value;*" operator. This operator accepts as argument a list of parameters separated by semicolon. A parameter is a (name, value) tuplu separated by colon. Semicolon at the list end is optional.
+
+Is parent component responsibility to match parameter names and number. Order is not relevant.
 
 ### Expression Evaluation
 Evaluation syntax is described above, here is a sample: `@eval(add @dimen/div-height 2px)`. It has two parts: evaluation at-mark and expression using LISP prefix notation. Source reader uses a meta builder to detect evaluations and extract expression that is passed to interpreter. 
