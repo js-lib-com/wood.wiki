@@ -139,7 +139,7 @@ CH    = ALPHA / DIGIT / "-" ; character is US-ASCII alphanumeric and dash
 ; ALPHA and DIGIT are described by RFC5234, Appendix B.1
 ```
 
-When source reader discovers a parameter reference, retrieves named parameter value from layout parameters map and text replace parameter reference with its value. Layout parameters map is initialized beforehand and injected at source file reader instantiation.
+When a component source reader discovers a parameter reference, retrieves named parameter value from layout parameters map and text replace parameter reference with its value. Layout parameters map is initialized beforehand and injected at source file reader instantiation.
 
 Layout parameters map is initialized from `wood:param="name:value;*"` operator at component creation.
 
