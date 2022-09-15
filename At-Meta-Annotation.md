@@ -3,6 +3,7 @@ Component source files may contain meta annotations, for example string variable
 ```html
 <body>
 	<h1>@string/title</h1>
+	<img src="@image/logo" />
 </body>
 ```
 
