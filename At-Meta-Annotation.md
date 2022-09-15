@@ -36,11 +36,11 @@ There is a source file reader with at-meta processing; this class is a decorator
 Here are sample usage cases. Note that at-meta annotations are text replaced and where source file syntax requires quotes (") they should be explicitly used.
  
 ```html
-<body>
+<section>
 	<h1>@string/title</h1>
-	<img src="@image/logo" />
+	<img src="@image/logo" title="@param/title" />
 	<p>@text/message</p>
-</body>
+</section>
 ```
 
 ```css 
