@@ -120,6 +120,7 @@ Note references resolver invocation, at point 3, implements recursive loop level
 Component layouts can contain layout parameters defined by `@param/name` parameter reference syntax. For example a child section title provided by parent component.
  
 ```html
+<!-- child component -->
 <section>
 	<h1>@param/title</h1>
 </section>
@@ -144,7 +145,8 @@ When a component source reader discovers a parameter reference, retrieves named 
 Layout parameters map is initialized from `wood:param="name:value;*"` operator at component creation.
 
 ```html
-<body>
+<!-- parent component -->
+<body xmlns:wood="js-lib.com/wood">
 	<div wood:compo="compo/section" wood:param="title:Section Title"></div>
 </body>
 ```
