@@ -77,7 +77,7 @@ name      = 1*CH           ; resource name
 ; type is defined in references description table
 
 ; terminal symbols definition
-AT  = "@"                 ; reference mark
+AT  = "@"                 ; at-meta annotation mark
 SEP = "/"                 ; reference name separator
 CH  = ALPHA / DIGIT / "-" ; character is US-ASCII alphanumeric and dash
 
