@@ -125,7 +125,7 @@ Component layouts can contain layout parameters defined by `@param/name` paramet
 </section>
 ```
 
-Here is the formal syntax formal definition:
+Here is the formal syntax definition:
 ```BNF
 reference = AT PARAM SEP name
 name      = 1*CH            ; parameter name
