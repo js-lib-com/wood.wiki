@@ -117,7 +117,7 @@ Source files can contain references to variables. Is legal for variable values t
 Note references resolver invocation, at point 3, implements recursive loop level guard.
  
 ### Layout Parameters
-Component layouts can contain layout parameters defined by `@param/name` parameter reference syntax. For example child section title provided by parent component.
+Component layouts can contain layout parameters defined by `@param/name` parameter reference syntax. For example a child section title provided by parent component.
  
 ```html
 <section>
