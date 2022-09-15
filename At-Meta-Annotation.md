@@ -28,7 +28,7 @@ EVAL    = "eval"    ; expression evaluation identifier
 
 All at-meta types start with _at_ character (@) but everyone has its own syntax; see below sections for details. If _at_ character is to be present into source file content ad litteram need to repeating it, i.e. `@@`.
 
-Anyway, build tool does silently ignore not recognized expressions starting with _at_ character so _at_ character escaping is necessary only if text match the syntax described here.
+Anyway, build tool does silently ignore not recognized expressions starting with _at_ character so that escaping is necessary only if text match the syntax described here.
 
 ---
 
