@@ -149,9 +149,7 @@ Layout parameters map is initialized from `wood:param="name:value;*"` operator a
 </body>
 ```
 
-Parent component should define values for all parameter references, using wood:param="name:value;*" operator. This operator accepts as argument a list of parameters separated by semicolon. A parameter is a (name, value) tuplu separated by colon. Semicolon at the list end is optional.
-
-Is parent component responsibility to match parameter names and number. Order is not relevant.
+Parent component should define values for all parameter references, using wood:param="name:value;*" [operator](Operator#layout-parameters). Is parent component responsibility to match parameter names and number. Order is not relevant.
 
 ### Expression Evaluation
 Evaluation syntax is described above, here is a sample: `@eval(add @dimen/div-height 2px)`. It has two parts: evaluation at-mark and expression using LISP prefix notation. Source reader uses a meta builder to detect evaluations and extract expression that is passed to interpreter. 
