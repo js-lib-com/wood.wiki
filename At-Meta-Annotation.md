@@ -153,7 +153,7 @@ Layout parameters map is initialized from `wood:param="name:value;*"` operator a
 Parent component should define values for all parameter references, using wood:param="name:value;*" [operator](Operator#layout-parameters). Is parent component responsibility to match parameter names and number. Order is not relevant.
 
 ### Expression Evaluation
-Evaluation syntax has two parts: evaluation at-mark and expression using LISP prefix notation, e.g. `@eval(add @dimen/div-height 2px)`. Source reader uses a meta builder to detect evaluations and extract expression that is passed to interpreter. 
+Evaluation syntax has two parts: evaluation at-mark and expression using LISP prefix notation, e.g. `@eval(add @dimen/div-height 2px)`. Component source reader uses a meta builder to detect evaluations and extract expression that is passed to interpreter. 
 
 ```BNF
 evaluation = AT expression
@@ -175,7 +175,7 @@ MUL   = "mul"  ; multiply numeric values
 ; SP and VCHAR are described by RFC5234, Appendix B.1
 ```
 
-It is legal for expression to contain variable references - note `@dimen/div-height` from example; source reader uses references resolver to resolve them before passing expression to interpreter. Note that reference resolver is step 4 from recursive reference scanning described by resource reference section.
+It is legal for expression to contain variable references - note `@dimen/div-height` from example; component source reader uses references resolver to resolve them before passing expression to interpreter. Note that reference resolver is step 4 from recursive reference scanning described by resource reference section.
 
 Interpreter performs the actual expression evaluation and returns a not null and not empty value that is used by source reader to replace, on the fly, evaluation annotation from source file.
 
