@@ -170,8 +170,9 @@ literal    = 1*VCHAR
 OPEN  = "("    ; mark for expression open
 CLOSE = ")"    ; mark for expression close
 ADD   = "add"  ; generic sum for numeric values and string concatenation
-SUB   = "sub"  ;
-MUL   = "mul"  ;
+SUB   = "sub"  ; substract numeric values
+MUL   = "mul"  ; multiply numeric values
 
+; numeric values can include measurement units
 ; SP and VCHAR are described by RFC5234, Appendix B.1
 ```
