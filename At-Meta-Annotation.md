@@ -33,7 +33,7 @@ Anyway, build tool does silently ignore not recognized expressions starting with
 ## Processing
 There is a source file reader with at-meta processing; this class is a decorator for a characters stream reader. Beside standard reading it looks on the fly for resource references and expressions evaluation described by at-meta syntax and invokes external reference handler, respective interpreter when discover them. Also inject layout parameters when encounter `@param/name` reference.
 
-Here are sample usage cases. Note that references are text replaced and where source file syntax requires quotes (") they should be explicitly used.
+Here are sample usage cases. Note that at-meta annotations are text replaced and where source file syntax requires quotes (") they should be explicitly used.
  
 ```html
 <body>
