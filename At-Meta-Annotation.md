@@ -125,16 +125,6 @@ Component layouts can contain layout parameters defined by `@param/name` paramet
 </section>
 ```
 
-When source reader discovers a parameter reference, retrieves named parameter value from layout parameters map and text replace parameter reference with its value. Layout parameters map is initialized beforehand and injected at source file reader instantiation.
-
-Layout parameters map is initialized from `wood:param="name:value;*"` operator at component creation.
-
-```html
-<body>
-	<div wood:compo="compo/section" wood:param="title:Section Title"></div>
-</body>
-```
-
 Here is the formal syntax formal definition:
 ```BNF
 reference = AT PARAM SEP name
@@ -147,6 +137,16 @@ SEP   = "/"                 ; reference name separator
 CH    = ALPHA / DIGIT / "-" ; character is US-ASCII alphanumeric and dash
 
 ; ALPHA and DIGIT are described by RFC5234, Appendix B.1
+```
+
+When source reader discovers a parameter reference, retrieves named parameter value from layout parameters map and text replace parameter reference with its value. Layout parameters map is initialized beforehand and injected at source file reader instantiation.
+
+Layout parameters map is initialized from `wood:param="name:value;*"` operator at component creation.
+
+```html
+<body>
+	<div wood:compo="compo/section" wood:param="title:Section Title"></div>
+</body>
 ```
 
 Parent component should define values for all parameter references, using wood:param="name:value;*" operator. This operator accepts as argument a list of parameters separated by semicolon. A parameter is a (name, value) tuplu separated by colon. Semicolon at the list end is optional.
