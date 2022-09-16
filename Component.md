@@ -33,14 +33,14 @@ When processing project file for components, WOOD uses next rules:
 HTML layout is a core component file, the only one mandatory. Layout merely describes dimension and position of graphical elements whereas visual aspects are defined using CSS styles. Component layout uses pure HTML code.
 
 ### Layout Relations
-Component relations - [inclusion](Component-Inclusion) and [template](Template), are implemented into layout files. In fact, when we discuss about component relations we are in fact speaking about layout relations.
+Component relations are implemented into layout files. In fact, when we discuss about component relations we are in fact speaking about layout relations.
 
 | Relation | Description |
 |----------|-------------|
-| [Component Inclusion](Component-Inclusion) | |
-| [Template](Template) | |
-| [Template Fragment](Template-Fragment) | |
-| [Inline Template](Inline-Template) | |
+| [Component Inclusion](Component-Inclusion) | The process of inserting a child component into a parent. It can be a recursive process allowing creation of trees of arbitrary complexity. |
+| [Template](Template) | Template allows a component to inherit layout; for example, a template for site pages may have navigation bar and footer that are inherited by all pages. |
+| [Template Fragment](Template-Fragment) | Simplified template invocation syntax for templates with a single editable element. |
+| [Inline Template](Inline-Template) | A template used inside a component with content declared inline. It is a simplified syntax replacing an aggregation and an inheritance. |
 
 ### Layout Operators
 All WOOD [operators](Operator) are used on layout files. Operators are declared using well known HTML attributes syntax; there is no programing language mixed in. There are three syntax variants, formally known as operator naming strategy, defined per [project](Project#Naming-Strategy):
