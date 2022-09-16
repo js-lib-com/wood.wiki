@@ -59,7 +59,7 @@ All WOOD [operators](Operator) are used on layout files. Operators are declared 
 ```
 
 ### Layout Parameters
-HTML layout supports [layout-parameters](Layout-Parameters) that allows in place component customization. For that it defines named value placeholders using parameter references - `@param/name`.
+HTML layout supports [layout parameters](Layout-Parameters) that allows in place component customization. For that it defines named value placeholders using parameter references - `@param/name`.
 
 Parameter reference is text replaced by build tool and can be defined anywhere XML allows a text to appear.
 
