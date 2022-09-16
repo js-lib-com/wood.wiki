@@ -35,6 +35,13 @@ HTML layout is a core component file, the only one mandatory. Layout merely desc
 ### Layout Relations
 Component relations - [inclusion](Component-Inclusion) and [template](Template), are implemented into layout files. In fact, when we discuss about component relations we are in fact speaking about layout relations.
 
+| Relation | Description |
+|----------|-------------|
+| [Component Inclusion](Component-Inclusion) | |
+| [Template](Template) | |
+| [Template Fragment](Template-Fragment) | |
+| [Inline Template](Inline-Template) | |
+
 ### Layout Operators
 All WOOD [operators](Operator) are used on layout files. Operators are declared using well known HTML attributes syntax; there is no programing language mixed in. There are three syntax variants, formally known as operator naming strategy, defined per [project](Project#Naming-Strategy):
 
