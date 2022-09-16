@@ -32,7 +32,7 @@ When processing project file for components, WOOD uses next rules:
 ## HTML Layout
 HTML layout is a core component file, the only one mandatory. There is no such thing like component without layout file. Component relations - [inclusion](Component-Inclusion) and [template](Template), are implemented into layout files. In fact, when we discuss about component relations we are in fact speaking about layout relations.
 
-All WOOD [operators](Operator) are used on layout files. Operators are declared using well known HTML attributes syntax; there is no programing language mixed in. There are three syntax variants, formally _operator naming strategy_, defined per [project](Project#Naming-Strategy):
+All WOOD [operators](Operator) are used on layout files. Operators are declared using well known HTML attributes syntax; there is no programing language mixed in. There are three syntax variants, formally known as operator naming strategy, defined per [project](Project#Naming-Strategy):
 
 - Attribute Name
 ```html
@@ -53,6 +53,14 @@ All WOOD [operators](Operator) are used on layout files. Operators are declared 
 <article xmlns:wood="js-lib.com/wood">
 	<section wood:compo="compo/section" wood:param="title:Section Title"></section>
 </article>
+```
+
+HTML layout supports [layout-parameters](Layout-Parameters) that allows in place component customization. For that it defines named value placeholders using parameter references - `@param/name`.
+
+Parameter reference is text replaced by build tool and can be defined anywhere XML allows a text to appear.
+
+```html
+<h2 title="@param/toolip">@param/title</h2>
 ```
 
 ## CSS Style
