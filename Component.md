@@ -34,6 +34,22 @@ HTML layout is a core component file, the only one mandatory. There is no such t
 
 All WOOD [operators](Operator) are used on layout files. Operators are declared using well known HTML attributes syntax; there is no programing language mixed in. There are three syntax variants, formally named operator naming strategy, defined per [project](Project#Naming-Strategy): attribute name, custom attribute name and XML namespace.
 
+```html
+<article>
+	<section compo="compo/section" param="title:Section Title"></section>
+</article>
+```
+```html
+<article>
+	<section data-compo="compo/section" data-param="title:Section Title"></section>
+</article>
+```
+```html
+<article xmlns:wood="js-lib.com/wood">
+	<section wood:compo="compo/section" wood:param="title:Section Title"></section>
+</article>
+```
+
 ## CSS Style
 Component style regarding user interface layout, that is, dimensions and positions for graphical elements. It is forbidden to include visual (aspect) CSS styles into component style file. These rules should be managed by theme styles, global per application.
 
