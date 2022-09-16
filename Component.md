@@ -64,9 +64,24 @@ HTML layout supports [layout-parameters](Layout-Parameters) that allows in place
 Parameter reference is text replaced by build tool and can be defined anywhere XML allows a text to appear.
 
 ```html
-<h2 title="@param/toolip">@param/title</h2>
+<!-- child component -->
+<div>
+	<!-- parameter reference -->
+	<h3>@param/title</h3>
+	...
+</div>
 ```
+
 Parent component should define values for all parameter references, using `wood:param="name:value;*"` operator.
+```html
+<!-- parent component -->
+<body xmlns:wood="js-lib.com/wood">
+	...
+	<!-- child component reference with parameter -->
+	<div wood:compo="compo/dialog" wood:param="title:Dialog Title"></section>
+	...
+</body>
+```
 
 ## CSS Style
 Component style regarding user interface layout, that is, dimensions and positions for graphical elements. It is forbidden to include visual (aspect) CSS styles into component style file. These rules should be managed by theme styles, global per application.
