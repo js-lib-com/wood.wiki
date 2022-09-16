@@ -30,7 +30,7 @@ When processing project file for components, WOOD uses next rules:
 - all at-meta annotations from source files are resolved on the fly, while reading file content - there is a special source file reader for that.
 
 ## HTML Layout
-HTML layout is a core component file, the only one mandatory. There is no such thing like component without layout file. Component relations - [inclusion](Component-Inclusion) and [template](Template), are implemented into layout files. In fact when we discuss about component relations we strictly speak about layout relations.
+HTML layout is a core component file, the only one mandatory. There is no such thing like component without layout file. Component relations - [inclusion](Component-Inclusion) and [template](Template), are implemented into layout files. In fact, when we discuss about component relations we are in fact speaking about layout relations.
 
 ## CSS Style
 Component style regarding user interface layout, that is, dimensions and positions for graphical elements. It is forbidden to include visual (aspect) CSS styles into component style file. These rules should be managed by theme styles, global per application.
