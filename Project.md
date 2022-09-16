@@ -9,4 +9,4 @@ Component path, also known as component qualified name is the component director
 |----------|------|-------------|
 | ATTR | Attribute name | Simple attribute name. Because it does not use prefix it is prone to name collision but is simple to use. |
 | DATA_ATTR | Custom attribute name | Uses HTML custom attribute name, that is, prefixed with `data-`. This naming convention is a trade-off between simplicity to use and avoiding name collisions. |
-| XMLNS | XML name space | This is default naming strategy and offer a clear separation for WOOD operator name space. Anyway, add complexity because name space should be declared with WOOD URI: `xmlns:wood="js-lib.com/wood"`. |
+| XMLNS | XML namespace | This is default naming strategy and offer a clear separation for WOOD operator name space. Anyway, add complexity because name space should be declared with WOOD URI: `xmlns:wood="js-lib.com/wood"`. |
