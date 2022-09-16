@@ -32,8 +32,16 @@ When processing project file for components, WOOD uses next rules:
 ## HTML Layout
 HTML layout is a core component file, the only one mandatory. There is no such thing like component without layout file. Component relations - [inclusion](Component-Inclusion) and [template](Template), are implemented into layout files. In fact, when we discuss about component relations we are in fact speaking about layout relations.
 
-All WOOD [operators](Operator) are used on layout files. Operators are declared using well known HTML attributes syntax; there is no programing language mixed in.
+All WOOD [operators](Operator) are used on layout files. Operators are declared using well known HTML attributes syntax; there is no programing language mixed in. There are three syntax variants, formally named operator naming strategy:
+- HTML name space
+- data-attribute
+- plain attribute
  
+| Constant | Name | Description |
+| ATTR | Attribute name | Simple attribute name. Because it does not use prefix it is prone to name collision but is simple to use. |
+| DATA_ATTR | Custom attribute name | Uses HTML custom attribute name, that is, prefixed with <code>data-</code>. This naming convention is a trade-off between simplicity to use and avoiding name collisions. |
+| XMLNS | XML name space | This is default naming strategy and offer a clear separation for WOOD operator name space. Anyway, add complexity because name space should be declared with WOOD URI: <code>xmlns:wood="js-lib.com/wood"</code>. |
+
 ## CSS Style
 Component style regarding user interface layout, that is, dimensions and positions for graphical elements. It is forbidden to include visual (aspect) CSS styles into component style file. These rules should be managed by theme styles, global per application.
 
