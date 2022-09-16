@@ -198,5 +198,7 @@ Here are couple expressions sample and expected result. Notice it is illegal to 
 | (mul 2 20)     | 40      |
 | (mul 2em 20px) | illegal |
 
+Examples are on multiplication. For other operations things go pretty much the same.
+
 ---
 Last updated 9/15/2022.
