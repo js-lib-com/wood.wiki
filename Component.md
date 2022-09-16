@@ -13,7 +13,9 @@ All component files are stored in a single directory; by convention directory na
 | \*.xml  | [Variables](#variables) | variables declared with variable reference, e.g. `@string/name` |
 | \*.\*    | [Resources](#resources) | resource files declared with resource references, e.g. @image/icon |
 
-First four file types, those with component name as base name are collectively known as component's core files. Core files plus variables definition files are component's source files. All source files may contain [at-meta annotations](At-Meta-Annotation):
+First four file types, those with component name as base name are collectively known as component's core files. Core files plus variables definition files are component's source files. 
+
+All source files may contain [at-meta annotations](At-Meta-Annotation):
 
 | At-Meta Annotation Type | Scope |
 |-------------------------|-------|
