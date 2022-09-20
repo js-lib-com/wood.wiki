@@ -100,6 +100,8 @@ For pure separation of concerns and avoiding styles conflict, WOOD does not allo
 
 ### Responsive Design
 
+[details](Responsive-Design)
+
 - template/page/page.css
 ```css
 body {
