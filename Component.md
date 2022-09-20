@@ -38,7 +38,7 @@ Component relations are implemented into layout files. In fact, when we discuss 
 | Relation | Description |
 |----------|-------------|
 | [Component Inclusion](Component-Inclusion) | The process of inserting a child component into a parent. It can be a recursive process allowing creation of trees of arbitrary complexity. |
-| [Template](Template) | A template component has editable elements acting as placeholders; content components provide layout for template editables. For example, a template for site pages may have navigation bar and footer that are inherited by all pages. |
+| [Template](Template) | A template component has editable elements acting as placeholders; content components provide layout for template editables. For example, a template for site pages may have navigation bar and footer, that are inherited by all pages, and editable section provided by each page. |
 | [Template Fragment](Template-Fragment) | Simplified template invocation syntax for templates with a single editable element. |
 | [Inline Template](Inline-Template) | A template used inside a component with content declared inline. It is a simplified syntax replacing an aggregation and an inheritance. |
 
