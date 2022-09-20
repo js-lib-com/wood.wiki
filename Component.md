@@ -174,6 +174,16 @@ Component behavior is mainly implemented using event handlers registered to brow
 ### Supported At-Meta
 JavaScript files are component source files and supports all [at-meta annotations](At-Meta-Annotation) less layout parameter reference.
 
+```javascript
+this.section.innerHTML = "@text/message";
+this.logo.src = "@image/logo";
+this.audioPlayer.src = "@audio/beep";
+document.title = "@string/app-name";
+```
+
+### Processing
+Core JavaScript file is included automatically into generated page header. Component supports supplementary JavaScript files but they should be declared on component [descriptor](#descriptor) using syntax `<script src="compo/path/script.js" />`.
+
 ## Descriptor
 Component descriptor is a XML file storing component properties. Descriptor root element has a tag consistent with component type: `page`, `template` and `compo`. 
 
