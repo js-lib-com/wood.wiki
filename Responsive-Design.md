@@ -16,6 +16,8 @@
 </project>
 ```
 
+## Styles Processing
+
 - template/page/page.css
 ```css
 body {
@@ -23,14 +25,14 @@ body {
 }
 ```
 
-- template/page/page_w1200.csss 
+- template/page/page_logd.csss 
 ```css
 body {
 	width: 600px;
 }
 ```
 
-- template/page/page_w800.csss 
+- template/page/page_smd.csss 
 ```css 
 body {
 	width: 400px;
@@ -44,13 +46,13 @@ body {
 	width: 1000px;
 }
 
-@media screen and (max-width:1200px) {
+@media screen and (min-width:1200px) {
 	body {
 		width: 600px;
 	}
 }
 
-@media screen and (max-width:800px) {
+@media screen and (max-width:768px) {
 	body {
 		width: 400px;
 	}
