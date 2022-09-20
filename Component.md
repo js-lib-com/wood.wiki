@@ -52,14 +52,14 @@ All WOOD [operators](Operator) are used on layout files. Operators are declared 
 </article>
 ```
 
-- Custom Attribute Name: uses HTML custom attribute name, that is, prefixed with data-. This naming convention is a trade-off between simplicity to use and avoiding name collisions.
+- Custom Attribute Name: uses HTML custom attribute name, that is, prefixed with `data-`. This naming convention is a trade-off between simplicity to use and avoiding name collisions.
 ```html
 <article>
 	<section data-compo="compo/section" data-param="title:Section Title"></section>
 </article>
 ```
 
-- XML Namespace: this is default naming strategy and offer a clear separation for WOOD operator name space. Anyway, add complexity because name space should be declared with WOOD URI: xmlns:wood="js-lib.com/wood".
+- XML Namespace: this is default naming strategy and offer a clear separation for WOOD operator name space. Anyway, add complexity because name space should be declared with WOOD URI: `xmlns:wood="js-lib.com/wood"`.
 ```html
 <article xmlns:wood="js-lib.com/wood">
 	<section wood:compo="compo/section" wood:param="title:Section Title"></section>
