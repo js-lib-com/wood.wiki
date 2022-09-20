@@ -80,7 +80,7 @@ Parameter reference is text replaced by build tool and can be defined anywhere X
 </div>
 ```
 
-Parent component should define values for all parameter references, using `wood:param="name:value;*"` operator.
+Parent component should define values for all parameter references, using `wood:param="name:value;*"` [operator](Operator#layout-parameters).
 ```html
 <!-- parent component -->
 <body xmlns:wood="js-lib.com/wood">
