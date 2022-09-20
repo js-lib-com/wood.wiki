@@ -153,13 +153,10 @@ Layout parameters map is initialized from `wood:param="name:value;*"` operator a
 Parent component should define values for all parameter references, using wood:param="name:value;*" [operator](Operator#layout-parameters). Is parent component responsibility to match parameter names and number. Order is not relevant.
 
 ### Expression Evaluation
-Evaluation syntax is described above, here is a sample: `@eval(add @dimen/div-height 2px)`. It has two parts: evaluation at-mark and expression using LISP prefix notation. Source reader uses a meta builder to detect evaluations and extract expression that is passed to interpreter. 
-
-At this point is legal for expression to contain resource references - note `@dimen/div-height` from example; source reader uses references resolver to resolve them before passing expression to interpreter. Note that reference resolver is step 4 from recursive reference scanning described by resource reference section.
-
-Interpreter performs the actual expression evaluation and returns a not null and not empty value that is used by source reader to replace, on the fly, evaluation annotation from source file.
+Evaluation syntax has two parts: evaluation at-mark and expression using LISP prefix notation, e.g. `@eval(add @dimen/div-height 2px)`. Component source reader uses a meta builder to detect evaluations and extract expression that is passed to interpreter. 
 
 ```BNF
+evaluation = AT expression
 expression = OPEN opcode ?arguments CLOSE
 opcode     = ADD | SUB | MUL
 arguments  = SP argument *(SP argument) 
@@ -167,6 +164,7 @@ argument   = literal | expression
 literal    = 1*VCHAR
  
 ; terminal symbols definition
+AT    = "@"    ; at-meta annotation mark
 OPEN  = "("    ; mark for expression open
 CLOSE = ")"    ; mark for expression close
 ADD   = "add"  ; generic sum for numeric values and string concatenation
@@ -176,3 +174,31 @@ MUL   = "mul"  ; multiply numeric values
 ; numeric values can include measurement units
 ; SP and VCHAR are described by RFC5234, Appendix B.1
 ```
+
+It is legal for expression to contain variable references - note `@dimen/div-height` from example; component source reader uses references resolver to resolve them before passing expression to interpreter. Note that reference resolver is step 4 from recursive reference scanning described by resource reference section.
+
+Interpreter performs the actual expression evaluation and returns a not null and not empty value that is used by source reader to replace, on the fly, evaluation annotation from source file.
+
+Expression evaluation logic supports numeric values with measurement unit. If present in expression, measurement unit is preserved in computed value. Be aware that is not legal to mix up measurement units.
+
+Supported operations:
+
+| Opcode | Operation | Description |
+|--------|-----------|-------------|
+| add    | Addition  | Generic sum for numeric values, numeric with measurement units and string concatenation. |
+| sub    | Subtraction | Subtract one or more values, with optional measurement units from a given value. |
+| mul    | Multiplication | Multiply two or many numeric values, with optional measurement units. |
+
+Here are couple expressions sample and expected result. Notice it is illegal to use mixed measurement units.
+
+| Expression     | Result  |
+|----------------|---------|
+| (mul 2px 20px) | 40px    |
+| (mul 2 4 20px) | 160px   |
+| (mul 2 20)     | 40      |
+| (mul 2em 20px) | illegal |
+
+Examples are on multiplication. For other operations things go pretty much the same.
+
+---
+Last updated 9/15/2022.

@@ -13,17 +13,90 @@ All component files are stored in a single directory; by convention directory na
 | \*.xml  | [Variables](#variables) | variables declared with variable reference, e.g. `@string/name` |
 | \*.\*    | [Resources](#resources) | resource files declared with resource references, e.g. @image/icon |
 
-First four file types, those with component name as base name are collectively known as component's core files. Core files plus variables definition files are component's source files. All source files may contain [references](Reference) to variables but only core files may also contain references to resource files.
+First four file types, those with component name as base name are collectively known as component's core files. Core files plus variables definition files are component's source files. 
+
+All source files may contain [at-meta annotations](At-Meta-Annotation):
+
+| At-Meta Annotation Type | Scope |
+|-------------------------|-------|
+| references to variables defined into variables definition files | all source files |
+| references to resource files | component core files |
+| references to layout parameters | component layout files |
+| evaluation expression | all source files |
 
 When processing project file for components, WOOD uses next rules:
 - core files are loaded by file name with __exact__ extension form above table,
 - variables definition files are XML files that have root element tag recognized as a [variable](#variables),
-- all references from source files are resolved on the fly while reading file content - there is a special source file reader for that.
+- all at-meta annotations from source files are resolved on the fly, while reading file content - there is a special source file reader for that.
 
 ## HTML Layout
+HTML layout is a core component file, the only one mandatory. Layout merely describes dimension and position of graphical elements whereas visual aspects are defined using CSS styles. Component layout uses pure HTML code. 
+
+Note that layout HTML is working closely with CSS layout related styles; HTML code just declares the types of the graphical elements and the overall structure whereas the actual dimensions and positions are declared on CSS file using [layout related styles](#layout-styles).
+
+### Layout Relations
+Component relations are implemented into layout files. In fact, when we discuss about component relations we are in fact speaking about layout relations.
+
+| Relation | Description |
+|----------|-------------|
+| [Component Inclusion](Component-Inclusion) | The process of inserting a child component into a parent. It can be a recursive process allowing creation of trees of arbitrary complexity. |
+| [Template](Template) | A template component has editable elements acting as placeholders; content components provide layout for template editables. For example, a template for site pages may have navigation bar and footer, that are inherited by all pages, and editable content sections provided by each page. |
+| [Template Fragment](Template-Fragment) | Simplified template invocation syntax for templates with a single editable element. |
+| [Inline Template](Inline-Template) | A template used inside a component with content declared inline. It is a simplified syntax replacing an aggregation and an inheritance. |
+
+### Layout Operators
+All WOOD [operators](Operator) are used on layout files. Operators are declared using well known HTML attributes syntax; there is no programing language mixed in. There are three syntax variants, formally known as operator naming strategy, defined per [project](Project#Naming-Strategy):
+
+- Attribute Name: simple attribute name. Because it does not use prefix it is prone to name collision but is simple to use.
+```html
+<article>
+	<section compo="compo/section" param="title:Section Title"></section>
+</article>
+```
+
+- Custom Attribute Name: uses HTML custom attribute name, that is, prefixed with `data-`. This naming convention is a trade-off between simplicity to use and avoiding name collisions.
+```html
+<article>
+	<section data-compo="compo/section" data-param="title:Section Title"></section>
+</article>
+```
+
+- XML Namespace: this is default naming strategy and offer a clear separation for WOOD operator name space. Anyway, add complexity because name space should be declared with WOOD URI: `xmlns:wood="js-lib.com/wood"`.
+```html
+<article xmlns:wood="js-lib.com/wood">
+	<section wood:compo="compo/section" wood:param="title:Section Title"></section>
+</article>
+```
+
+### Layout Parameters
+HTML layout supports [layout parameters](Layout-Parameters) that allows in place component customization. For that it defines named value placeholders using parameter references - `@param/name`.
+
+Parameter reference is text replaced by build tool and can be defined anywhere XML allows a text to appear.
+
+```html
+<!-- child component -->
+<div>
+	<!-- parameter reference -->
+	<h3>@param/title</h3>
+	...
+</div>
+```
+
+Parent component should define values for all parameter references, using `wood:param="name:value;*"` [operator](Operator#layout-parameters).
+```html
+<!-- parent component -->
+<body xmlns:wood="js-lib.com/wood">
+	...
+	<!-- child component reference with parameter -->
+	<div wood:compo="compo/dialog" wood:param="title:Dialog Title"></section>
+	...
+</body>
+```
 
 ## CSS Style
 Component style regarding user interface layout, that is, dimensions and positions for graphical elements. It is forbidden to include visual (aspect) CSS styles into component style file. These rules should be managed by theme styles, global per application.
+
+### Layout Styles
 
 ## JavaScript
 
