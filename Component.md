@@ -130,6 +130,30 @@ body {
 }
 ```
 
+### CSS Variables
+
+- theme/var.css
+```css
+/** dimensions */
+:root {
+	--bar-height: 3rem;
+	--header-height: var(--bar-height);
+	...
+}
+
+/** font sizes */
+:root {
+	--font-size: 15px;
+	...
+}
+
+/** colors */
+:root {
+	--danger-color: #d94d48;
+	...
+}
+```
+
 ## JavaScript
 
 ## Descriptor
