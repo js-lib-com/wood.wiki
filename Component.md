@@ -30,7 +30,9 @@ When processing project file for components, WOOD uses next rules:
 - all at-meta annotations from source files are resolved on the fly, while reading file content - there is a special source file reader for that.
 
 ## HTML Layout
-HTML layout is a core component file, the only one mandatory. Layout merely describes dimension and position of graphical elements whereas visual aspects are defined using CSS styles. Component layout uses pure HTML code. Note that layout HTML is working closely with CSS layout related styles; HTML code just declare the types graphical elements and the overall structure whereas the actual dimensions and positions are declared on CSS file using layout related [styles](#layout-styles).
+HTML layout is a core component file, the only one mandatory. Layout merely describes dimension and position of graphical elements whereas visual aspects are defined using CSS styles. Component layout uses pure HTML code. 
+
+Note that layout HTML is working closely with CSS layout related styles; HTML code just declare the types graphical elements and the overall structure whereas the actual dimensions and positions are declared on CSS file using layout related [styles](#layout-styles).
 
 ### Layout Relations
 Component relations are implemented into layout files. In fact, when we discuss about component relations we are in fact speaking about layout relations.
