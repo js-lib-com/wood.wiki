@@ -172,7 +172,7 @@ WOOD uses plain ECMA Script to define component behavior and for dynamic manipul
 Component behavior is mainly implemented using event handlers registered to browser scripting engine whereas layout manipulation is achieved via the CSS classes. Whenever reasonable, developer is advised to avoid direct assignment of the CSS styles and to refrain from direct DOM manipulation.
 
 ### Supported At-Meta
-JavaScript files are component source files and supports all at-meta annotations less layout parameter reference.
+JavaScript files are component source files and supports all [at-meta annotations](At-Meta-Annotation) less layout parameter reference.
 
 ## Descriptor
 Component descriptor is a XML file storing component properties. Descriptor root element has a tag consistent with component type: `page`, `template` and `compo`. 
