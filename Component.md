@@ -1,4 +1,4 @@
-WOOD component, for short component, is a reusable core unit similar to object from OOP. Component has visual appearance and properties, and behavior described in separated files: mandatory layout (.HTM) file and optional style (.CSS), script (.JS), descriptor (.XML) and resources (files - mostly media, and variables definition) files.
+WOOD component, for short component, is a reusable core unit similar to object from OOP. Component has visual appearance and properties, and behavior described in separated files: mandatory layout (.HTM) file and optional layout style (.CSS), script (.JS), descriptor (.XML) and resources (files - mostly media, and variables definition) files.
 
 ![](images/component-structure.svg)
 
@@ -7,7 +7,7 @@ All component files are stored in a single directory; by convention directory na
 | File Pattern | Type | Description |
 |--------------|------|-------------|
 | ${compo-name}.htm | [HTML Layout](#html-layout) | graphical elements description |
-| ${compo-name}.css | [CSS Style](#css-style) | component styles regarding layout |
+| ${compo-name}.css | [Layout Style](#css-style) | CSS styles regarding component layout |
 | ${compo-name}.js  | [JavaScript](#javascript) | behavior and dynamic layout manipulations |
 | ${compo-name}.xml | [Descriptor](#descriptor) | component descriptor |
 | \*.xml  | [Variables](#variables) | variables declared with variable reference, e.g. `@string/name` |
@@ -32,7 +32,7 @@ When processing project file for components, WOOD uses next rules:
 ## HTML Layout
 HTML layout is a core component file, the only one mandatory. Layout merely describes dimension and position of graphical elements whereas visual aspects are defined using CSS styles. Component layout uses pure HTML code. 
 
-Note that layout HTML is working closely with CSS layout related styles; HTML code just declares the types of the graphical elements and the overall structure whereas the actual dimensions and positions are declared on CSS file using [layout related styles](#layout-styles).
+Note that layout HTML is working closely with CSS layout related styles; HTML code just declares the types of the graphical elements and the overall structure whereas the actual dimensions and positions are declared on CSS file using [layout related style](#layout-style).
 
 ### Layout Relations
 Component relations are implemented into layout files. In fact, when we discuss about component relations we are in fact speaking about layout relations.
@@ -93,10 +93,10 @@ Parent component should define values for all parameter references, using `wood:
 </body>
 ```
 
-## CSS Style
-Component style regarding user interface layout, that is, dimensions and positions for graphical elements. It is forbidden to include visual (aspect) CSS styles into component style file. These rules should be managed by theme styles, global per application.
+## Layout Style
+[Component layout](#html-layout) file defines overall structure but the actual dimensions and positions of constituent graphical elements is described into separator CSS file.
 
-### Layout Styles
+For pure separation of concerns and avoiding styles conflict, WOOD does not allow to include visual (aspect) CSS styles into component style file. These rules should be managed by theme styles, global per application.
 
 ## JavaScript
 
