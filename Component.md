@@ -45,21 +45,21 @@ Component relations are implemented into layout files. In fact, when we discuss 
 ### Layout Operators
 All WOOD [operators](Operator) are used on layout files. Operators are declared using well known HTML attributes syntax; there is no programing language mixed in. There are three syntax variants, formally known as operator naming strategy, defined per [project](Project#Naming-Strategy):
 
-- Attribute Name
+- Attribute Name: simple attribute name. Because it does not use prefix it is prone to name collision but is simple to use.
 ```html
 <article>
 	<section compo="compo/section" param="title:Section Title"></section>
 </article>
 ```
 
-- Custom Attribute Name
+- Custom Attribute Name: uses HTML custom attribute name, that is, prefixed with data-. This naming convention is a trade-off between simplicity to use and avoiding name collisions.
 ```html
 <article>
 	<section data-compo="compo/section" data-param="title:Section Title"></section>
 </article>
 ```
 
-- XML Namespace
+- XML Namespace: this is default naming strategy and offer a clear separation for WOOD operator name space. Anyway, add complexity because name space should be declared with WOOD URI: xmlns:wood="js-lib.com/wood".
 ```html
 <article xmlns:wood="js-lib.com/wood">
 	<section wood:compo="compo/section" wood:param="title:Section Title"></section>
