@@ -125,9 +125,9 @@ body {
 }
 
 @media screen and (max-width:1200px) {
-	body {
-		width: 600px;
-	}
+body {
+	width: 600px;
+}
 }
 ```
 
@@ -167,6 +167,7 @@ CSS variables can be referred only from CSS style files, with standard syntax `v
 ```
 
 ## JavaScript
+WOOD uses plain ECMA Script to define component behavior and for dynamic layout manipulation. There is no restriction on version as long it is supported by target browsers.
 
 ## Descriptor
 Component descriptor is a XML file storing component properties. Descriptor root element has a tag consistent with component type: `page`, `template` and `compo`. 
@@ -179,7 +180,7 @@ Component descriptor is a XML file storing component properties. Descriptor root
 | text   | Same as string but allows for HTML format. Text variable value is a HTML fragment that is imported in place of variable reference. For this reason it is valid only in places where child elements are legal. |
 | color  | A reusable color, mainly for styles. Color format is that defined by CSS standard. |
 | dimen  | A style dimension or position. It is a numeric value and units with format defined by CSS standard. |
-| link   | Links references to local or third part resources, mainly for <code>href</code> attribute. |
+| link   | Links references to local or third part resources, mainly for `href` attribute. |
 | tip    | Tool-tip value. |
 
 TODO: variables definition files
@@ -191,7 +192,7 @@ TODO: variables definition files
 | image | Image file stored on server and linked via URLs from source files, be it layout, style or script. |
 | audio | The same as image but with audio content. |
 | video | The same as image but with video content. |
-| font  | Font family file loaded from server and declared by <code>@font-face</code> style rule. |
+| font  | Font family file loaded from server and declared by `@font-face` style rule. |
 | file  | Generic file, for example license text file. |
 
 ## Widget
