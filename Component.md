@@ -167,7 +167,9 @@ CSS variables can be referred only from CSS style files, with standard syntax `v
 ```
 
 ## JavaScript
-WOOD uses plain ECMA Script to define component behavior and for dynamic layout manipulation. There is no restriction on version as long it is supported by target browsers.
+WOOD uses plain ECMA Script to define component behavior and for dynamic manipulation of the component layout. There is no restriction on version as long it is supported by target browsers.
+
+Component behavior is mainly implemented using event handlers registered to browser scripting engine whereas layout manipulation is achieved via CSS classes. It is recommended to refrain from direct DOM manipulation.
 
 ## Descriptor
 Component descriptor is a XML file storing component properties. Descriptor root element has a tag consistent with component type: `page`, `template` and `compo`. 
