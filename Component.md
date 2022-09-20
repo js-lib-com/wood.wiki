@@ -131,6 +131,7 @@ body {
 ```
 
 ### CSS Variables
+CSS variables, also knows as [custom properties](https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_custom_properties), are supported by WOOD components. Usually are declared on _var.css_ file from [project theme](Project#theme-styles) directory on `:root` pseudo-class. Its probably a good idea to keep variables grouped by types.
 
 - theme/var.css
 ```css
@@ -152,6 +153,8 @@ body {
 	...
 }
 ```
+
+CSS variables usage syntax is `var(--variable) and is text replaced by browser.
 
 - template/page/page.css
 ```css
