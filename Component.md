@@ -98,24 +98,42 @@ Parent component should define values for all parameter references, using `wood:
 
 For pure separation of concerns and avoiding styles conflict, WOOD does not allow to include visual (aspect) CSS styles into component style file. These rules should be managed by theme styles, global per application.
 
-- page.css
+### Responsive Design
+
+- template/page/page.css
 ```css
 body {
 	width: 1000px;
 }
 ```
 
-- page_y.csss 
+- template/page/page_w1200.csss 
 ```css
+body {
+	width: 600px;
+}
+```
+
+- template/page/page_w800.csss 
+```css 
+body {
+	width: 400px;
+}
+```
+
+Result CSS file:
+
+```css
+body {
+	width: 1000px;
+}
+
 @media screen and (max-width:1200px) {
 	body {
 		width: 600px;
 	}
 }
-```
 
-- page_x.css
-```css 
 @media screen and (max-width:800px) {
 	body {
 		width: 400px;
