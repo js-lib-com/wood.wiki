@@ -99,8 +99,9 @@ Parent component should define values for all parameter references, using `wood:
 For pure separation of concerns and avoiding styles conflict, WOOD does not allow to include visual (aspect) CSS styles into component style file. These rules should be managed by theme styles, global per application.
 
 ### Responsive Design
+WOOD style files supports [variants](File-Variants) for media queries used to adapt component layout to the screen sizes, technique known as [responsive design](https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Responsive_Design).
 
-[details](Responsive-Design)
+A style file can have variant, for example, `template/page/page_w1200.csss`. When processed, content from that file is appended to base `template/page/page.css` in a media query block. Both file variant and media query expression are defined on [project descriptor](Project#media-queries).
 
 - template/page/page.css
 ```css
@@ -129,6 +130,8 @@ body {
 	}
 }
 ```
+
+For details see [Responsive Design](Responsive-Design).
 
 ### CSS Variables
 CSS variables, also knows as [custom properties](https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_custom_properties), are supported by component layout styles. Usually variables are declared on _var.css_ file from [project theme](Project#theme-styles) directory on `:root` pseudo-class. Its probably a good idea to keep variables grouped by types.
