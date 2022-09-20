@@ -181,6 +181,8 @@ this.audioPlayer.src = "@audio/beep";
 document.title = "@string/app-name";
 ```
 
+Although it does not make too much sense at-meta expression evaluation is supported too.
+
 ### Processing
 Core JavaScript file is included automatically into generated page header. Component supports supplementary JavaScript files but they should be declared on component [descriptor](#descriptor) using syntax `<script src="compo/path/script.js" />`.
 
