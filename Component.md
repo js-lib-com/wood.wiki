@@ -137,7 +137,6 @@ body {
 /** dimensions */
 :root {
 	--bar-height: 3rem;
-	--header-height: var(--bar-height);
 	...
 }
 
@@ -151,6 +150,13 @@ body {
 :root {
 	--danger-color: #d94d48;
 	...
+}
+```
+
+- template/page/page.css
+```css
+.top-menu {
+	height: var(--bar-height);
 }
 ```
 
