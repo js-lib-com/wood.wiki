@@ -116,7 +116,7 @@ body {
 }
 ```
 
-Result CSS file:
+Resulting style file will merge both base and variant style files with media query prefix for styles from variant. The exact expression used for media query is defined into [project media queries](Project#media-queries) section, in example `max-width:1200px`, and always uses `screen` media type.
 
 ```css
 body {
