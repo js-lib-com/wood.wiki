@@ -1,0 +1,42 @@
+Component descriptor is a XML file storing component properties. Descriptor root element has a tag consistent with component type: `page`, `template` and `compo`. If descriptor is missing component type is assumed `compo`.
+
+Descriptor is mandatory only for page components. It should be present even if it is empty; build tool uses it to recognize a component as page.
+```xml
+<page></page>
+```
+
+| Tag | Property | Description |
+|-----|----------|-------------|
+| title | Page Title | Title injected into generated page header. |
+| description | Page Description | Description injected into page meta. |
+| metas | Page Meta | |
+| links | Resource Link | |
+| scripts | Include Script |
+| group | Resources Group | resources group on which this component belongs |
+
+## Meta Descriptors
+
+```xml
+<metas>
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0"></meta>
+</metas>
+```
+
+## Link Descriptors
+
+```xml
+<links>
+	<link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css"></link>
+</links>
+```
+
+## Script Descriptors
+
+```xml
+<scripts>
+	<script append-to-head="true" src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.min.js"></script>
+</scripts>
+```
+
+## Resources Group
+Components can be declared on named resources groups. Build tool uses this group name as context path. For example, login page can be declared on `WEB-INF` group so that it becomes private.
