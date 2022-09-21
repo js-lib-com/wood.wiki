@@ -19,12 +19,12 @@ Here is a summary of currently implemented child elements.
 
 | Tag | Property | Description |
 |-----|----------|-------------|
-| title | Page Title | Title injected into generated page header. |
-| description | Page Description | Description injected into page meta. |
-| metas | Page Meta | |
-| links | Resource Link | |
-| scripts | Include Script |
-| group | Resources Group | resources group on which this component belongs |
+| title | Page Title | Title injected into generated page header, <title> element. |
+| description | Page Description | Description injected into page meta description. |
+| metas | Page Meta | Meta elements copied into page header. |
+| links | Resource Link | Link elements copied into page header, mostly style files references. |
+| scripts | Include Script |  |
+| group | Resources Group | Resources group to which this component belongs. |
 
 ## 
 ## Meta Descriptors
@@ -52,4 +52,6 @@ Here is a summary of currently implemented child elements.
 ```
 
 ## Resources Group
+Resources groups allow to split a large site into sub-domains, e.g. security domains.
+
 Components can be declared on named resources groups. Build tool uses this group name as context path. For example, login page can be declared on `WEB-INF` group so that it becomes private.
