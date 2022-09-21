@@ -51,6 +51,20 @@ Here is a summary of currently implemented child elements.
 </scripts>
 ```
 
+Script attributes:
+| Attribute | Description |
+|-----------|-------------|
+| type | Script type, always `text/javascript`. |
+| async | Load script asynchronously and execute as soon as download is complete. |
+| defer | Load script asynchronously and execute at page completely parsed. |
+| nomodule | Script is not executed on browsers with module support. |
+| nonce |  |
+| referrerpolicy | Referrer information to send when fetching a script. |
+| crossorigin | Sets the mode of the request to an HTTP CORS request. |
+| integrity | Allows a browser to check the fetched script to ensure that the code is never loaded if the source has been manipulated. |
+
+Beside standard W3C attributes script descriptor supports `embedded` boolean attribute: if true, script content is loaded in place into generated page.
+
 ## Resources Group
 Resources groups allow to split a large site into sub-domains, e.g. security domains.
 
