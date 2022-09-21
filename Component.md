@@ -300,5 +300,5 @@ Using subcomponents allows to 'hide private components' but there is no formal c
 
 Note that subcomponents, be it component directories or widget files, are not strictly part of component; when searching for component files subcomponents are ignored.
 
-## Resource Group
+## Resources Group
 Components can be declared on named resources groups. Build tool uses this group name as context path. For example, login page can be declared on `WEB-INF` group so that it becomes private.
