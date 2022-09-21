@@ -5,14 +5,24 @@ Descriptor is mandatory only for page components. It should be present even if i
 <page></page>
 ```
 
+Component descriptor contains property elements, for example page title `<title>@string/app-name</title>`, and page header elements that are copied into generated page.
+
+```xml
+<compo>
+	<title>@string/app-name</title>
+	...
+	<script src="lib/format.js" />
+</compo>
+```
+
 | Tag | Property | Description |
 |-----|----------|-------------|
+| group | Resources Group | resources group on which this component belongs |
 | title | Page Title | Title injected into generated page header. |
 | description | Page Description | Description injected into page meta. |
 | metas | Page Meta | |
 | links | Resource Link | |
 | scripts | Include Script |
-| group | Resources Group | resources group on which this component belongs |
 
 ## Meta Descriptors
 
