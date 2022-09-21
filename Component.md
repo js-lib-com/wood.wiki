@@ -1,4 +1,4 @@
-WOOD component, for short component, is a reusable core unit similar to object from OOP. Component has visual appearance and properties, and behavior described in separated files: mandatory layout (.HTM) file and optional layout style (.CSS), script (.JS), descriptor (.XML) and resources (files - mostly media, and variables definition) files.
+WOOD component, for short component, is a reusable core unit similar to object from OOP. Component has visual appearance and properties, and behavior described in separated files: mandatory layout (.HTM) file and optional layout style (.CSS), script (.JS), descriptor (.XML) and resources (files - mostly media, and variables definition) files. Anyway, for page components descriptor is mandatory, even if empty; it is used by build tool to recognize a component as page.
 
 ![](images/component-structure.svg)
 
@@ -171,7 +171,6 @@ WOOD uses plain ECMA Script to define component behavior and for dynamic manipul
 
 Component behavior is mainly implemented using event handlers registered to browser scripting engine whereas layout manipulation is achieved via the CSS classes. Whenever reasonable, developer is advised to avoid direct assignment of the CSS styles and to refrain from direct DOM manipulation.
 
-### Supported At-Meta
 JavaScript files are component source files and supports all [at-meta annotations](At-Meta-Annotation) less layout parameter reference.
 
 ```javascript
@@ -183,11 +182,48 @@ document.title = "@string/app-name";
 
 Although it does not make too much sense at-meta expression evaluation is supported too.
 
-### Processing
-Core JavaScript file is included automatically into generated page header. Component supports supplementary JavaScript files but they should be declared on component [descriptor](#descriptor) using syntax `<script src="compo/path/script.js" />`.
+Core JavaScript file is included automatically into generated page header. Component supports supplementary JavaScript files but they should be declared on component [descriptor](#descriptor) using syntax `<script src="compo/path/script.js" />`. For third party JavaScript files replace _src_ value with full URL.
 
 ## Descriptor
-Component descriptor is a XML file storing component properties. Descriptor root element has a tag consistent with component type: `page`, `template` and `compo`. 
+Component descriptor is a XML file storing component properties. Descriptor root element has a tag consistent with component type: `page`, `template` and `compo`. If descriptor is missing component type is assumed `compo`.
+
+Descriptor is mandatory only for page components. It should be present even if it is empty; build tool uses it to recognize a component as page.
+```xml
+<page></page>
+```
+
+| Tag | Property | Description |
+|-----|----------|-------------|
+| title | Page Title | Title injected into generated page header. |
+| description | Page Description | Description injected into page meta. |
+| metas | Page Meta | |
+| links | Resource Link | |
+| scripts | Include Script |
+| group | Resources Group | resources group on which this component belongs |
+
+### Meta Descriptors
+
+```xml
+<metas>
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0"></meta>
+</metas>
+```
+
+### Link Descriptors
+
+```xml
+<links>
+	<link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css"></link>
+</links>
+```
+
+### Script Descriptors
+
+```xml
+<scripts>
+	<script append-to-head="true" src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.min.js"></script>
+</scripts>
+```
 
 ## Variables
 
