@@ -1,11 +1,11 @@
-Component descriptor is a XML file storing component properties. Descriptor root element has a tag consistent with component type: `page`, `template` and `compo`. If descriptor is missing component type is assumed `compo`.
+Component descriptor is a XML file storing component properties, mainly copied by build tool to generated page. Descriptor root element has a tag consistent with component type: `page`, `template` and `compo`. If descriptor is missing component type is assumed `compo`.
 
-Descriptor is mandatory only for page components. It should be present even if it is empty; build tool uses it to recognize a component as page.
+Descriptor is mandatory only for page components. It should be present even if it is empty; build tool uses it to recognize a component as page. If developer forget to create component descriptor, that page is not created by build tool event it has `<body>` element.
 ```xml
 <page></page>
 ```
 
-Component descriptor contains property elements, for example page title `<title>@string/app-name</title>`, and page header elements that are copied into generated page. A property element has a tag and some text content. Page header elements is similar to HTML counterpart.
+Component descriptor contains property elements, every property having a specific tag. There are value elements, for example page title `<title>@string/app-name</title>`, and page header elements that are copied into generated page. A value element has a tag and some text content. Page header elements is similar to HTML counterpart.
 
 ```xml
 <compo>
@@ -27,7 +27,7 @@ Optionally, for improved readability, page header elements can be declared insid
 </compo>
 ```
 
-Here is a summary of currently implemented child elements.
+Here is a summary of currently implemented properties elements, by tag.
 
 | Tag | Property | Description |
 |-----|----------|-------------|
