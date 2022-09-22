@@ -18,7 +18,7 @@ Value elements have a tag and some text content. Page header elements are simila
 </compo>
 ```
 
-Optionally, for improved readability, page header elements can be declared inside a parent element, for example `header` or anything else. Anyway, they can be declared in descriptor root as well since build searches for header element tags: `meta`, `link` and `script`, on all component descriptor descendants.
+Optionally, for improved readability, page header elements can be declared inside a parent element, for example `header` or anything else. Anyway, they can be declared in descriptor root as well since build searches for header element tags on all component descriptor descendants.
 
 ```xml
 <compo>
