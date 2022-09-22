@@ -35,19 +35,10 @@ Here is a summary of currently implemented properties, by tag.
 |-----|----------|-------------|
 | title | Page Title | Title injected into generated page header, <title> element. |
 | description | Page Description | Description injected into page meta description. |
-| meta | Page Meta | Meta elements copied into page header. |
+| group | Resources Group | Resources group to which this component belongs. |
 | link | Resource Link | References to resources, mostly style files. |
 | script | Include Script | Reference to JavaScript files or embedded script. |
-| group | Resources Group | Resources group to which this component belongs. |
-
-## 
-## Meta Descriptors
-
-```xml
-<metas>
-	<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0"></meta>
-</metas>
-```
+| meta | Page Meta | Meta elements copied into page header. |
 
 ## Link Descriptors
 
@@ -97,6 +88,14 @@ Beside standard W3C attributes script descriptor supports `embedded` boolean att
 };</SCRIPT>
 	</HEAD>
 	...
+```
+
+## Meta Descriptors
+
+```xml
+<metas>
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0"></meta>
+</metas>
 ```
 
 ## Resources Group
