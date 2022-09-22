@@ -5,6 +5,7 @@ Descriptor is mandatory only for page components. It should be present even if i
 <page></page>
 ```
 
+
 Component descriptor contains property elements, every property having a specific tag. There are value elements, for example page title `<title>@string/app-name</title>`, and page header elements that are embedded into generated pages. Value elements have a tag and some text content. Page header elements are similar to HTML counterpart.
 
 ```xml
