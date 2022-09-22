@@ -58,7 +58,7 @@ Script attributes:
 | async | Load script asynchronously and execute as soon as download is complete. |
 | defer | Load script asynchronously and execute at page completely parsed. |
 | nomodule | Script is not executed on browsers with module support. |
-| nonce |  |
+| nonce | Unique (one time) value used for [Content Security Policy](https://developer.mozilla.org/en-US/docs/Web/HTTP/CSP). |
 | referrerpolicy | Referrer information to send when fetching a script. |
 | crossorigin | Sets the mode of the request to an HTTP CORS request. |
 | integrity | Allows a browser to check the fetched script to ensure that the code is never loaded if the source has been manipulated. |
