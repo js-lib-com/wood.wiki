@@ -33,9 +33,9 @@ Here is a summary of currently implemented child elements.
 |-----|----------|-------------|
 | title | Page Title | Title injected into generated page header, <title> element. |
 | description | Page Description | Description injected into page meta description. |
-| metas | Page Meta | Meta elements copied into page header. |
-| links | Resource Link | Link elements copied into page header, mostly style files references. |
-| scripts | Include Script |  |
+| meta | Page Meta | Meta elements copied into page header. |
+| link | Resource Link | Link elements copied into page header, mostly style files references. |
+| script | Include Script |  |
 | group | Resources Group | Resources group to which this component belongs. |
 
 ## 
