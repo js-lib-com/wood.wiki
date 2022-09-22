@@ -44,7 +44,7 @@ Here is a summary of currently implemented child elements.
 ```
 
 ## Script Descriptors
-Declare supplementary scripts needed by component. Build tool copy script descriptor elements into generated page header. Build tool takes care to avoid self closing element so that script descriptor element can use both syntaxes: `<script ...></script>` and `<script ... \>`.
+Declare supplementary scripts needed by component. Build tool copy script descriptor elements into generated page header. Build tool takes care to avoid self closing element so that script descriptor element can use shorter syntaxes `<script ... \>`.
 
 ```xml
 <compo>
