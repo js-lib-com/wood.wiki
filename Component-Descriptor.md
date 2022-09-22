@@ -65,6 +65,20 @@ Script attributes:
 
 Beside standard W3C attributes script descriptor supports `embedded` boolean attribute: if true, script content is loaded in place into generated page.
 
+```xml
+	<script src="lib/format.js" embedded="true" />
+```
+
+```html
+<HTML lang="en">
+	<HEAD>
+		<SCRIPT type="text/javascript">FormatFactory = {
+...
+};</SCRIPT>
+	</HEAD>
+	...
+```
+
 ## Resources Group
 Resources groups allow to split a large site into sub-domains, e.g. security domains.
 
