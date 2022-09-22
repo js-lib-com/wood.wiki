@@ -29,15 +29,15 @@ Optionally, for improved readability, page header elements can be declared insid
 </compo>
 ```
 
-Here is a summary of currently implemented properties elements, by tag.
+Here is a summary of currently implemented properties, by tag.
 
 | Tag | Property | Description |
 |-----|----------|-------------|
 | title | Page Title | Title injected into generated page header, <title> element. |
 | description | Page Description | Description injected into page meta description. |
 | meta | Page Meta | Meta elements copied into page header. |
-| link | Resource Link | Link elements copied into page header, mostly style files references. |
-| script | Include Script |  |
+| link | Resource Link | References to resources, mostly style files. |
+| script | Include Script | Reference to JavaScript files or embedded script. |
 | group | Resources Group | Resources group to which this component belongs. |
 
 ## 
