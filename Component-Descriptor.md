@@ -11,7 +11,19 @@ Component descriptor contains property elements, for example page title `<title>
 <compo>
 	<title>@string/app-name</title>
 	...
+	<link rel="stylesheet" href="lib/format.css"></link>
 	<script src="lib/format.js"></script>
+</compo>
+```
+
+Optionally, for improved readability, page header elements can be declared inside a parent element, for example `header` or anything else. Anyway, they can be declared in descriptor root as well since build searches for header element tags: `meta`, `link` and `script`, on all component descriptor descendants.
+
+```xml
+<compo>
+	<header>
+		<link rel="stylesheet" href="lib/format.css"></link>
+		<script src="lib/format.js"></script>
+	</header>
 </compo>
 ```
 
