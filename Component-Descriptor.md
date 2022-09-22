@@ -44,17 +44,23 @@ Here is a summary of currently implemented child elements.
 ```
 
 ## Script Descriptors
+Declare supplementary scripts needed by component. Build tool copy script descriptor elements into generated page header.
 
 ```xml
-<scripts>
-	<script append-to-head="true" src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.min.js"></script>
-</scripts>
+<compo>
+	<scripts>
+		<script src="lib/format.js" defer="true"></script>
+	</scripts>
+</compo>
 ```
 
-Script attributes:
+Optionally, script descriptor element can be declared inside a parent for improved readability; anyway, it can be declared in descriptor root as well since build searches for tag `script` on all descendants.
+
+Known W3C Script attributes:
+
 | Attribute | Description |
 |-----------|-------------|
-| type | Script type, always `text/javascript`. |
+| type | Script type, always `text/javascript`. If missing, build tool injects this attribute. |
 | async | Load script asynchronously and execute as soon as download is complete. |
 | defer | Load script asynchronously and execute at page completely parsed. |
 | nomodule | Script is not executed on browsers with module support. |
