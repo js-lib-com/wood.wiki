@@ -18,7 +18,7 @@ Value elements have a tag and some text content. Page header elements are simila
 </compo>
 ```
 
-Optionally, for improved readability, page header elements can be declared inside a parent element, for example `header` or anything else. Anyway, they can be declared in descriptor root as well since build searches for header element tags on all component descriptor descendants.
+Optionally, for improved readability, page header elements can be declared inside a parent element, for example `header` or anything else. Anyway, they can be declared in descriptor root as well since build tool searches for header element tags on all component descriptor descendants.
 
 ```xml
 <compo>
@@ -28,6 +28,8 @@ Optionally, for improved readability, page header elements can be declared insid
 	</header>
 </compo>
 ```
+
+Also build tool takes care to avoid self closing element syntax when required by W3C HTML specs. For example, on component descriptor developer can use self closing syntax `<script ... \>` but on generated page will be inserted as `<script ...></script>` - as mandated by HTML specs.
 
 Here is a summary of currently implemented properties, by tag.
 
