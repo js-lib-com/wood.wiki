@@ -107,8 +107,6 @@ On classic site layout all HTML files are stored on the site directory root. In 
 
 Here is an example how to use resources group to hide private pages, like error page. This example is working on web applications deployed on JEE Servlet Container. Remember that on servlets, files from WEB-INF directory are not publicly visible.
 
-Error page components can be declared on named resources groups. Build tool uses this group name as context path. For example, error page can be declared on `WEB-INF` group so that it becomes private.
-
 Lets assume we decided to store private pages in a directory named _private_. There we have a page component for error page.
 
 - private/error/error.htm
