@@ -98,7 +98,7 @@ Here are supported reference types:
 | color  | A reusable color, mainly for styles. Color format is that defined by CSS standard. |
 | dimen  | A style dimension or position. It is a numeric value and units with format defined by CSS standard. |
 | link   | Links references to local or third part resources, mainly for `href` attribute. |
-| tip    | Tool-tip value. |
+| tip    | Tool-tip value, usually for elements supporting `title` attribute. |
 | image  | Image file stored on server and linked via URLs from source files, be it layout, style or script. |
 | audio  | The same as image but with audio content. |
 | video  | The same as image but with video content. |
