@@ -25,6 +25,15 @@ The name of the variables definition file is not constraint but usually is varia
 </string>
 ```
 
+Build tool will text replace variable reference from above component layout file with value from definition file. Resulting layout snippet:
+
+- site/index.htm
+```html
+<BODY>
+	<H1>Index Page</H1>
+</BODY>
+```
+
 ## Variable Types
 Currently supported types are listed below.
 
