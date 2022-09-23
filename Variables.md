@@ -37,11 +37,11 @@ Build tool will text replace variable reference `@string/title` from above compo
 ```
 
 ## Variable Types
-Currently supported types are listed below.
+A variable has a type that constrains the variable value pattern. Currently supported types are listed below.
 
-| Type | Description |
-|------|-------------|
-| string | Plain string values mainly for multi-languages support |
+| Type   | Description |
+|--------|-------------|
+| string | Plain string values mainly for multi-languages support. |
 | text   | Same as string but allows for HTML format. Text variable value is a HTML fragment that is imported in place of variable reference. For this reason it is valid only in places where child elements are legal. |
 | color  | A reusable color, mainly for styles. Color format is that defined by CSS standard. |
 | dimen  | A style dimension or position. It is a numeric value and units with format defined by CSS standard. |
@@ -49,6 +49,7 @@ Currently supported types are listed below.
 | tip    | Tool-tip value, usually for elements supporting `title` attribute. |
 
 ### String Variables
+These variables are plain string values.
 
 ### Text Variables
 
