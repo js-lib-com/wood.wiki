@@ -185,6 +185,15 @@ Although it does not make too much sense at-meta expression evaluation is suppor
 Core JavaScript file is included automatically into generated page header. Component supports supplementary JavaScript files but they should be declared on component [descriptor](#descriptor) using syntax `<script src="compo/path/script.js" />`. For third party JavaScript files replace _src_ value with full URL.
 
 ## Variables
+Component source files may contain variables references defined using [meta annotations](At-Meta-Annotation#resource-reference). For example, variable `@string/title` for a page heading, replaced by build tool with variable value declared into a (variables definition file)[#variable-definition-file]. 
+
+```html
+<body>
+	<h1>@string/title</h1>
+</body>
+```
+
+A variable reference has a _type_ and a _name_ - uniquely identifying the resource in its scope. Currently supported types are listed below.
 
 | Type | Description |
 |------|-------------|
@@ -193,9 +202,9 @@ Core JavaScript file is included automatically into generated page header. Compo
 | color  | A reusable color, mainly for styles. Color format is that defined by CSS standard. |
 | dimen  | A style dimension or position. It is a numeric value and units with format defined by CSS standard. |
 | link   | Links references to local or third part resources, mainly for `href` attribute. |
-| tip    | Tool-tip value. |
+| tip    | Tool-tip value, usually for elements supporting `title` attribute. |
 
-TODO: variables definition files
+### Variables Definition File
 
 ## Resource Files
 
