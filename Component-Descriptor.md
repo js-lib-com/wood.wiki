@@ -55,6 +55,7 @@ Declare supplementary scripts needed by component. Remember that component core 
 
 Script source can be local file, always relative to project root or third party script in which case script source is a full URL.
 
+- page/index/index.xml
 ```xml
 <compo>
 	<scripts>
@@ -66,13 +67,16 @@ Script source can be local file, always relative to project root or third party 
 
 Optionally, script descriptor element can be declared inside a parent for improved readability, for example _scripts_; anyway, it can be declared in descriptor root as well since build searches for `script` tag on all descendants.
 
+Note that script elements order maters. It will be preserved when included into generated page header. Anyway, all scripts declared on component descriptor are included __before__ component core script.
+
 Build tool copy script descriptor elements into generated page header. Also build tool takes care to avoid self closing element so that script descriptor element can use shorter syntaxes `<script ... \>`.
 
 ```html
 <HTML>
 	<HEAD>
-		<SCRIPT src="https://bootstrap.com/bootstrap.min.js" type="text/javascript" defer="true"></SCRIPT>
 		<SCRIPT src="../script/lib.format.js" type="text/javascript" defer="true"></SCRIPT>
+		<SCRIPT src="https://bootstrap.com/bootstrap.min.js" type="text/javascript" defer="true"></SCRIPT>
+		<SCRIPT src="../script/page.index.js" type="text/javascript" defer="true"></SCRIPT>
 	</HEAD>
 </HTML>
 ```
