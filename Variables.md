@@ -16,7 +16,7 @@ Component variable can overwrite a global variable. Value retrieving logic attem
 ## Definition File
 Variables referenced by component sources should be defined into a _variables definition file_. It is a XML file with [variable type](#variable-types) as root element tag; this implies that all variables from a file have the same type. 
 
-The name of the variables definition file is not constraint but usually is variables type or at least should suggest this type. Anyway, this file name supports [file variants](File-Variants) especially useful for [localization](#localization).
+The name of the variables definition file is not constrain but usually is variables type or at least should suggest this type. Anyway, this file name supports [file variants](File-Variants) especially useful for [localization](#localization).
 
 Here is a string variables definition file inside the component _page/index_. We have here a variable _title_ with value _Index Page_. This variable is referenced by above component layout file - _page/index/index.htm_.
 
