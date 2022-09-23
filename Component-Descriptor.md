@@ -99,7 +99,7 @@ Beside standard W3C attributes script descriptor supports `embedded` boolean att
 ```
 
 ## Resources Group
-Resources groups allow to split a large site into sub-domains, e.g. security domains.
+Resources groups allow to split HTML files for a large site into sub-domains, for example security domains. On classic site layout all HTML files are stored on the site directory root.
 
 ![](images/site-layout.svg)
 
