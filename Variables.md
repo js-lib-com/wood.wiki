@@ -1,4 +1,4 @@
-Variables hold name/value pairs that can be referenced from component source files. In addition to having a name, variable belongs to a type; so to fully refer a variable one need to know both type and name. Variables references are defined using [meta annotations](At-Meta-Annotation#resource-reference) syntax.
+Variables hold name/value pairs that can be referenced from component source files. In addition to having a name, variable belongs to a [type](variable-types); so to fully refer a variable one need to know both type and name. Variables references are defined using [meta annotations](At-Meta-Annotation#resource-reference) syntax.
 
 For example, variable `@string/title` for a page heading, text replaced by build tool with variable value declared into a [variables definition file](#definition-file).
 
