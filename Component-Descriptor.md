@@ -77,7 +77,7 @@ Here are couple link attributes. For complete description see [link reference](h
 | Attribute      | Description |
 |----------------|-------------|
 | crossorigin    | Sets the mode of the request to an HTTP CORS request. |
-| href           | URL of the linked resource; project relative path for local or full URL for external resource. |
+| href           | URL of the linked resource: project relative path for local or full URL for external resource. |
 | integrity      | Allows a browser to check the fetched script to ensure that the code is never loaded if the source has been manipulated. |
 | referrerpolicy | Referrer information to send when fetching a script. |
 | rel            | Relationship between page and linked resource, default to `stylesheet`. |
