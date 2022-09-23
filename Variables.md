@@ -51,6 +51,27 @@ A variable has a type that constrains the variable value pattern. Currently supp
 ### String Variables
 These variables are plain string values.
 
+- page/index/string.xml
+```xml
+<string>
+	<title>Index Page</title>
+</string>
+```
+
+- page/index/index.htm
+```html
+<body>
+	<h1>@string/title</h1>
+</body>
+```
+
+- site/index.htm
+```html
+<BODY>
+	<H1>Index Page</H1>
+</BODY>
+```
+
 ### Text Variables
 
 ### Color Variables
