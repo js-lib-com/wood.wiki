@@ -21,5 +21,5 @@ Currently supported types are listed below.
 | link   | Links references to local or third part resources, mainly for `href` attribute. |
 | tip    | Tool-tip value, usually for elements supporting `title` attribute. |
 
-## Variables Definition File
+## Definition File
 [Variables](#variables) referenced by component sources should be defined into a _variables definition file_.
