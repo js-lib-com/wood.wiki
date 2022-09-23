@@ -38,7 +38,7 @@ Here is a summary of currently implemented properties, by tag.
 | description | Page Description | Description injected into page meta description. |
 | group       | Resources Group  | Resources group to which this component belongs. |
 | link        | Resource Link    | References to resources, mostly style files. |
-| meta        | Page Meta        | Meta elements copied into page header. |
+| meta        | Page Meta        | Generic metadata elements copied into page header. |
 | script      | Include Script   | Reference to JavaScript files or embedded script. |
 | title       | Page Title       | Title injected into generated page header, <title> element. |
 
@@ -147,12 +147,38 @@ Beside standard W3C attributes script descriptor supports `embedded` boolean att
 ```
 
 ## Meta Descriptors
+Meta descriptors are generic metadata elements, other than links or scripts. Meta descriptors are copied by build tool into generated page header.
 
+- page/index/index.xml
 ```xml
-<metas>
-	<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0"></meta>
-</metas>
+<compo>
+	<metas>
+		<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0"></meta>
+	</metas>
+</compo>
 ```
+
+Optionally, meta descriptor element can be declared inside a parent for improved readability, for example _metas_; anyway, it can be declared anywhere since build tool searches for _meta_ tag on all descendants.
+
+- site/index.htm
+```html
+<HTML>
+	<HEAD>
+		<META name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
+	</HEAD>
+</HTML>
+```
+
+Note that meta elements order maters. It will be preserved when included into generated page header. 
+
+Here are couple meta elemant attributes. For complete description see [meta reference](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/meta).
+
+| Attribute      | Description |
+|----------------|-------------|
+| charset        | Element is a charset declaration. |
+| content        | Contains the value for the `http-equiv` or `name` attribute. |
+| http-equiv     | Pragma directive, providing information equivalent to a similarly-named HTTP header. |
+| name           | Element provides document-level metadata, applying to the whole page. |
 
 ## Resources Group
 Resources groups allow to split HTML files for a large site into sub-domains, for example [security domains](Security-Domains), but not limited to.
