@@ -161,6 +161,8 @@ Meta descriptors are generic metadata elements, other than links or scripts. Met
 
 Optionally, meta descriptor element can be declared inside a parent for improved readability, for example _metas_; anyway, it can be declared anywhere since build tool searches for _meta_ tag on all descendants.
 
+Note that meta elements order maters. It will be preserved when included into generated page header. 
+
 - site/index.htm
 ```html
 <HTML>
@@ -170,8 +172,6 @@ Optionally, meta descriptor element can be declared inside a parent for improved
 	</HEAD>
 </HTML>
 ```
-
-Note that meta elements order maters. It will be preserved when included into generated page header. 
 
 Here are couple meta element attributes. For complete description see [meta reference](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/meta).
 
