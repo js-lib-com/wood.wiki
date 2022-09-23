@@ -74,6 +74,39 @@ These variables are plain string values.
 
 ### Text Variables
 
+- page/index/text.xml
+```xml
+<text>
+	<call-to-action>
+		<h3>Become member of @string/logo-type community.</h3>
+		<ul>
+			<li>Be a pro-active part of community driven development process.</li>
+			<li>Control learning circle for your self or help less experienced followers.</li>
+		</ul>
+	</call-to-action>
+</text>
+```
+
+- page/index/index.htm
+```html
+<body>
+	<section>@text/call-to-action</section>
+</body>
+```
+
+- site/index.htm
+```html
+<BODY>
+	<SECTION>
+		<H3>Become member of kids (a)cademy community.</H3>
+		<UL>
+			<LI>Be a pro-active part of community driven development process.</LI>
+			<LI>Control learning circle for your self or help less experienced followers.</LI>
+		</UL>
+	</SECTION>
+</BODY>
+```
+
 ### Color Variables
 
 ### Dimension Variables
