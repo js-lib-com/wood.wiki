@@ -83,7 +83,7 @@ CH  = ALPHA / DIGIT / "-" ; character is US-ASCII alphanumeric and dash
 ; ALPHA and DIGIT are described by RFC5234, Appendix B.1
 ```
 
-A resource reference is a pointer from a source file to a resource: variable or resource file - mostly media files. For example `@string/app-name` is the string variable _app-name_ with value defined into a [variables definition file](Component#variables-definition-file).
+A resource reference is a pointer from a source file to a resource: [variable](Variables) or resource file - mostly media files. For example `@string/app-name` is the string variable _app-name_ with value defined into a [variables definition file](Component#variables-definition-file).
 
 Reference has a resource type and a name - uniquely identifying the resource in its scope. Resource reference scope is the source file defining the reference plus project assets scope.
 
