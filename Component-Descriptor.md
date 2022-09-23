@@ -33,14 +33,14 @@ Also build tool takes care to avoid self closing element syntax when required by
 
 Here is a summary of currently implemented properties, by tag.
 
-| Tag | Property | Description |
-|-----|----------|-------------|
-| title | Page Title | Title injected into generated page header, <title> element. |
+| Tag         | Property         | Description |
+|-------------|------------------|-------------|
 | description | Page Description | Description injected into page meta description. |
-| group | Resources Group | Resources group to which this component belongs. |
-| link | Resource Link | References to resources, mostly style files. |
-| script | Include Script | Reference to JavaScript files or embedded script. |
-| meta | Page Meta | Meta elements copied into page header. |
+| group       | Resources Group  | Resources group to which this component belongs. |
+| link        | Resource Link    | References to resources, mostly style files. |
+| meta        | Page Meta        | Meta elements copied into page header. |
+| script      | Include Script   | Reference to JavaScript files or embedded script. |
+| title       | Page Title       | Title injected into generated page header, <title> element. |
 
 ## Link Descriptors
 A link descriptor is a reference to an external resource, usually style files but not limited to. Hyper-reference -  _href_, attribute can be local file path, always relative to project root or third party, in which case hyper-reference is a full URL.
@@ -72,16 +72,16 @@ Note that link elements order maters. It will be preserved when included into ge
 
 Note that local style files path is updated by build tool in respect with generated site layout; also links from component descriptor are included with order preservation, but before component core style _page.index.css_.
 
-Known W3C link attributes:
+Here are couple link attributes. For complete description see [link reference](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/link).
 
-| Attribute | Description |
-|-----------|-------------|
-| type | Link reference type, default to `text/css`. |
-| rel  | Relationship between page and linked resource, default to `stylesheet`. |
-| href | URL of the linked resource; project relative path for local or full URL for external resource. |
+| Attribute      | Description |
+|----------------|-------------|
+| crossorigin    | Sets the mode of the request to an HTTP CORS request. |
+| href           | URL of the linked resource; project relative path for local or full URL for external resource. |
+| integrity      | Allows a browser to check the fetched script to ensure that the code is never loaded if the source has been manipulated. |
 | referrerpolicy | Referrer information to send when fetching a script. |
-| crossorigin | Sets the mode of the request to an HTTP CORS request. |
-| integrity | Allows a browser to check the fetched script to ensure that the code is never loaded if the source has been manipulated. |
+| rel            | Relationship between page and linked resource, default to `stylesheet`. |
+| type           | Link reference type, default to `text/css`. |
 
 ## Script Descriptors
 Declare supplementary scripts needed by component. Remember that component core script file is included automatically into generated page.
