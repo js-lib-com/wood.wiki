@@ -18,6 +18,8 @@ Variables referenced by component sources should be defined into a _variables de
 
 The name of the variables definition file is not constraint but usually is variables type or at least should suggest this type. Anyway, this file name supports [file variants](File-Variants) especially useful for [localization](#localization).
 
+Here is a string variables definition file inside the component _page/index_. We have here a variable _title_ with value _Index Page_. This variable is referenced by above component layout file - _page/index/index.htm_.
+
 - page/index/string.xml
 ```xml
 <string>
@@ -25,7 +27,7 @@ The name of the variables definition file is not constraint but usually is varia
 </string>
 ```
 
-Build tool will text replace variable reference from above component layout file with value from definition file. Resulting layout snippet:
+Build tool will text replace variable reference `@string/title` from above component layout file with value from definition file. Resulting layout snippet:
 
 - site/index.htm
 ```html
