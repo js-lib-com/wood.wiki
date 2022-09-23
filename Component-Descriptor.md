@@ -119,11 +119,6 @@ Components can be declared on named resources groups. Build tool uses this group
 
 ```xml
 <web-app>
-	...
-	<error-page>
-		<error-code>404</error-code>
-		<location>/WEB-INF/404.htm</location>
-	</error-page>
 	<error-page>
 		<location>/WEB-INF/error.htm</location>
 	</error-page>
