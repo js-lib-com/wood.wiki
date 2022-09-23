@@ -102,3 +102,16 @@ Beside standard W3C attributes script descriptor supports `embedded` boolean att
 Resources groups allow to split a large site into sub-domains, e.g. security domains.
 
 Components can be declared on named resources groups. Build tool uses this group name as context path. For example, login page can be declared on `WEB-INF` group so that it becomes private.
+
+```xml
+<web-app>
+	...
+	<error-page>
+		<error-code>404</error-code>
+		<location>/WEB-INF/404.htm</location>
+	</error-page>
+	<error-page>
+		<location>/WEB-INF/error.htm</location>
+	</error-page>
+</web-app>
+```
