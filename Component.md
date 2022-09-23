@@ -258,6 +258,3 @@ Here we have a parent component _compo/article_. Inside its directory we store a
 Using subcomponents allows to 'hide private components' but there is no formal constraint. It is merely a good practice recommendation but not enforced by build tool.
 
 Note that subcomponents, be it component directories or widget files, are not strictly part of component; when searching for component files subcomponents are ignored.
-
-## Resources Group
-Components can be declared on named resources groups. Build tool uses this group name as context path. For example, login page can be declared on `WEB-INF` group so that it becomes private.
