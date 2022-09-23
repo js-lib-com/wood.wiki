@@ -88,6 +88,7 @@ Beside standard W3C attributes script descriptor supports `embedded` boolean att
 };</SCRIPT>
 	</HEAD>
 	...
+</HTML>
 ```
 
 ## Meta Descriptors
@@ -99,27 +100,36 @@ Beside standard W3C attributes script descriptor supports `embedded` boolean att
 ```
 
 ## Resources Group
-Resources groups allow to split a large site into sub-domains, e.g. security domains.
+Resources groups allow to split HTML files for a large site into sub-domains, for example [security domains](Security-Domains), but not limited to.
+
+On classic site layout all HTML files are stored on the site directory root. In this case there is no page component with `group` property declared (missing `group` property means that generated page belongs to root).
 
 ![](images/site-layout.svg)
 
-Components can be declared on named resources groups. Build tool uses this group name as context path. For example, error page can be declared on `WEB-INF` group so that it becomes private.
+Here is an example how to use resources group to hide private pages, like error page. This example is working on web applications deployed on JEE Servlet Container. Remember that on servlets, files from WEB-INF directory are not publicly visible.
 
-- web-inf/error/error.htm
+Lets assume we decided to store private pages in a directory named _private_. There we have a page component for error page.
+
+- private/error/error.htm
 ```html
 <body>
 	<h1>Error Page</h1>
 </div>
 ```
 
-- web-inf/error/error.xml
+On _private/error_ component descriptor we declare `group` property to `WEB-INF`.
+- private/error/error.xml
 ```xml
 <page>
 	<group>WEB-INF</group>
 </page>
 ```
 
+Build tool uses `group` property and store generated HTML file for error page into _WEB-INF_ directory. This way error page becomes private.
+
 ![](images/site-layout-web-inf.svg)
+
+Servlet container is configured to user private error page when detects a erroneous condition - but site clients cannot load this page using direct URL.
 
 ```xml
 <web-app>
