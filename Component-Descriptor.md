@@ -18,7 +18,7 @@ Value elements have a tag and some text content. Page header elements are simila
 </compo>
 ```
 
-Optionally, for improved readability, page header elements can be declared inside a parent element, for example `header` or anything else. Anyway, they can be declared in descriptor root as well since build searches for header element tags on all component descriptor descendants.
+Optionally, for improved readability, page header elements can be declared inside a parent element, for example `header` or anything else. Anyway, they can be declared in descriptor root as well since build tool searches for header element tags on all component descriptor descendants.
 
 ```xml
 <compo>
@@ -28,6 +28,8 @@ Optionally, for improved readability, page header elements can be declared insid
 	</header>
 </compo>
 ```
+
+Also build tool takes care to avoid self closing element syntax when required by W3C HTML specs. For example, on component descriptor developer can use self closing syntax `<script ... \>` but on generated page will be inserted as `<script ...></script>` - as mandated by HTML specs.
 
 Here is a summary of currently implemented properties, by tag.
 
@@ -49,19 +51,40 @@ Here is a summary of currently implemented properties, by tag.
 ```
 
 ## Script Descriptors
-Declare supplementary scripts needed by component. Build tool copy script descriptor elements into generated page header. Build tool takes care to avoid self closing element so that script descriptor element can use shorter syntaxes `<script ... \>`.
+Declare supplementary scripts needed by component. Remember that component core script file is included automatically into generated page.
 
+Script source can be local file, always relative to project root or third party script in which case script source is a full URL.
+
+- page/index/index.xml
 ```xml
 <compo>
 	<scripts>
 		<script src="lib/format.js" defer="true"></script>
+		<script src="https://bootstrap.com/bootstrap.min.js" defer="true"></script>
 	</scripts>
 </compo>
 ```
 
-Optionally, script descriptor element can be declared inside a parent for improved readability; anyway, it can be declared in descriptor root as well since build searches for tag `script` on all descendants.
+Optionally, script descriptor element can be declared inside a parent for improved readability, for example _scripts_; anyway, it can be declared in descriptor root as well since build searches for `script` tag on all descendants.
 
-Known W3C Script attributes:
+Note that script elements order maters. It will be preserved when included into generated page header. Anyway, all scripts declared on component descriptor are included __before__ component core script.
+
+Build tool copy script descriptor elements into generated page header. Also build tool takes care to avoid self closing element so that script descriptor element can use shorter syntaxes `<script ... \>`.
+
+- site/index.htm
+```html
+<HTML>
+	<HEAD>
+		<SCRIPT src="../script/lib.format.js" type="text/javascript" defer="true"></SCRIPT>
+		<SCRIPT src="https://bootstrap.com/bootstrap.min.js" type="text/javascript" defer="true"></SCRIPT>
+		<SCRIPT src="../script/page.index.js" type="text/javascript" defer="true"></SCRIPT>
+	</HEAD>
+</HTML>
+```
+
+Note that local scripts path is updated by build tool in respect with generated site layout; also scripts from component descriptor are included with order preservation, but before component core script _page.index.js_.
+
+Known W3C script attributes:
 
 | Attribute | Description |
 |-----------|-------------|
@@ -77,11 +100,11 @@ Known W3C Script attributes:
 Beside standard W3C attributes script descriptor supports `embedded` boolean attribute: if true, script content is loaded in place into generated page.
 
 ```xml
-	<script src="lib/format.js" embedded="true" />
+<script src="lib/format.js" embedded="true" />
 ```
 
 ```html
-<HTML lang="en">
+<HTML>
 	<HEAD>
 		<SCRIPT type="text/javascript">FormatFactory = {
 ...
@@ -102,7 +125,7 @@ Beside standard W3C attributes script descriptor supports `embedded` boolean att
 ## Resources Group
 Resources groups allow to split HTML files for a large site into sub-domains, for example [security domains](Security-Domains), but not limited to.
 
-On classic site layout all HTML files are stored on the site directory root. In this case there is no page component with `group` property declared (missing `group` property means that generated page belongs to root).
+On classic [site layout](Project#Site-Layout) all HTML files are stored on the site directory root. In this case there is no page component with `group` property declared (missing `group` property means that generated page belongs to root).
 
 ![](images/site-layout.svg)
 
