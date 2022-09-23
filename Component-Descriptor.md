@@ -71,6 +71,7 @@ Note that script elements order maters. It will be preserved when included into 
 
 Build tool copy script descriptor elements into generated page header. Also build tool takes care to avoid self closing element so that script descriptor element can use shorter syntaxes `<script ... \>`.
 
+- site/index.htm
 ```html
 <HTML>
 	<HEAD>
