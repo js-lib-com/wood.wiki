@@ -11,7 +11,7 @@ For example, variable `@string/title` for a page heading has type _string_ and n
 
 A variables has a scope; its name is private to a component. Is legal for variables from different component to have the same name. Beside component private variables there are [project asset](Project#project-assets) variables; these are global and visible on all components so their name should be unique per project.
 
-Value retrieving logic attempts first to get variable value from component variables and only if value miss tries project asset variables. Also, when [locale](#localization) is requested, attempt first to retrieve that locale and if not found uses default.
+Component variable can overwrite a global variable. Value retrieving logic attempts first to get variable value from component variables and only on value miss tries project asset variables. Also, when [locale](#localization) is requested, attempt first to retrieve that locale and if not found uses default.
 
 ## Definition File
 Variables referenced by component sources should be defined into a _variables definition file_. It is a XML file with [variable type](#variable-types) as root element tag; this implies that all variables from a file have the same type. 
