@@ -55,7 +55,7 @@ A link descriptor is a reference to an external resource, usually style files bu
 </compo>
 ```
 
-Optionally, link descriptor element can be declared inside a parent for improved readability, for example _links_; anyway, it can be declared in descriptor root as well since build searches for `link` tag on all descendants.
+Optionally, link descriptor element can be declared inside a parent for improved readability, for example _links_; anyway, it can be declared anywhere since build tool searches for `link` tag on all descendants.
 
 Note that link elements order maters. It will be preserved when included into generated page header. Anyway, all links declared on component descriptor are included __before__ component core style.
 
@@ -98,7 +98,7 @@ Script source can be local file, always relative to project root or third party 
 </compo>
 ```
 
-Optionally, script descriptor element can be declared inside a parent for improved readability, for example _scripts_; anyway, it can be declared in descriptor root as well since build searches for `script` tag on all descendants.
+Optionally, script descriptor element can be declared inside a parent for improved readability, for example _scripts_; anyway, it can be declared anywhere since build tool searches for `script` tag on all descendants.
 
 Note that script elements order maters. It will be preserved when included into generated page header. Anyway, all scripts declared on component descriptor are included __before__ component core script.
 
