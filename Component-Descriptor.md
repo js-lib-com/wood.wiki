@@ -153,6 +153,7 @@ Meta descriptors are generic metadata elements, other than links or scripts. Met
 ```xml
 <compo>
 	<metas>
+		<meta http-equiv="X-UA-Compatible" content="IE=9; IE=8; IE=7; IE=EDGE"></meta>
 		<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0"></meta>
 	</metas>
 </compo>
@@ -164,6 +165,7 @@ Optionally, meta descriptor element can be declared inside a parent for improved
 ```html
 <HTML>
 	<HEAD>
+		<META http-equiv="X-UA-Compatible" content="IE=9; IE=8; IE=7; IE=EDGE" />
 		<META name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
 	</HEAD>
 </HTML>
@@ -171,7 +173,7 @@ Optionally, meta descriptor element can be declared inside a parent for improved
 
 Note that meta elements order maters. It will be preserved when included into generated page header. 
 
-Here are couple meta elemant attributes. For complete description see [meta reference](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/meta).
+Here are couple meta element attributes. For complete description see [meta reference](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/meta).
 
 | Attribute      | Description |
 |----------------|-------------|
