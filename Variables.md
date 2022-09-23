@@ -41,12 +41,12 @@ A variable has a type that constrains the variable value pattern. Currently supp
 
 | Type   | Description |
 |--------|-------------|
+| link   | Links references to local or third part resources, mainly for `href` attribute. |
 | string | Plain string values mainly for multi-languages support. |
 | text   | Same as string but allows for HTML format. Text variable value is a HTML fragment that is imported in place of variable reference. For this reason it is valid only in places where child elements are legal. |
-| color  | A reusable color, mainly for styles. Color format is that defined by CSS standard. |
-| dimen  | A style dimension or position. It is a numeric value and units with format defined by CSS standard. |
-| link   | Links references to local or third part resources, mainly for `href` attribute. |
 | tip    | Tool-tip value, usually for elements supporting `title` attribute. |
+
+### Link Variables
 
 ### String Variables
 These variables are plain string values.
@@ -106,12 +106,6 @@ These variables are plain string values.
 	</SECTION>
 </BODY>
 ```
-
-### Color Variables
-
-### Dimension Variables
-
-### Link Variables
 
 ### Tool-tip Variables
 
