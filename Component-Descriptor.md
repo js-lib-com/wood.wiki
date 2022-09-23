@@ -117,6 +117,8 @@ Components can be declared on named resources groups. Build tool uses this group
 </page>
 ```
 
+![](images/site-layout-web-inf.svg)
+
 ```xml
 <web-app>
 	<error-page>
