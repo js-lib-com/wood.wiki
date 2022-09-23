@@ -58,11 +58,13 @@ Script source can be local file, always relative to project root or third party 
 ```xml
 <compo>
 	<scripts>
-		<script src="https://bootstrap.com/bootstrap.min.js" defer="true"></script>
 		<script src="lib/format.js" defer="true"></script>
+		<script src="https://bootstrap.com/bootstrap.min.js" defer="true"></script>
 	</scripts>
 </compo>
 ```
+
+Optionally, script descriptor element can be declared inside a parent for improved readability, for example _scripts_; anyway, it can be declared in descriptor root as well since build searches for `script` tag on all descendants.
 
 Build tool copy script descriptor elements into generated page header. Also build tool takes care to avoid self closing element so that script descriptor element can use shorter syntaxes `<script ... \>`.
 
@@ -74,8 +76,6 @@ Build tool copy script descriptor elements into generated page header. Also buil
 	</HEAD>
 </HTML>
 ```
-
-Optionally, script descriptor element can be declared inside a parent for improved readability; anyway, it can be declared in descriptor root as well since build searches for tag `script` on all descendants.
 
 Known W3C Script attributes:
 
