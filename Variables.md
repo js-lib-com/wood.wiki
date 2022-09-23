@@ -14,7 +14,7 @@ A variables has a scope; its name is private to a component. Is legal for variab
 Value retrieving logic attempts first to get variable value from component variables and only if value miss tries project asset variables. Also, when [locale](#localization) is requested, attempt first to retrieve that locale and if not found uses default.
 
 ## Definition File
-Variables referenced by component sources should be defined into a _variables definition file_. It is a XML file with variable type as root element tag; this implies that all variables from a file have the same type. 
+Variables referenced by component sources should be defined into a _variables definition file_. It is a XML file with [variable type](#variable-types) as root element tag; this implies that all variables from a file have the same type. 
 
 The name of the variables definition file is not constraint but usually is variables type or at least should suggest this type. Anyway, this file name supports [file variants](File-Variants).
 
