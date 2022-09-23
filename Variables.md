@@ -9,7 +9,7 @@ For example, variable `@string/title` for a page heading has type _string_ and n
 </body>
 ```
 
-A variables has a scope; its name is private to a component. Is legal for variables from different component to have the same name. Anyway, project asset variables are global. 
+A variables has a scope; its name is private to a component. Is legal for variables from different component to have the same name. Beside component private variables there are project asset variables; these are global and visible on all components so their name should be unique per project.
 
 Value retrieving logic attempts first to get variable value from component variables and only if value miss tries project asset variables. Also, when [locale](#localization) is requested, attempt first to retrieve that locale and if not found uses default.
 
