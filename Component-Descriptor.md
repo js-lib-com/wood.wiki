@@ -51,19 +51,25 @@ Here is a summary of currently implemented properties, by tag.
 ```
 
 ## Script Descriptors
-Declare supplementary scripts needed by component. Build tool copy script descriptor elements into generated page header. Build tool takes care to avoid self closing element so that script descriptor element can use shorter syntaxes `<script ... \>`.
+Declare supplementary scripts needed by component. Remember that component core script file is included automatically into generated page.
+
+Script source can be local file, always relative to project root or third party script in which case script source is a full URL.
 
 ```xml
 <compo>
 	<scripts>
+		<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js" defer="true"></script>
 		<script src="lib/format.js" defer="true"></script>
 	</scripts>
 </compo>
 ```
 
+Build tool copy script descriptor elements into generated page header. Also build tool takes care to avoid self closing element so that script descriptor element can use shorter syntaxes `<script ... \>`.
+
 ```html
 <HTML>
 	<HEAD>
+		<SCRIPT src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js" type="text/javascript" defer="true"></SCRIPT>
 		<SCRIPT src="../script/lib.format.js" type="text/javascript" defer="true"></SCRIPT>
 	</HEAD>
 </HTML>
