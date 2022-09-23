@@ -78,7 +78,7 @@ Here are couple link attributes. For complete description see [link reference](h
 |----------------|-------------|
 | crossorigin    | Sets the mode of the request to an HTTP CORS request. |
 | href           | URL of the linked resource: project relative path for local or full URL for external resource. |
-| integrity      | Allows a browser to check the fetched script to ensure that the code is never loaded if the source has been manipulated. |
+| integrity      | Allows browser to check the fetched resource to ensure it has not been manipulated. |
 | referrerpolicy | Referrer information to send when fetching a script. |
 | rel            | Relationship between page and linked resource, default to `stylesheet`. |
 | type           | Link reference type, default to `text/css`. |
@@ -125,7 +125,7 @@ Here are couple script attributes. For complete description see [script referenc
 | crossorigin    | Sets the mode of the request to an HTTP CORS request. |
 | defer          | Load script asynchronously and execute at page completely parsed. |
 | embedded       | WOOD proprietary attribute to force script source code inclusion into generated page. |
-| integrity      | Allows a browser to check the fetched script to ensure that the code is never loaded if the source has been manipulated. |
+| integrity      | Allows browser to check the fetched script to ensure it has not been manipulated. |
 | referrerpolicy | Referrer information to send when fetching a script. |
 | type           | Script type, always `text/javascript`. If missing, build tool injects this attribute. |
 
