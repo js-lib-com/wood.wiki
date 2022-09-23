@@ -83,7 +83,7 @@ Build tool copy script descriptor elements into generated page header. Also buil
 
 Note that local scripts path is updated by build tool in respect with generated site layout; also scripts from component descriptor are included with order preservation, but before component core script _page.index.js_.
 
-Known W3C Script attributes:
+Known W3C script attributes:
 
 | Attribute | Description |
 |-----------|-------------|
