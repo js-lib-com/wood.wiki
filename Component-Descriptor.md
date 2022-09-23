@@ -177,7 +177,6 @@ Here are couple meta element attributes. For complete description see [meta refe
 
 | Attribute      | Description |
 |----------------|-------------|
-| charset        | Element is a charset declaration. |
 | content        | Contains the value for the `http-equiv` or `name` attribute. |
 | http-equiv     | Pragma directive, providing information equivalent to a similarly-named HTTP header. |
 | name           | Element provides document-level metadata, applying to the whole page. |
