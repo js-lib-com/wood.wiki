@@ -58,7 +58,7 @@ Script source can be local file, always relative to project root or third party 
 ```xml
 <compo>
 	<scripts>
-		<script src="https://bootstrapcdn.com/js/bootstrap.min.js" defer="true"></script>
+		<script src="https://bootstrap.com/bootstrap.min.js" defer="true"></script>
 		<script src="lib/format.js" defer="true"></script>
 	</scripts>
 </compo>
@@ -69,7 +69,7 @@ Build tool copy script descriptor elements into generated page header. Also buil
 ```html
 <HTML>
 	<HEAD>
-		<SCRIPT src="https://bootstrapcdn.com/js/bootstrap.min.js" type="text/javascript" defer="true"></SCRIPT>
+		<SCRIPT src="https://bootstrap.com/bootstrap.min.js" type="text/javascript" defer="true"></SCRIPT>
 		<SCRIPT src="../script/lib.format.js" type="text/javascript" defer="true"></SCRIPT>
 	</HEAD>
 </HTML>
