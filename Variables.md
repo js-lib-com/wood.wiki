@@ -1,0 +1,25 @@
+Variables hold name/value pairs that can be referenced from component source files. In addition to having a name, variable belongs to a type; so to fully refer a variable one need to know both type and name. Variables references are defined using [meta annotations](At-Meta-Annotation#resource-reference) syntax.
+
+For example, variable `@string/title` for a page heading, text replaced by build tool with variable value declared into a (variables definition file)[#variable-definition-file]. 
+
+```html
+<body>
+	<h1>@string/title</h1>
+</body>
+```
+
+A variables has a scope; its name is private to a component. Is legal for variables from different component to have the same name. Anyway, project asset variables are global. Value retrieving logic attempts first to get variable value from component variables and only if value miss tries project asset variables. Also, when locale is requested, attempt first to retrieve that locale and if not found uses default.
+
+Currently supported types are listed below.
+
+| Type | Description |
+|------|-------------|
+| string | Plain string values mainly for multi-languages support |
+| text   | Same as string but allows for HTML format. Text variable value is a HTML fragment that is imported in place of variable reference. For this reason it is valid only in places where child elements are legal. |
+| color  | A reusable color, mainly for styles. Color format is that defined by CSS standard. |
+| dimen  | A style dimension or position. It is a numeric value and units with format defined by CSS standard. |
+| link   | Links references to local or third part resources, mainly for `href` attribute. |
+| tip    | Tool-tip value, usually for elements supporting `title` attribute. |
+
+## Variables Definition File
+[Variables](#variables) referenced by component sources should be defined into a _variables definition file_.
