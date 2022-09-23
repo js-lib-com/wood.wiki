@@ -2,6 +2,7 @@ Variables hold name/value pairs that can be referenced from component source fil
 
 For example, variable `@string/title` for a page heading, text replaced by build tool with variable value declared into a (variables definition file)[#variable-definition-file]. 
 
+- page/index/index.htm
 ```html
 <body>
 	<h1>@string/title</h1>
@@ -9,6 +10,16 @@ For example, variable `@string/title` for a page heading, text replaced by build
 ```
 
 A variables has a scope; its name is private to a component. Is legal for variables from different component to have the same name. Anyway, project asset variables are global. Value retrieving logic attempts first to get variable value from component variables and only if value miss tries project asset variables. Also, when locale is requested, attempt first to retrieve that locale and if not found uses default.
+
+## Definition File
+[Variables](#variables) referenced by component sources should be defined into a _variables definition file_.
+
+- page/index/string.xml
+```xml
+<string>
+	<title>Index Page</title>
+</string>
+```
 
 ## Variable Types
 Currently supported types are listed below.
@@ -22,7 +33,16 @@ Currently supported types are listed below.
 | link   | Links references to local or third part resources, mainly for `href` attribute. |
 | tip    | Tool-tip value, usually for elements supporting `title` attribute. |
 
-## Definition File
-[Variables](#variables) referenced by component sources should be defined into a _variables definition file_.
+### String Variables
+
+### Text Variables
+
+### Color Variables
+
+### Dimension Variables
+
+### Link Variables
+
+### Tool-tip Variables
 
 ## Localization
