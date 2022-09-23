@@ -63,14 +63,33 @@ Note that link elements order maters. It will be preserved when included into ge
 ```html
 <HTML>
 	<HEAD>
-		<LINK href="../style/page-index_toolbar.css" rel="stylesheet" type="text/css" />
+		<LINK href="style/page-index_toolbar.css" rel="stylesheet" type="text/css" />
 		<LINK href="https://bootstrap.com/bootstrap.css" rel="stylesheet" type="text/css" />
-		<LINK href="../style/page_index.css" rel="stylesheet" type="text/css" />
+		<LINK href="style/page_index.css" rel="stylesheet" type="text/css" />
 	</HEAD>
 </HTML>
 ```
 
 Note that local style files path is updated by build tool in respect with generated site layout; also links from component descriptor are included with order preservation, but before component core style _page.index.css_.
+
+Known W3C link attributes:
+
+| Attribute | Description |
+|-----------|-------------|
+| type | Link reference type, default to `text/css`. |
+| rel  | Relationship between page and linked resource, default to `stylesheet`. |
+| href | URL of the linked resource; project relative path for local or full URL for external resource. |
+| hreflang | |
+| media | |
+| referrerpolicy | |
+| crossorigin | |
+| integrity | |
+| disabled | |
+| as | |
+| sizes | |
+| imagesizes | |
+| imagesrcset | |
+| title | |
 
 ## Script Descriptors
 Declare supplementary scripts needed by component. Remember that component core script file is included automatically into generated page.
@@ -97,9 +116,9 @@ Build tool copy script descriptor elements into generated page header. Also buil
 ```html
 <HTML>
 	<HEAD>
-		<SCRIPT src="../script/lib.format.js" type="text/javascript" defer="true"></SCRIPT>
+		<SCRIPT src="script/lib.format.js" type="text/javascript" defer="true"></SCRIPT>
 		<SCRIPT src="https://bootstrap.com/bootstrap.min.js" type="text/javascript" defer="true"></SCRIPT>
-		<SCRIPT src="../script/page.index.js" type="text/javascript" defer="true"></SCRIPT>
+		<SCRIPT src="script/page.index.js" type="text/javascript" defer="true"></SCRIPT>
 	</HEAD>
 </HTML>
 ```
