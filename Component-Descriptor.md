@@ -61,6 +61,14 @@ Declare supplementary scripts needed by component. Build tool copy script descri
 </compo>
 ```
 
+```html
+<HTML>
+	<HEAD>
+		<SCRIPT src="../script/lib.format.js" type="text/javascript" defer="true"></SCRIPT>
+	</HEAD>
+</HTML>
+```
+
 Optionally, script descriptor element can be declared inside a parent for improved readability; anyway, it can be declared in descriptor root as well since build searches for tag `script` on all descendants.
 
 Known W3C Script attributes:
@@ -83,7 +91,7 @@ Beside standard W3C attributes script descriptor supports `embedded` boolean att
 ```
 
 ```html
-<HTML lang="en">
+<HTML>
 	<HEAD>
 		<SCRIPT type="text/javascript">FormatFactory = {
 ...
