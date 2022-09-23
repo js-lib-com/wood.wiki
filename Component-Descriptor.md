@@ -43,12 +43,34 @@ Here is a summary of currently implemented properties, by tag.
 | meta | Page Meta | Meta elements copied into page header. |
 
 ## Link Descriptors
+A link descriptor is a reference to an external resource, usually style files but not limited to. Hyper-reference -  _href_, attribute can be local file path, always relative to project root or third party, in which case hyper-reference is a full URL.
 
+- page/index/index.xml
 ```xml
-<links>
-	<link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css"></link>
-</links>
+<compo>
+	<links>
+		<link rel="stylesheet" href="page/index/toolbar.css"></link>
+		<link rel="stylesheet" href="https://bootstrap.com/bootstrap.css"></link>
+	</links>
+</compo>
 ```
+
+Optionally, link descriptor element can be declared inside a parent for improved readability, for example _links_; anyway, it can be declared in descriptor root as well since build searches for `link` tag on all descendants.
+
+Note that link elements order maters. It will be preserved when included into generated page header. Anyway, all links declared on component descriptor are included __before__ component core style.
+
+- site/index.htm
+```html
+<HTML>
+	<HEAD>
+		<LINK href="../style/page-index_toolbar.css" rel="stylesheet" type="text/css" />
+		<LINK href="https://bootstrap.com/bootstrap.css" rel="stylesheet" type="text/css" />
+		<LINK href="../style/page_index.css" rel="stylesheet" type="text/css" />
+	</HEAD>
+</HTML>
+```
+
+Note that local style files path is updated by build tool in respect with generated site layout; also links from component descriptor are included with order preservation, but before component core style _page.index.css_.
 
 ## Script Descriptors
 Declare supplementary scripts needed by component. Remember that component core script file is included automatically into generated page.
