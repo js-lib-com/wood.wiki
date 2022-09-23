@@ -185,7 +185,9 @@ Although it does not make too much sense at-meta expression evaluation is suppor
 Core JavaScript file is included automatically into generated page header. Component supports supplementary JavaScript files but they should be declared on component [descriptor](#descriptor) using syntax `<script src="compo/path/script.js" />`. For third party JavaScript files replace _src_ value with full URL.
 
 ## Variables
-Component source files may contain variables references defined using [meta annotations](At-Meta-Annotation#resource-reference). For example, variable `@string/title` for a page heading, replaced by build tool with variable value declared into a (variables definition file)[#variable-definition-file]. 
+Variables hold name/value pairs that can be referenced from component source files. In addition to having a name, variable belongs to a type; so to fully refer a variable one need to know both type and name. Variables references are defined using [meta annotations](At-Meta-Annotation#resource-reference) syntax.
+
+For example, variable `@string/title` for a page heading, text replaced by build tool with variable value declared into a (variables definition file)[#variable-definition-file]. 
 
 ```html
 <body>
@@ -193,7 +195,9 @@ Component source files may contain variables references defined using [meta anno
 </body>
 ```
 
-A variable reference has a _type_ and a _name_ - uniquely identifying the resource in its scope. Currently supported types are listed below.
+A variables has a scope; its name is private to a component. Is legal for variables from different component to have the same name. Anyway, project asset variables are global. Value retrieving logic attempts first to get variable value from component variables and only if value miss tries project asset variables. Also, when locale is requested, attempt first to retrieve that locale and if not found uses default.
+
+Currently supported types are listed below.
 
 | Type | Description |
 |------|-------------|
@@ -204,7 +208,8 @@ A variable reference has a _type_ and a _name_ - uniquely identifying the resour
 | link   | Links references to local or third part resources, mainly for `href` attribute. |
 | tip    | Tool-tip value, usually for elements supporting `title` attribute. |
 
-### Variables Definition File
+## Variables Definition File
+[Variables](#variables) referenced by component sources should be defined into a _variables definition file_.
 
 ## Resource Files
 
