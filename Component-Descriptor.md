@@ -79,17 +79,9 @@ Known W3C link attributes:
 | type | Link reference type, default to `text/css`. |
 | rel  | Relationship between page and linked resource, default to `stylesheet`. |
 | href | URL of the linked resource; project relative path for local or full URL for external resource. |
-| hreflang | |
-| media | |
-| referrerpolicy | |
-| crossorigin | |
-| integrity | |
-| disabled | |
-| as | |
-| sizes | |
-| imagesizes | |
-| imagesrcset | |
-| title | |
+| referrerpolicy | Referrer information to send when fetching a script. |
+| crossorigin | Sets the mode of the request to an HTTP CORS request. |
+| integrity | Allows a browser to check the fetched script to ensure that the code is never loaded if the source has been manipulated. |
 
 ## Script Descriptors
 Declare supplementary scripts needed by component. Remember that component core script file is included automatically into generated page.
@@ -125,18 +117,17 @@ Build tool copy script descriptor elements into generated page header. Also buil
 
 Note that local scripts path is updated by build tool in respect with generated site layout; also scripts from component descriptor are included with order preservation, but before component core script _page.index.js_.
 
-Known W3C script attributes:
+Here are couple script attributes. For complete description see [script reference](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/script).
 
-| Attribute | Description |
-|-----------|-------------|
-| type | Script type, always `text/javascript`. If missing, build tool injects this attribute. |
-| async | Load script asynchronously and execute as soon as download is complete. |
-| defer | Load script asynchronously and execute at page completely parsed. |
-| nomodule | Script is not executed on browsers with module support. |
-| nonce | Unique (one time) value used for [Content Security Policy](https://developer.mozilla.org/en-US/docs/Web/HTTP/CSP). |
+| Attribute      | Description |
+|----------------|-------------|
+| async          | Load script asynchronously and execute as soon as download is complete. |
+| crossorigin    | Sets the mode of the request to an HTTP CORS request. |
+| defer          | Load script asynchronously and execute at page completely parsed. |
+| embedded       | WOOD proprietary attribute to force script source code inclusion into generated page. |
+| integrity      | Allows a browser to check the fetched script to ensure that the code is never loaded if the source has been manipulated. |
 | referrerpolicy | Referrer information to send when fetching a script. |
-| crossorigin | Sets the mode of the request to an HTTP CORS request. |
-| integrity | Allows a browser to check the fetched script to ensure that the code is never loaded if the source has been manipulated. |
+| type           | Script type, always `text/javascript`. If missing, build tool injects this attribute. |
 
 Beside standard W3C attributes script descriptor supports `embedded` boolean attribute: if true, script content is loaded in place into generated page.
 
