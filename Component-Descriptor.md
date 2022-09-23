@@ -70,7 +70,7 @@ Note that link elements order maters. It will be preserved when included into ge
 </HTML>
 ```
 
-Note that local style files path is updated by build tool in respect with generated site layout; also links from component descriptor are included with order preservation, but before component core style _page.index.css_.
+Note that local style files path is updated by build tool in respect with generated site layout; also links from component descriptor are included with order preservation, but before component core style _page_index.css_.
 
 Here are couple link attributes. For complete description see [link reference](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/link).
 
