@@ -88,6 +88,7 @@ Beside standard W3C attributes script descriptor supports `embedded` boolean att
 };</SCRIPT>
 	</HEAD>
 	...
+</HTML>
 ```
 
 ## Meta Descriptors
