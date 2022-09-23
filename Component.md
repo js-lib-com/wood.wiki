@@ -22,7 +22,6 @@ All source files may contain [at-meta annotations](At-Meta-Annotation):
 | references to variables defined into variables definition files | all source files |
 | references to resource files | component core files |
 | references to layout parameters | component layout files |
-| evaluation expression | all source files |
 
 When processing project file for components, WOOD uses next rules:
 - core files are loaded by file name with __exact__ extension form above table,
@@ -179,8 +178,6 @@ this.logo.src = "@image/logo";
 this.audioPlayer.src = "@audio/beep";
 document.title = "@string/app-name";
 ```
-
-Although it does not make too much sense at-meta expression evaluation is supported too.
 
 Core JavaScript file is included automatically into generated page header. Component supports supplementary JavaScript files but they should be declared on component [descriptor](#descriptor) using syntax `<script src="compo/path/script.js" />`. For third party JavaScript files replace _src_ value with full URL.
 
