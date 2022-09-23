@@ -10,6 +10,7 @@ For example, variable `@string/title` for a page heading, text replaced by build
 
 A variables has a scope; its name is private to a component. Is legal for variables from different component to have the same name. Anyway, project asset variables are global. Value retrieving logic attempts first to get variable value from component variables and only if value miss tries project asset variables. Also, when locale is requested, attempt first to retrieve that locale and if not found uses default.
 
+## Variable Types
 Currently supported types are listed below.
 
 | Type | Description |
@@ -23,3 +24,5 @@ Currently supported types are listed below.
 
 ## Definition File
 [Variables](#variables) referenced by component sources should be defined into a _variables definition file_.
+
+## Localization
