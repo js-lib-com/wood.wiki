@@ -1,4 +1,4 @@
-WOOD component, for short component, is a reusable core unit similar to object from OOP. Component has visual appearance and properties, and behavior described in separated files: mandatory layout (.HTM) file and optional style (.CSS), script (.JS), descriptor (.XML) and resources (files - mostly media, and variables definition) files.
+WOOD component, for short component, is a reusable core unit similar to object from OOP. Component has visual appearance and properties, and behavior described in separated files: mandatory layout (.HTM) file and optional layout style (.CSS), script (.JS), descriptor (.XML) and resources (files - mostly media, and variables definition) files. Anyway, for page components descriptor is mandatory, even if empty; it is used by build tool to recognize a component as page.
 
 ![](images/component-structure.svg)
 
@@ -7,7 +7,7 @@ All component files are stored in a single directory; by convention directory na
 | File Pattern | Type | Description |
 |--------------|------|-------------|
 | ${compo-name}.htm | [HTML Layout](#html-layout) | graphical elements description |
-| ${compo-name}.css | [CSS Style](#css-style) | component styles regarding layout |
+| ${compo-name}.css | [Layout Style](#layout-style) | CSS styles regarding component layout |
 | ${compo-name}.js  | [JavaScript](#javascript) | behavior and dynamic layout manipulations |
 | ${compo-name}.xml | [Descriptor](#descriptor) | component descriptor |
 | \*.xml  | [Variables](#variables) | variables declared with variable reference, e.g. `@string/name` |
@@ -32,7 +32,7 @@ When processing project file for components, WOOD uses next rules:
 ## HTML Layout
 HTML layout is a core component file, the only one mandatory. Layout merely describes dimension and position of graphical elements whereas visual aspects are defined using CSS styles. Component layout uses pure HTML code. 
 
-Note that layout HTML is working closely with CSS layout related styles; HTML code just declares the types of the graphical elements and the overall structure whereas the actual dimensions and positions are declared on CSS file using [layout related styles](#layout-styles).
+Note that layout HTML is working closely with CSS layout related styles; HTML code just declares the types of the graphical elements and the overall structure whereas the actual dimensions and positions are declared on CSS file using [layout related style](#layout-style).
 
 ### Layout Relations
 Component relations are implemented into layout files. In fact, when we discuss about component relations we are in fact speaking about layout relations.
@@ -93,15 +93,137 @@ Parent component should define values for all parameter references, using `wood:
 </body>
 ```
 
-## CSS Style
-Component style regarding user interface layout, that is, dimensions and positions for graphical elements. It is forbidden to include visual (aspect) CSS styles into component style file. These rules should be managed by theme styles, global per application.
+## Layout Style
+[Component layout](#html-layout) file defines overall structure but the actual dimensions and positions of constituent graphical elements is described into separator CSS file.
 
-### Layout Styles
+For pure separation of concerns and avoiding styles conflict, WOOD does not allow to include visual (aspect) CSS styles into component style file. These rules should be managed by theme styles, global per application.
+
+### Responsive Design
+WOOD style files supports [variants](File-Variants) for media queries used to adapt component layout to the screen sizes, technique known as [responsive design](https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Responsive_Design).
+
+A style file can have variant, for example, `template/page/page_w1200.csss`. When processed, content from that file is appended to base `template/page/page.css` in a media query block. Both file variant and media query expression are defined on [project descriptor](Project#media-queries).
+
+- template/page/page.css
+```css
+body {
+	width: 1000px;
+}
+```
+
+- template/page/page_w1200.csss 
+```css
+body {
+	width: 600px;
+}
+```
+
+Resulting style file will merge both base and variant style files with media query prefix for styles from variant. The exact expression used for media query is defined into [project media queries](Project#media-queries) section, in example `max-width:1200px`, and always uses `screen` media type.
+
+```css
+body {
+	width: 1000px;
+}
+
+@media screen and (max-width:1200px) {
+body {
+	width: 600px;
+}
+}
+```
+
+For details see [Responsive Design](Responsive-Design).
+
+### CSS Variables
+CSS variables, also knows as [custom properties](https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_custom_properties), are supported by component layout styles. Usually variables are declared on _var.css_ file from [project theme](Project#theme-styles) directory on `:root` pseudo-class. Its probably a good idea to keep variables grouped by types.
+
+- theme/var.css
+```css
+/** dimensions */
+:root {
+	--bar-height: 3rem;
+	...
+}
+
+/** font sizes */
+:root {
+	--font-size: 15px;
+	...
+}
+
+/** colors */
+:root {
+	--danger-color: #d94d48;
+	...
+}
+```
+
+CSS variables can be referred only from CSS style files, with standard syntax `var(--variable)` and is text replaced by browser.
+
+- template/page/page.css
+```css
+.top-menu {
+	height: var(--bar-height);
+}
+```
 
 ## JavaScript
+WOOD uses plain ECMA Script to define component behavior and for dynamic manipulation of the component layout. There is no restriction on version as long it is supported by target browsers.
+
+Component behavior is mainly implemented using event handlers registered to browser scripting engine whereas layout manipulation is achieved via the CSS classes. Whenever reasonable, developer is advised to avoid direct assignment of the CSS styles and to refrain from direct DOM manipulation.
+
+JavaScript files are component source files and supports all [at-meta annotations](At-Meta-Annotation) less layout parameter reference.
+
+```javascript
+this.section.innerHTML = "@text/message";
+this.logo.src = "@image/logo";
+this.audioPlayer.src = "@audio/beep";
+document.title = "@string/app-name";
+```
+
+Although it does not make too much sense at-meta expression evaluation is supported too.
+
+Core JavaScript file is included automatically into generated page header. Component supports supplementary JavaScript files but they should be declared on component [descriptor](#descriptor) using syntax `<script src="compo/path/script.js" />`. For third party JavaScript files replace _src_ value with full URL.
 
 ## Descriptor
-Component descriptor is a XML file storing component properties. Descriptor root element has a tag consistent with component type: `page`, `template` and `compo`. 
+Component descriptor is a XML file storing component properties. Descriptor root element has a tag consistent with component type: `page`, `template` and `compo`. If descriptor is missing component type is assumed `compo`.
+
+Descriptor is mandatory only for page components. It should be present even if it is empty; build tool uses it to recognize a component as page.
+```xml
+<page></page>
+```
+
+| Tag | Property | Description |
+|-----|----------|-------------|
+| title | Page Title | Title injected into generated page header. |
+| description | Page Description | Description injected into page meta. |
+| metas | Page Meta | |
+| links | Resource Link | |
+| scripts | Include Script |
+| group | Resources Group | resources group on which this component belongs |
+
+### Meta Descriptors
+
+```xml
+<metas>
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0"></meta>
+</metas>
+```
+
+### Link Descriptors
+
+```xml
+<links>
+	<link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css"></link>
+</links>
+```
+
+### Script Descriptors
+
+```xml
+<scripts>
+	<script append-to-head="true" src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.min.js"></script>
+</scripts>
+```
 
 ## Variables
 
@@ -111,19 +233,19 @@ Component descriptor is a XML file storing component properties. Descriptor root
 | text   | Same as string but allows for HTML format. Text variable value is a HTML fragment that is imported in place of variable reference. For this reason it is valid only in places where child elements are legal. |
 | color  | A reusable color, mainly for styles. Color format is that defined by CSS standard. |
 | dimen  | A style dimension or position. It is a numeric value and units with format defined by CSS standard. |
-| link   | Links references to local or third part resources, mainly for <code>href</code> attribute. |
+| link   | Links references to local or third part resources, mainly for `href` attribute. |
 | tip    | Tool-tip value. |
 
 TODO: variables definition files
 
-## Resources
+## Resource Files
 
 | Type | Description |
 |------|-------------|
 | image | Image file stored on server and linked via URLs from source files, be it layout, style or script. |
 | audio | The same as image but with audio content. |
 | video | The same as image but with video content. |
-| font  | Font family file loaded from server and declared by <code>@font-face</code> style rule. |
+| font  | Font family file loaded from server and declared by `@font-face` style rule. |
 | file  | Generic file, for example license text file. |
 
 ## Widget
@@ -177,3 +299,6 @@ Here we have a parent component _compo/article_. Inside its directory we store a
 Using subcomponents allows to 'hide private components' but there is no formal constraint. It is merely a good practice recommendation but not enforced by build tool.
 
 Note that subcomponents, be it component directories or widget files, are not strictly part of component; when searching for component files subcomponents are ignored.
+
+## Resources Group
+Components can be declared on named resources groups. Build tool uses this group name as context path. For example, login page can be declared on `WEB-INF` group so that it becomes private.

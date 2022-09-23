@@ -1,0 +1,128 @@
+Component descriptor is a XML file storing component properties, mainly copied by build tool to generated page. Descriptor root element has a tag consistent with component type: `page`, `template` and `compo`. If descriptor is missing component type is assumed `compo`.
+
+Descriptor is mandatory only for page components. It should be present even if it is empty; build tool uses it to recognize a component as page. If developer forget to create component descriptor, that page is not created by build tool event it has `<body>` element.
+```xml
+<page></page>
+```
+
+Component descriptor contains property elements, every property having a specific tag - see table below. There are value elements, for example page title `<title>@string/app-name</title>`, and page header elements that are embedded into generated pages. 
+
+Value elements have a tag and some text content. Page header elements are similar to HTML counterpart.
+
+```xml
+<compo>
+	<title>@string/app-name</title>
+	...
+	<link rel="stylesheet" href="lib/format.css"></link>
+	<script src="lib/format.js"></script>
+</compo>
+```
+
+Optionally, for improved readability, page header elements can be declared inside a parent element, for example `header` or anything else. Anyway, they can be declared in descriptor root as well since build searches for header element tags on all component descriptor descendants.
+
+```xml
+<compo>
+	<header>
+		<link rel="stylesheet" href="lib/format.css"></link>
+		<script src="lib/format.js"></script>
+	</header>
+</compo>
+```
+
+Here is a summary of currently implemented properties, by tag.
+
+| Tag | Property | Description |
+|-----|----------|-------------|
+| title | Page Title | Title injected into generated page header, <title> element. |
+| description | Page Description | Description injected into page meta description. |
+| group | Resources Group | Resources group to which this component belongs. |
+| link | Resource Link | References to resources, mostly style files. |
+| script | Include Script | Reference to JavaScript files or embedded script. |
+| meta | Page Meta | Meta elements copied into page header. |
+
+## Link Descriptors
+
+```xml
+<links>
+	<link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css"></link>
+</links>
+```
+
+## Script Descriptors
+Declare supplementary scripts needed by component. Build tool copy script descriptor elements into generated page header. Build tool takes care to avoid self closing element so that script descriptor element can use shorter syntaxes `<script ... \>`.
+
+```xml
+<compo>
+	<scripts>
+		<script src="lib/format.js" defer="true"></script>
+	</scripts>
+</compo>
+```
+
+Optionally, script descriptor element can be declared inside a parent for improved readability; anyway, it can be declared in descriptor root as well since build searches for tag `script` on all descendants.
+
+Known W3C Script attributes:
+
+| Attribute | Description |
+|-----------|-------------|
+| type | Script type, always `text/javascript`. If missing, build tool injects this attribute. |
+| async | Load script asynchronously and execute as soon as download is complete. |
+| defer | Load script asynchronously and execute at page completely parsed. |
+| nomodule | Script is not executed on browsers with module support. |
+| nonce | Unique (one time) value used for [Content Security Policy](https://developer.mozilla.org/en-US/docs/Web/HTTP/CSP). |
+| referrerpolicy | Referrer information to send when fetching a script. |
+| crossorigin | Sets the mode of the request to an HTTP CORS request. |
+| integrity | Allows a browser to check the fetched script to ensure that the code is never loaded if the source has been manipulated. |
+
+Beside standard W3C attributes script descriptor supports `embedded` boolean attribute: if true, script content is loaded in place into generated page.
+
+```xml
+	<script src="lib/format.js" embedded="true" />
+```
+
+```html
+<HTML lang="en">
+	<HEAD>
+		<SCRIPT type="text/javascript">FormatFactory = {
+...
+};</SCRIPT>
+	</HEAD>
+	...
+```
+
+## Meta Descriptors
+
+```xml
+<metas>
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0"></meta>
+</metas>
+```
+
+## Resources Group
+Resources groups allow to split a large site into sub-domains, e.g. security domains.
+
+Components can be declared on named resources groups. Build tool uses this group name as context path. For example, error page can be declared on `WEB-INF` group so that it becomes private.
+
+- web-inf/error/error.htm
+```html
+<body>
+	<h1>Error Page</h1>
+</div>
+```
+
+- web-inf/error/error.xml
+```xml
+<page>
+	<group>WEB-INF</group>
+</page>
+```
+
+![](images/site-layout-web-inf.svg)
+
+```xml
+<web-app>
+	<error-page>
+		<location>/WEB-INF/error.htm</location>
+	</error-page>
+</web-app>
+```
