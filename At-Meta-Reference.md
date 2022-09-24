@@ -48,7 +48,7 @@ Here are sample usage cases. Note that at-meta references are text replaced and 
 ```
 
 ```css
-<!-- layout style file -->
+/* layout style file */
 body {
 	/* image reference */
 	background-image: url("@image/page-bg");
