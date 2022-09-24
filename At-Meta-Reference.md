@@ -99,7 +99,7 @@ Variable reference can be used in any component source file, including in variab
 
 There are a number of methods invoked in a chain that creates this recursive variables reference scanning:
 1. source reader discovers a variable reference and delegates reference handler,
-2. reference handler retrieves value from variables instance,
+2. reference handler retrieves value from variables definition file,
 3. invokes references resolver with found value and return resolved value,
 4. references resolver discovers a variable reference and delegates reference handler, back to 2,
 5. repeat 2..4 till entire values tree is resolved.
