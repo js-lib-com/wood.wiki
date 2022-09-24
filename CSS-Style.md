@@ -2,6 +2,50 @@ WOOD recognizes as good practice and uses W3C separation of concerns: HTML files
 
 Layout styles are part of component core file whereas aspect styles are stored on project theme directory. It is not allowed to use aspect styles on component. This clear distinction assure consistent look and avoid style rules specificity misuse and rule conflicts by overwriting.
 
+## Style Namespace
+HTML styling is intrinsically complex. WOOD component based approach breaks complexity in manageable units but is prone to name collision and style overriding. Now, overriding can be on purpose but also by accident and for complex sites can be hard to detect.
+
+In order to avoid accidental overriding WOOD uses namespace for component CSS style file. A namespace is simple an unique name used as element class that prefixes all style rules related to component. Name uniqueness should be ensured by developer but a good practice is to use component script class converted to dash case. For example ro.gnotis.UserPage is converted to ro-gnotis-userpage.
+
+When including child widgets, parent should avoiding using global namespace. Instead every parent section should use namespace on its direct scope. In example below do not use `ro-gnotis-userpage` class on `body` element but to first and last `div` elements.
+
+```ascii
+    +------------------------------+    <body>                                       user-page.css
+    | +--------------------------+ |      <div class="ro-gnotis-userpage">           .ro-gnotis-userpage .header {
+    | | .ro-gnotis-userpage      | |        <div class="header"></div>                 background-color: red;
+    | | +----------------------+ | |      </div>                                     } 
+    | | | .header              | | |       
+    | | +----------------------+ | |      <div wood:widget="lib/list-view"></div>    list-view.css
+    | +--------------------------+ |                                                 .js-widget-listview .header {
+    |                              |      <div class="ro-gnotis-userpage">             background-color: green;
+    | +--------------------------+ |        <div class="footer"></div>               }
+    | | .js-widget-listview      | |      </div>    
+    | | +----------------------+ | |    </body>
+    | | | .header              | | |
+    | | +----------------------+ | |
+    | +--------------------------+ | 
+    |                              |
+    | +--------------------------+ |
+    | | .ro-gnotis-userpage      | | 
+    | +--------------------------+ |
+    +------------------------------+
+```
+
+In depicted context, user page has an header section and include a list view widget somewhere below. List view has its own header. Into generated page, WOOD includes widget style before parent style. This way parent is able to customize widget style, although this technique may be controversial since breaks encapsulation.
+
+Resulting style, after browser processing, may look like:
+
+```css
+.js-widget-listview .header {
+	background-color: green;
+}
+.ro-gnotis-userpage .header {
+	background-color: red;
+}    
+```
+
+If `ro-gnotis-userpage` class would be global on `body` element the parent header style would override list view header and its color would be red instead of green.
+
 ----
 
 A component has private resources that could be referenced from source files. This is true for component style too. A style source can use variables, declared into variables declaration XML files. Also media file references can be used, for example background images. Style variables and media files references are first style pre-processing support.
@@ -50,50 +94,6 @@ header {
 	}
 }
 ```
-
-## Style Namespace
-HTML styling is intrinsically complex. WOOD component based approach breaks complexity in manageable units but is prone to name collision and style overriding. Now, overriding can be on purpose but also by accident and for complex sites can be hard to detect.
-
-In order to avoid accidental overriding WOOD uses namespace for component CSS style file. A namespace is simple an unique name used as element class that prefixes all style rules related to component. Name uniqueness should be ensured by developer but a good practice is to use component script class converted to dash case. For example ro.gnotis.UserPage is converted to ro-gnotis-userpage.
-
-When including child widgets, parent should avoiding using global namespace. Instead every parent section should use namespace on its direct scope. In example below do not use `ro-gnotis-userpage` class on `body` element but to first and last `div` elements.
-
-```ascii
-    +------------------------------+    <body>                                       user-page.css
-    | +--------------------------+ |      <div class="ro-gnotis-userpage">           .ro-gnotis-userpage .header {
-    | | .ro-gnotis-userpage      | |        <div class="header"></div>                 background-color: red;
-    | | +----------------------+ | |      </div>                                     } 
-    | | | .header              | | |       
-    | | +----------------------+ | |      <div wood:widget="lib/list-view"></div>    list-view.css
-    | +--------------------------+ |                                                 .js-widget-listview .header {
-    |                              |      <div class="ro-gnotis-userpage">             background-color: green;
-    | +--------------------------+ |        <div class="footer"></div>               }
-    | | .js-widget-listview      | |      </div>    
-    | | +----------------------+ | |    </body>
-    | | | .header              | | |
-    | | +----------------------+ | |
-    | +--------------------------+ | 
-    |                              |
-    | +--------------------------+ |
-    | | .ro-gnotis-userpage      | | 
-    | +--------------------------+ |
-    +------------------------------+
-```
-
-In depicted context, user page has an header section and include a list view widget somewhere below. List view has its own header. Into generated page, WOOD includes widget style before parent style. This way parent is able to customize widget style, although this technique may be controversial since breaks encapsulation.
-
-Resulting style, after browser processing, may look like:
-
-```css
-.js-widget-listview .header {
-	background-color: green;
-}
-.ro-gnotis-userpage .header {
-	background-color: red;
-}    
-```
-
-If `ro-gnotis-userpage` class would be global on `body` element the parent header style would override list view header and its color would be red instead of green.
 
 ## Style Reader
 Style file reader adds style variants, as media queries sections, to given base style file. This class is used in conjunction with SourceReader, see sample code below. Style reader appends media sections to style file and source reader resolves at-meta references. Both tasks are processed on the fly, while style file content is reading.
