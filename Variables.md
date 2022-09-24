@@ -44,7 +44,7 @@ A variable has a type that constrains the variable value pattern. Currently supp
 | link   | Links references to local or third part resources, mainly for `href` attribute. |
 | string | Plain string values mainly for multi-languages support. |
 | text   | Same as string but allows for HTML format. |
-| tip    | Tool-tip value, usually for elements supporting `title` attribute. |
+| tip    | Tooltip value, usually for elements supporting `title` attribute. |
 
 ### Link Variables
 
@@ -107,7 +107,8 @@ These variables are plain string values.
 </BODY>
 ```
 
-### Tool-tip Variables
+### Tooltip Variables
+Tooltip value, usually for elements supporting `title` attribute.
 
 - page/index/tip.xml
 ```xml
