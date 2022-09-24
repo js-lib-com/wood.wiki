@@ -60,7 +60,7 @@ body {
 
 // HTML text reference
 this.section.innerHTML = "@text/message";
-// audio file reference
+// audio stream reference
 this.audio.src = "@audio/beep";
 ```
 
