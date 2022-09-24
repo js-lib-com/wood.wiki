@@ -5,6 +5,7 @@ For example, variable `@string/title` for a page heading has type _string_ and n
 - page/index/index.htm
 ```html
 <body>
+	<!-- variable reference -->
 	<h1>@string/title</h1>
 </body>
 ```
@@ -23,6 +24,7 @@ Here is a string variables definition file inside the component _page/index_. We
 - page/index/string.xml
 ```xml
 <string>
+	<!-- variable definition -->
 	<title>Index Page</title>
 </string>
 ```
@@ -54,6 +56,7 @@ These variables are plain string values.
 - page/index/string.xml
 ```xml
 <string>
+	<!-- string variable definition -->
 	<title>Index Page</title>
 </string>
 ```
@@ -61,6 +64,7 @@ These variables are plain string values.
 - page/index/index.htm
 ```html
 <body>
+	<!-- string variable reference -->
 	<h1>@string/title</h1>
 </body>
 ```
@@ -77,6 +81,7 @@ These variables are plain string values.
 - page/index/text.xml
 ```xml
 <text>
+	<!-- HTML text definition -->
 	<call-to-action>
 		<h3>Become member of @string/logo-type community.</h3>
 		<ul>
@@ -90,6 +95,7 @@ These variables are plain string values.
 - page/index/index.htm
 ```html
 <body>
+	<!-- HTML text reference -->
 	<section>@text/call-to-action</section>
 </body>
 ```
