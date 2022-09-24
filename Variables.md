@@ -183,3 +183,24 @@ Variants can be used to declare variables definition files for specific locale; 
 </string>
 ```
 
+- page/index/index.htm
+```html
+<body>
+	<!-- string variable reference -->
+	<h1>@string/app-name</h1>
+</body>
+```
+
+- site/en-US/index.htm
+```html
+<BODY>
+	<H1>The Bog App</H1>
+</BODY>
+```
+
+- site/ro-RO/index.htm
+```html
+<BODY>
+	<H1>Aplicația cea mare</H1>
+</BODY>
+```
