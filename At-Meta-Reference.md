@@ -1,6 +1,6 @@
 Component source files may contain at-meta references, for example a variable reference defined into a variables definition file. All at-meta references starts with _at_ character (@), hence the name.
 
-At-meta references have a type and an identity: name or path, separated by slash - `@type/identity`. There are three kinds of at-meta references: variables, resource files and layout parameters references.
+There are three kinds of at-meta references: variables, resource files and layout parameters references. But all have the same [at-meta syntax](#at-meta-syntax): at-meta references have a type and an identity (name or path) separated by slash - `@type/identity`.
 
 ```html
 <body>
@@ -12,18 +12,20 @@ At-meta references have a type and an identity: name or path, separated by slash
 ```
 
 ## at-meta Syntax
-Here is the formal at-meta annotation syntax:
+Here is the formal at-meta reference syntax, for short at-meta syntax:
 
 ```BNF
-at-meta    = AT (meta | AT)
-meta       = reference | parameter
-reference  = resource-type SEP ?(path SEP) name
-parameter  = PARAM SEP name 
+reference = AT type SEP ?(path SEP) name
+path      = 1*CH           ; optional path, for media files only
+name      = 1*CH           ; resource name
+; type is defined in references description table
 
 ; terminal symbols definition
-AT      = "@"       ; at-meta mark
-SEP     = "/"       ; path separator
-PARAM   = "param"   ; layout parameter reference
+AT  = "@"                 ; at-meta annotation mark
+SEP = "/"                 ; reference name separator
+CH  = ALPHA / DIGIT / "-" ; character is US-ASCII alphanumeric and dash
+
+; ALPHA and DIGIT are described by RFC5234, Appendix B.1
 ```
 
 All at-meta types start with _at_ character (@) but everyone has its own syntax; see below sections for details. If _at_ character is to be present into source file content ad litteram need to repeating it, i.e. `@@`.
