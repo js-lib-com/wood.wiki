@@ -16,7 +16,7 @@ Here is the formal at-meta reference syntax, for short at-meta syntax:
 
 ```BNF
 reference = AT type SEP ?(path SEP) name
-path      = 1*CH           ; optional path, for media files only
+path      = 1*CH           ; optional path, for resource files only
 name      = 1*CH           ; reference name, unique in scope
 ; type is defined in references description table
 
