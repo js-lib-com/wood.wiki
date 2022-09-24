@@ -11,7 +11,7 @@ All component files are stored in a single directory; by convention directory na
 | ${compo-name}.js  | [JavaScript](#javascript) | behavior and dynamic layout manipulations |
 | ${compo-name}.xml | [Descriptor](Component-Descriptor) | component properties for generated page customization |
 | \*.xml  | [Variables](Variables) | variables declared with variable reference, e.g. `@string/name` |
-| \*.\*    | [Resources](#resources) | resource files declared with resource references, e.g. @image/icon |
+| \*.\*    | [Resources](At-Meta-Reference#resource-files) | resource files declared with resource references, e.g. @image/icon |
 
 First four file types, those with component name as base name are collectively known as component's core files. Core files plus variables definition files are component's source files. 
 
@@ -180,16 +180,6 @@ document.title = "@string/app-name";
 ```
 
 Core JavaScript file is included automatically into generated page header. Component supports supplementary JavaScript files but they should be declared on component [descriptor](#descriptor) using syntax `<script src="compo/path/script.js" />`. For third party JavaScript files replace _src_ value with full URL.
-
-## Resource Files
-
-| Type | Description |
-|------|-------------|
-| image | Image file stored on server and linked via URLs from source files, be it layout, style or script. |
-| audio | The same as image but with audio content. |
-| video | The same as image but with video content. |
-| font  | Font family file loaded from server and declared by `@font-face` style rule. |
-| file  | Generic file, for example license text file. |
 
 ## Widget
 Widget is a primitive [component](#component) that has only layout file therefore does not require a separated directory. For this reason we commonly refer widget's layout file as _widget file_.
