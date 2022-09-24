@@ -30,8 +30,8 @@ CH  = ALPHA / DIGIT / "-" ; character is US-ASCII alphanumeric and dash
 
 Here are supported reference types:
 
-| Type | Description |
-|------|-------------|
+| Type   | Description |
+|--------|-------------|
 | audio  | The same as image but with audio content. |
 | file   | Generic file, for example license text file. |
 | font   | Font family file loaded from server and declared by `@font-face` style rule. |
@@ -90,7 +90,21 @@ this.audio.src = "@audio/beep";
 ```
 
 ## Processing
-There is a source file reader with at-meta processing; this class is a decorator for a characters stream reader. Beside standard reading it looks on the fly for resource references described by at-meta syntax and invokes external reference handler. Also inject layout parameters when encounter `@param/name` reference.
+There is a source file reader with at-meta processing; this class is a decorator for a characters stream reader. Beside standard reading it looks on the fly for at-meta references and invokes external reference handler.
+
+### Variable Reference
+A [variable](Variables) reference identify a variable defined into a [variables definition file](Variables#definition-file). In this case at-meta reference name uniquely identify the variable into its scope. 
+
+Variable reference can be used in any component source file, including in variables definition files. Is legal for variable values to also contain references; this creates a tree of references that is traversed recursively in depth-first order. 
+
+There are a number of methods invoked in a chain that creates this recursive variables reference scanning:
+1. source reader discovers a variable reference and delegates reference handler,
+2. reference handler retrieves value from variables instance,
+3. invokes references resolver with found value and return resolved value,
+4. references resolver discovers a variable reference and delegates reference handler, back to 2,
+5. repeat 2..4 till entire values tree is resolved.
+
+Note references resolver invocation, at point 3, implements recursive loop level guard.
 
 ### Resource Reference
 Being an at-meta annotation, resource reference syntax uses _at_ character (@) as prefix. Resource reference syntax is the same for both variables and resource files, no mater the source file type where reference is used. Anyway, variables definition files can contain references only to variables.
