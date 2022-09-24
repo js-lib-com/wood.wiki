@@ -121,22 +121,9 @@ Component layouts can contain layout parameters defined by `@param/name` paramet
 ```html
 <!-- child component -->
 <section>
+	<!-- parameter reference -->
 	<h1>@param/title</h1>
 </section>
-```
-
-Here is the formal syntax definition:
-```BNF
-reference = AT PARAM SEP name
-name      = 1*CH            ; parameter name
-
-; terminal symbols definition
-AT    = "@"                 ; at-meta annotation mark
-PARAM = "param"             ; parameter reference 
-SEP   = "/"                 ; reference name separator
-CH    = ALPHA / DIGIT / "-" ; character is US-ASCII alphanumeric and dash
-
-; ALPHA and DIGIT are described by RFC5234, Appendix B.1
 ```
 
 When a component source reader discovers a parameter reference, retrieves named parameter value from layout parameters map and text replace parameter reference with its value. Layout parameters map is initialized beforehand and injected at source file reader instantiation.
@@ -146,6 +133,7 @@ Layout parameters map is initialized from `wood:param="name:value;*"` operator a
 ```html
 <!-- parent component -->
 <body xmlns:wood="js-lib.com/wood">
+	<!-- operator for layout parameters declaration -->
 	<div wood:compo="compo/section" wood:param="title:Section Title"></div>
 </body>
 ```
