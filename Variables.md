@@ -165,7 +165,7 @@ Tooltip value, usually for elements supporting `title` attribute.
 ```
 
 ## Localization
-A variables definition file, like any other project file, supports variants. Remember that variants are file name qualifier that create identically semantic files but differently presented; these qualifiers are separated from file base name using underscore (in WOOD projects underscore is reserved for file qualifiers).
+A variables definition file, like any other project file, supports [variants](File-Variants).
 
 Variants can be used to declare variables definition files for specific locale; for example page/index/string_en-US.xml file for strings using US English.
 
