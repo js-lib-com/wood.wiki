@@ -28,6 +28,20 @@ CH  = ALPHA / DIGIT / "-" ; character is US-ASCII alphanumeric and dash
 ; ALPHA and DIGIT are described by RFC5234, Appendix B.1
 ```
 
+Here are supported reference types:
+
+| Type | Description |
+|------|-------------|
+| audio  | The same as image but with audio content. |
+| file   | Generic file, for example license text file. |
+| font   | Font family file loaded from server and declared by `@font-face` style rule. |
+| image  | Image file stored on server and linked via URLs from source files, be it layout, style or script. |
+| link   | Links references to local or third part resources, mainly for `href` attribute. |
+| string | Plain string values mainly for multi-languages support. |
+| text   | Same as string but allows for HTML format. Text variable value is a HTML fragment that is imported in place of variable reference. For this reason it is valid only in places where child elements are legal. |
+| tip    | Tool-tip value, usually for elements supporting `title` attribute. |
+| video  | The same as image but with video content. |
+
 All at-meta references start with _at_ character (@). If _at_ character is to be present into source file content ad litteram need to repeating it, i.e. `@@`.
 
 Anyway, build tool does silently ignore not recognized at-meta like expressions (starting with _at_ character but of unknown type or not strictly obeying at-meta syntax) so that escaping is necessary only if text matches the syntax described here.
@@ -99,20 +113,6 @@ A resource reference is a pointer from a source file to a resource: [variable](V
 Reference has a resource type and a name - uniquely identifying the resource in its scope. Resource reference scope is the source file defining the reference plus project assets scope.
 
 Regarding resource files, resource reference is a sort of abstract addressing. It does not identify precisely the file; extension and variants are not included into resource file reference name. Also resource file can be stored private into component directory or global into project assets. Anyway, resource file references support sub-directories, for example `@image/icon/logo`.
-
-Here are supported reference types:
-
-| Type | Description |
-|------|-------------|
-| audio  | The same as image but with audio content. |
-| file   | Generic file, for example license text file. |
-| font   | Font family file loaded from server and declared by `@font-face` style rule. |
-| image  | Image file stored on server and linked via URLs from source files, be it layout, style or script. |
-| link   | Links references to local or third part resources, mainly for `href` attribute. |
-| string | Plain string values mainly for multi-languages support. |
-| text   | Same as string but allows for HTML format. Text variable value is a HTML fragment that is imported in place of variable reference. For this reason it is valid only in places where child elements are legal. |
-| tip    | Tool-tip value, usually for elements supporting `title` attribute. |
-| video  | The same as image but with video content. |
 
 Source files can contain references to variables. Is legal for variable values to also contain references; this creates a tree of references that is traversed recursively in depth-first order. There are a number of methods invoked in a chain that creates this recursive reference scanning.
 
