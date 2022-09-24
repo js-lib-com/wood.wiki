@@ -107,38 +107,10 @@ There are a number of methods invoked in a chain that creates this recursive var
 Note that references resolver invocation, at point 3, implements recursive loop level guard.
 
 ### Resource Files
-Being an at-meta annotation, resource reference syntax uses _at_ character (@) as prefix. Resource reference syntax is the same for both variables and resource files, no mater the source file type where reference is used. Anyway, variables definition files can contain references only to variables.
+Regarding resource files, at-meta reference is a sort of abstract addressing. It does not identify precisely the file; extension and variants are not included into resource file reference name. Also resource file can be stored private into component directory or global into project assets. Anyway, resource file references support sub-directories, for example `@image/icon/logo`.
 
-```BNF
-reference = AT type SEP ?(path SEP) name
-path      = 1*CH           ; optional path, for media files only
-name      = 1*CH           ; resource name
-; type is defined in references description table
+Resource file references can be used in any component source file less variables definition files, that can contain references only to variables.
 
-; terminal symbols definition
-AT  = "@"                 ; at-meta annotation mark
-SEP = "/"                 ; reference name separator
-CH  = ALPHA / DIGIT / "-" ; character is US-ASCII alphanumeric and dash
-
-; ALPHA and DIGIT are described by RFC5234, Appendix B.1
-```
-
-A resource reference is a pointer from a source file to a resource: [variable](Variables) or resource file - mostly media files. For example `@string/app-name` is the string variable _app-name_ with value defined into a [variables definition file](Variables#definition-file).
-
-Reference has a resource type and a name - uniquely identifying the resource in its scope. Resource reference scope is the source file defining the reference plus project assets scope.
-
-Regarding resource files, resource reference is a sort of abstract addressing. It does not identify precisely the file; extension and variants are not included into resource file reference name. Also resource file can be stored private into component directory or global into project assets. Anyway, resource file references support sub-directories, for example `@image/icon/logo`.
-
-Source files can contain references to variables. Is legal for variable values to also contain references; this creates a tree of references that is traversed recursively in depth-first order. There are a number of methods invoked in a chain that creates this recursive reference scanning.
-
-1. source reader discovers a variable reference and delegates reference handler,
-2. reference handler retrieves value from variables instance,
-3. invokes references resolver with found value and return resolved value,
-4. references resolver discovers a variable reference and delegates reference handler, back to 2,
-5. repeat 2..4 till entire values tree is resolved.
-
-Note references resolver invocation, at point 3, implements recursive loop level guard.
- 
 ### Layout Parameters
 Component layouts can contain layout parameters defined by `@param/name` parameter reference syntax. For example a child section title provided by parent component.
  
