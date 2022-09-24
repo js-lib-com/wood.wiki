@@ -28,7 +28,7 @@ CH  = ALPHA / DIGIT / "-" ; character is US-ASCII alphanumeric and dash
 ; ALPHA and DIGIT are described by RFC5234, Appendix B.1
 ```
 
-Here are supported reference types:
+Here are supported at-meta reference types:
 
 | Type   | Family    | Description |
 |--------|-----------|-------------|
