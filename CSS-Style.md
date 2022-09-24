@@ -1,3 +1,5 @@
+WOOD recognizes as good practice and uses W3C separation of concerns: HTML files for layout and CSS files for styles. Anyway, WOOD goes a step further and divide styles into _layout styles_ - rules for component layout dimension and position, and _aspect styles_ that deals with application visual aspect also known as _theme_.
+
 A component has private resources that could be referenced from source files. This is true for component style too. A style source can use variables, declared into variables declaration XML files. Also media file references can be used, for example background images. Style variables and media files references are first style pre-processing support.
     
 In sample code `@image/background` is a reference to an image file located into component directory or global assets. By convention media file reference is the file name but without extension. References `@dimen/desktop-width` and `@color/text-color` are variables declared into XML files from component directory or global assets. For a discussion about references see [References](References).
