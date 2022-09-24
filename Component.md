@@ -15,9 +15,9 @@ All component files are stored in a single directory; by convention directory na
 
 First four file types, those with component name as base name are collectively known as component's core files. Core files plus variables definition files are component's source files. 
 
-All source files may contain [at-meta annotations](At-Meta-Annotation):
+All source files may contain [at-meta references](At-Meta-Reference):
 
-| At-Meta Annotation Type | Scope |
+| At-Meta Reference Type  | Scope |
 |-------------------------|-------|
 | references to variables defined into variables definition files | all source files |
 | references to resource files | component core files |
