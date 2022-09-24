@@ -104,7 +104,7 @@ There are a number of methods invoked in a chain that creates this recursive var
 4. references resolver discovers a variable reference and delegates reference handler, back to 2,
 5. repeat 2..4 till entire values tree is resolved.
 
-Note references resolver invocation, at point 3, implements recursive loop level guard.
+Note that references resolver invocation, at point 3, implements recursive loop level guard.
 
 ### Resource Files
 Being an at-meta annotation, resource reference syntax uses _at_ character (@) as prefix. Resource reference syntax is the same for both variables and resource files, no mater the source file type where reference is used. Anyway, variables definition files can contain references only to variables.
