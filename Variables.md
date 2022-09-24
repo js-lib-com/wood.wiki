@@ -184,6 +184,7 @@ On the same component we have two string variable definition files, for en-US an
 - page/index/index_en-US.xml
 ```xml
 <string>
+	<!-- string variable definition for en-US -->
 	<app-name>The Big App</app-name>
 </string>
 ```
@@ -191,6 +192,7 @@ On the same component we have two string variable definition files, for en-US an
 - page/index/index_ro-RO.xml
 ```xml
 <string>
+	<!-- string variable definition for ro-RO -->
 	<app-name>Aplicația cea mare</app-name>
 </string>
 ```
