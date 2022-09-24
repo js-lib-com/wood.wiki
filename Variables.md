@@ -169,6 +169,18 @@ A variables definition file, like any other project file, supports variants. Rem
 
 Variants can be used to declare variables definition files for specific locale; for example page/index/string_en-US.xml file for strings using US English.
 
+Be it a page component with a string variable reference.
+
+- page/index/index.htm
+```html
+<body>
+	<!-- string variable reference -->
+	<h1>@string/app-name</h1>
+</body>
+```
+
+On the same component we have two string variable definition files, for en-US and for ro-RO.
+
 - page/index/index_en-US.xml
 ```xml
 <string>
@@ -183,13 +195,7 @@ Variants can be used to declare variables definition files for specific locale; 
 </string>
 ```
 
-- page/index/index.htm
-```html
-<body>
-	<!-- string variable reference -->
-	<h1>@string/app-name</h1>
-</body>
-```
+Build tool will create two identical sites but with different string content.
 
 - site/en-US/index.htm
 ```html
