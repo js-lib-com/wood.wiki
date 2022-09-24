@@ -197,7 +197,7 @@ On the same component we have two string variable definition files, for en-US an
 </string>
 ```
 
-Build tool will create two identical sites but with different string content.
+Build tool will create two identical sites but with different string content. Note subdirectories `site/en-US/` and `site/ro-RO/`.
 
 - site/en-US/index.htm
 ```html
