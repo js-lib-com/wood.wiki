@@ -1,6 +1,6 @@
 Component source files may contain at-meta references, for example a variable reference defined into a variables definition file. All at-meta references starts with _at_ character (@), hence the name.
 
-There are three kinds of at-meta references: variables, resource files and layout parameters references. But all have the same [at-meta syntax](#at-meta-syntax): at-meta references have a type and an identity (name or path) separated by slash - `@type/identity`.
+There are three kinds of at-meta references: variables, resource files and layout parameters references. But all have the same [at-meta syntax](#at-meta-syntax): at-meta references have a type and a name separated by slash - `@type/name`.
 
 ```html
 <body>
