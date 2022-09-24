@@ -169,4 +169,17 @@ A variables definition file, like any other project file, supports variants. Rem
 
 Variants can be used to declare variables definition files for specific locale; for example page/index/string_en-US.xml file for strings using US English.
 
+- page/index/index_en-US.xml
+```xml
+<string>
+	<app-name>The Big App</app-name>
+</string>
+```
+
+- page/index/index_ro-RO.xml
+```xml
+<string>
+	<app-name>Aplicația cea mare</app-name>
+</string>
+```
 
