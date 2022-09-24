@@ -32,16 +32,16 @@ Here are supported reference types:
 
 | Type   | Family    | Description |
 |--------|-----------|-------------|
-| audio  | resource  | The same as image but with audio content. |
-| file   | resource  | Generic file, for example license text file. |
-| font   | resource  | Font family file loaded from server and declared by `@font-face` style rule. |
-| image  | resource  | Image file stored on server and linked via URLs from source files. |
-| link   | variable  | Links references to local or third part resources, mainly for `href` attribute. |
-| param  | parameter | Layout parameter declared by child component and with value defined by parent. |
-| string | variable  | Plain string values mainly for multi-languages support. |
-| text   | variable  | Same as string but allows for HTML format. |
-| tip    | variable  | Tool-tip value, usually for elements supporting `title` attribute. |
-| video  | resource  | The same as image but with video content. |
+| audio  | resource file    | The same as image but with audio content. |
+| file   | resource file    | Generic file, for example license text file. |
+| font   | resource file    | Font family file loaded from server and declared by `@font-face` style rule. |
+| image  | resource file    | Image file stored on server and linked via URLs from source files. |
+| link   | variable         | Links references to local or third part resources, mainly for `href` attribute. |
+| param  | layout parameter | Layout parameter declared by child component and with value defined by parent. |
+| string | variable         | Plain string values mainly for multi-languages support. |
+| text   | variable         | Same as string but allows for HTML format. |
+| tip    | variable         | Tool-tip value, usually for elements supporting `title` attribute. |
+| video  | resource file    | The same as image but with video content. |
 
 All at-meta references start with _at_ character (@). If _at_ character is to be present into source file content ad litteram need to repeating it, i.e. `@@`.
 
