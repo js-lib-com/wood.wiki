@@ -21,43 +21,54 @@ name      = 1*CH           ; reference name, unique in scope
 ; type is defined in references description table
 
 ; terminal symbols definition
-AT  = "@"                 ; at-meta annotation mark
-SEP = "/"                 ; reference name separator
+AT  = "@"                 ; at-meta reference mark
+SEP = "/"                 ; reference name and optional path separator
 CH  = ALPHA / DIGIT / "-" ; character is US-ASCII alphanumeric and dash
 
 ; ALPHA and DIGIT are described by RFC5234, Appendix B.1
 ```
 
-All at-meta types start with _at_ character (@) but everyone has its own syntax; see below sections for details. If _at_ character is to be present into source file content ad litteram need to repeating it, i.e. `@@`.
+All at-meta references start with _at_ character (@). If _at_ character is to be present into source file content ad litteram need to repeating it, i.e. `@@`.
 
-Anyway, build tool does silently ignore not recognized expressions starting with _at_ character so that escaping is necessary only if text matches the syntax described here.
+Anyway, build tool does silently ignore not recognized at-meta like expressions (starting with _at_ character but of unknown type or not strictly obeying at-meta syntax) so that escaping is necessary only if text matches the syntax described here.
 
-Here are sample usage cases. Note that at-meta annotations are text replaced and where source file syntax requires quotes (") they should be explicitly used.
+Here are sample usage cases. Note that at-meta references are text replaced and where source file syntax requires quotes (") they should be explicitly used.
  
 ```html
+<!-- layout file -->
 <section>
+	<!-- string variable reference -->
 	<h1>@string/title</h1>
+	<!-- image reference and layout parameter reference -->
 	<img src="@image/logo" title="@param/title" />
+	<!-- HTML text reference -->
 	<p>@text/message</p>
 </section>
 ```
 
-```css 
+```css
+<!-- layout style file -->
 body {
+	/* image reference */
 	background-image: url("@image/page-bg");
 }
 ```
 
 ```javascript
-this.setRichText("@text/message");
-this.logo.setSrc("@image/logo");
-this.audioPlayer.play("@audio/beep");
-document.title = "@string/app-name";
+// layout script file
+
+// HTML text reference
+this.section.innerHTML = "@text/message";
+// audio file reference
+this.audio.src = "@audio/beep";
 ```
 
 ```xml
+<!-- string variables definition file -->
 <string>
+	<!-- variable definition -->
 	<app-name>Application</app-name>
+	<!-- definition can include variable reference -->
 	<app-description>@string/app-name description.</app-description>
 </string>
 ```
