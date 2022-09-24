@@ -32,6 +32,7 @@ All at-meta references start with _at_ character (@). If _at_ character is to be
 
 Anyway, build tool does silently ignore not recognized at-meta like expressions (starting with _at_ character but of unknown type or not strictly obeying at-meta syntax) so that escaping is necessary only if text matches the syntax described here.
 
+## Samples
 Here are sample usage cases. Note that at-meta references are text replaced and where source file syntax requires quotes (") they should be explicitly used.
  
 ```html
