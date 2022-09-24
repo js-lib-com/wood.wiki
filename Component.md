@@ -170,7 +170,7 @@ WOOD uses plain ECMA Script to define component behavior and for dynamic manipul
 
 Component behavior is mainly implemented using event handlers registered to browser scripting engine whereas layout manipulation is achieved via the CSS classes. Whenever reasonable, developer is advised to avoid direct assignment of the CSS styles and to refrain from direct DOM manipulation.
 
-JavaScript files are component source files and supports all [at-meta annotations](At-Meta-Annotation) less layout parameter reference.
+JavaScript files are component source files and supports all [at-meta references](At-Meta-Reference), less layout parameter reference.
 
 ```javascript
 this.section.innerHTML = "@text/message";
@@ -182,7 +182,7 @@ document.title = "@string/app-name";
 Core JavaScript file is included automatically into generated page header. Component supports supplementary JavaScript files but they should be declared on component [descriptor](#descriptor) using syntax `<script src="compo/path/script.js" />`. For third party JavaScript files replace _src_ value with full URL.
 
 ## Variables
-Variables hold name/value pairs that can be referenced from component source files. In addition to having a name, variable belongs to a type; so to fully refer a variable one need to know both type and name. Variables references are defined using [meta annotations](At-Meta-Annotation#resource-reference) syntax.
+Variables hold name/value pairs that can be referenced from component source files. In addition to having a name, variable belongs to a type; so to fully refer a variable one need to know both type and name. Variables references are defined using [at-meta references](At-Meta-References) syntax.
 
 For example, variable `@string/title` for a page heading, text replaced by build tool with variable value declared into a (variables definition file)[#variable-definition-file]. 
 
