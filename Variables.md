@@ -50,6 +50,29 @@ A variable has a type that constrains the variable value pattern. Currently supp
 
 ### Link Variables
 
+- page/index/string.xml
+```xml
+<link>
+	<!-- link variable definition -->
+	<account>account.htm</account>
+</link>
+```
+
+- page/index/index.htm
+```html
+<body>
+	<!-- anchor with link variable reference -->
+	<a href="@link/account">@string/account</a>
+</body>
+```
+
+- site/index.htm
+```html
+<BODY>
+	<A href="account.htm">Account</A>
+</BODY>
+```
+
 ### String Variables
 These variables are plain string values.
 
