@@ -92,7 +92,7 @@ this.audio.src = "@audio/beep";
 ## Processing
 There is a source file reader with at-meta processing; this class is a decorator for a characters stream reader. Beside standard reading it looks on the fly for at-meta references and invokes external reference handler.
 
-### Variable Reference
+### Variables
 A [variable](Variables) reference identify a variable defined into a [variables definition file](Variables#definition-file). In this case at-meta reference name uniquely identify the variable into its scope. 
 
 Variable reference can be used in any component source file, including in variables definition files. Is legal for variable values to also contain references; this creates a tree of references that is traversed recursively in depth-first order. 
@@ -106,7 +106,7 @@ There are a number of methods invoked in a chain that creates this recursive var
 
 Note references resolver invocation, at point 3, implements recursive loop level guard.
 
-### Resource Reference
+### Resource Files
 Being an at-meta annotation, resource reference syntax uses _at_ character (@) as prefix. Resource reference syntax is the same for both variables and resource files, no mater the source file type where reference is used. Anyway, variables definition files can contain references only to variables.
 
 ```BNF
