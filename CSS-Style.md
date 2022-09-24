@@ -1,4 +1,6 @@
-WOOD recognizes as good practice and uses W3C separation of concerns: HTML files for layout and CSS files for styles. Anyway, WOOD goes a step further and divide styles into _layout styles_ - rules for component layout dimension and position, and _aspect styles_ that deals with application visual aspect also known as _theme_.
+WOOD recognizes as good practice and uses W3C separation of concerns: HTML files for layout and CSS files for styles. Anyway, WOOD goes a step further and divide styles into _layout styles_ - rules for component layout dimension and position, and _aspect styles_ that deals with application visual aspect also known as theme.
+
+Layout styles are part of component core file whereas aspect styles are stored on project theme directory. It is not allowed to use aspect styles on component.
 
 A component has private resources that could be referenced from source files. This is true for component style too. A style source can use variables, declared into variables declaration XML files. Also media file references can be used, for example background images. Style variables and media files references are first style pre-processing support.
     
