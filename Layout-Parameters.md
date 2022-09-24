@@ -1,4 +1,4 @@
-A reusable component, template or child component, can be designed for in place component customization. For that it defines named value placeholders using parameter references - `@param/name`. Layout parameter references are a type of [at-meta annotation](At-Meta-Annotation).
+A reusable component, template or child component, can be designed for in place component customization. For that it defines named value placeholders using parameter references - `@param/name`. Layout parameter references are a type of [at-meta reference](At-Meta-Reference).
 
 Parameter reference is text replaced by build tool and can be defined anywhere XML allows a text to appear.
 
