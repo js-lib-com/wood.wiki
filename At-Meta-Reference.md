@@ -139,3 +139,5 @@ Layout parameters map is initialized from `wood:param="name:value;*"` operator a
 ```
 
 Parent component should define values for all parameter references, using wood:param="name:value;*" [operator](Operator#layout-parameters). Is parent component responsibility to match parameter names and number. Order is not relevant.
+
+See [Layout Parameters](Layout-Parameters) for details.
