@@ -90,7 +90,7 @@ this.audio.src = "@audio/beep";
 ```
 
 ## Processing
-There is a source file reader with at-meta references processing; this class is a decorator for a characters stream reader. Beside standard reading it looks on the fly for at-meta references and invokes external reference handler.
+There is a source file reader with at-meta references processing; this class is a decorator for a characters stream reader. Beside standard reading it looks on the fly for at-meta references and text replace them with resolved values.
 
 ### Variables
 A [variable](Variables) reference identify a variable defined into a [variables definition file](Variables#definition-file). In this case at-meta reference name uniquely identify the variable into its scope. 
