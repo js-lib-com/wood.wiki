@@ -1,4 +1,4 @@
-Component source files may contain meta references, for example a variable reference defined into a variables definition file. All at-meta references starts with _at_ character (@), hence the name.
+Component source files may contain at-meta references, for example a variable reference defined into a variables definition file. All at-meta references starts with _at_ character (@), hence the name.
 
 At-meta references have a type and an identity: name or path, separated by slash - `@type/identity`. There are three kinds of at-meta references: variables, resource files and layout parameters references.
 
