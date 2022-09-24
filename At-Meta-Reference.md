@@ -35,7 +35,7 @@ Here are supported reference types:
 | audio  | resource  | The same as image but with audio content. |
 | file   | resource  | Generic file, for example license text file. |
 | font   | resource  | Font family file loaded from server and declared by `@font-face` style rule. |
-| image  | resource  | Image file stored on server and linked via URLs from source files, be it layout, style or script. |
+| image  | resource  | Image file stored on server and linked via URLs from source files. |
 | link   | variable  | Links references to local or third part resources, mainly for `href` attribute. |
 | param  | parameter | Layout parameter declared by child component and with value defined by parent. |
 | string | variable  | Plain string values mainly for multi-languages support. |
