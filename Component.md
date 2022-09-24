@@ -10,7 +10,7 @@ All component files are stored in a single directory; by convention directory na
 | ${compo-name}.css | [Layout Style](#layout-style) | CSS styles regarding component layout |
 | ${compo-name}.js  | [JavaScript](#javascript) | behavior and dynamic layout manipulations |
 | ${compo-name}.xml | [Descriptor](Component-Descriptor) | component properties for generated page customization |
-| \*.xml  | [Variables](#variables) | variables declared with variable reference, e.g. `@string/name` |
+| \*.xml  | [Variables](Variables) | variables declared with variable reference, e.g. `@string/name` |
 | \*.\*    | [Resources](#resources) | resource files declared with resource references, e.g. @image/icon |
 
 First four file types, those with component name as base name are collectively known as component's core files. Core files plus variables definition files are component's source files. 
@@ -180,33 +180,6 @@ document.title = "@string/app-name";
 ```
 
 Core JavaScript file is included automatically into generated page header. Component supports supplementary JavaScript files but they should be declared on component [descriptor](#descriptor) using syntax `<script src="compo/path/script.js" />`. For third party JavaScript files replace _src_ value with full URL.
-
-## Variables
-Variables hold name/value pairs that can be referenced from component source files. In addition to having a name, variable belongs to a type; so to fully refer a variable one need to know both type and name. Variables references are defined using [at-meta references](At-Meta-References) syntax.
-
-For example, variable `@string/title` for a page heading, text replaced by build tool with variable value declared into a (variables definition file)[#variable-definition-file]. 
-
-```html
-<body>
-	<h1>@string/title</h1>
-</body>
-```
-
-A variables has a scope; its name is private to a component. Is legal for variables from different component to have the same name. Anyway, project asset variables are global. Value retrieving logic attempts first to get variable value from component variables and only if value miss tries project asset variables. Also, when locale is requested, attempt first to retrieve that locale and if not found uses default.
-
-Currently supported types are listed below.
-
-| Type | Description |
-|------|-------------|
-| string | Plain string values mainly for multi-languages support |
-| text   | Same as string but allows for HTML format. Text variable value is a HTML fragment that is imported in place of variable reference. For this reason it is valid only in places where child elements are legal. |
-| color  | A reusable color, mainly for styles. Color format is that defined by CSS standard. |
-| dimen  | A style dimension or position. It is a numeric value and units with format defined by CSS standard. |
-| link   | Links references to local or third part resources, mainly for `href` attribute. |
-| tip    | Tool-tip value, usually for elements supporting `title` attribute. |
-
-## Variables Definition File
-[Variables](#variables) referenced by component sources should be defined into a _variables definition file_.
 
 ## Resource Files
 
