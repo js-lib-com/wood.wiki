@@ -7,7 +7,7 @@ An [WOOD](#wood) [component](#component) can include child components in a tree 
 Aggregation is an OOP term whereas in WOOD parlance is known as inclusion.
 
 ### at-meta Reference
-Component source files can contain references to variables, resource files and layout parameters, all using the same [at-meta Syntax](#at-meta-syntax).
+Component source files can contain references to variables, resource files and layout parameters, all using the same [at-meta Syntax](#at-meta-syntax), from where the name is derived.
 
 ### at-meta Syntax
 Syntax using _at_ character ('@') as prefix for references declarations. It is used on component's source files to declare references to variables, resource files and layout parameters. For example `@string/app-name` is the string variable _app-name_ with value defined into a [variables definition file](#variables-definition-file).
