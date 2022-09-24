@@ -10,37 +10,6 @@ body {
 }
 ```
 
-WOOD supports styles mixin or inclusssion. Mixin allows for style reusing: declare generic style rules with a name in a styles variable XML file and insert where appropriate. In below example `window` style rules from `styles.xml` are inserted into `compo.css`.
-
-- compo.css
-```css
-header {
-	position: absolute;
-	@style/window
-	text-align: center;
-}
-```
-    
-- styles.xml
-```xml
-<window>
-	<background-color>@color/page-header-bg</background-color>
-	<width>50%</width>
-	<height>@dimen/page-header-height</height>
-</window>
-```
-After processing resulting style file will look like:
-
-```css
-header {
-	position: absolute;
-	background-color: @color/page-header-bg;
-	width: 50%;
-	height: @dimen/page-header-height; 
-	text-align: center;
-}
-```
-
 There is also support for responsive design, styles based on media queries - for now only viewport width. A style file can have variant, for example, `compo_w800.css`. When processed, content from that file is appended to base `page.css` in a media query block for `max-width` of 800px.
 
 In example, base style has center text align and styles for devices less than 800px uses left align.
