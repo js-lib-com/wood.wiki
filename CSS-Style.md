@@ -5,7 +5,31 @@ Layout styles are part of component core file whereas aspect styles are stored o
 ## Style Namespace
 CSS styling is intrinsically complex. WOOD component based approach breaks complexity in manageable units but is prone to name collision and style overriding. Now, overriding can be on purpose but also by accident and for complex sites can be hard to detect.
 
-In order to avoid accidental overriding WOOD uses namespace for component CSS style file. A namespace is simple an unique name used as element class that prefixes all style rules related to component. Name uniqueness should be ensured by developer but a good practice is to use component script class converted to dash case. For example ro.gnotis.UserPage is converted to ro-gnotis-userpage.
+In order to avoid accidental overriding WOOD uses namespace for component CSS style file. A namespace is simple an unique name used as CSS class that prefixes all style rules related to component. Name uniqueness should be ensured by developer, perhaps based on components hierarchy.
+
+```html
+<body class="ro-gnotis-userpage" xmlns:wood="js-lib.com/wood">
+	<div class="header"></div>
+
+	<div wood:compo="lib/list-view"></div>
+
+	<div class="footer"></div>
+</body>
+```
+
+```html
+<body xmlns:wood="js-lib.com/wood">
+	<div class="ro-gnotis-userpage">
+		<div class="header"></div>
+	</div>
+
+	<div wood:compo="lib/list-view"></div>
+
+	<div class="ro-gnotis-userpage">
+		<div class="footer"></div>
+	</div>    
+</body>
+```
 
 When including child widgets, parent should avoiding using global namespace. Instead every parent section should use namespace on its direct scope. In example below do not use `ro-gnotis-userpage` class on `body` element but to first and last `div` elements.
 
