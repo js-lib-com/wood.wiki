@@ -1,4 +1,4 @@
-Web components, as used by WOOD tools are based on W3C custom elements that allows for standard HTML elements extension and custom tag name registering. See [Using Custom Elements](https://developer.mozilla.org/en-US/docs/Web/Web_Components/Using_custom_elements) from MDN.
+W3C has a suite of technologies allowing to create reusable custom elements, named _Web Components_. On this suite there is an API named _Custom Elements_ that help in creating new tags with custom behavior, somewhat similar with WOOD component. See [Using Custom Elements](https://developer.mozilla.org/en-US/docs/Web/Web_Components/Using_custom_elements) from MDN.
 
 Usual way to declare a custom element is to use a self-executing anonymous function. By W3C convention, custom elements name should be a compound name and have at least one dash.
 - lib/nav-separator.js
