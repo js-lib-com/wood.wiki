@@ -7,6 +7,7 @@ CSS styling is intrinsically complex. WOOD component based approach breaks compl
 
 In order to avoid accidental overriding WOOD uses namespace for component CSS style file. A namespace is simple an unique name used as CSS class that prefixes all style rules related to component. Name uniqueness should be ensured by developer, perhaps based on components hierarchy.
 
+- page/index/index.htm
 ```html
 <body class="page-index" xmlns:wood="js-lib.com/wood">
 	<div class="header"></div>
@@ -15,6 +16,20 @@ In order to avoid accidental overriding WOOD uses namespace for component CSS st
 
 	<div class="footer"></div>
 </body>
+```
+
+- page/index/index.css
+```css
+.page-index .header {
+	background-color: red;
+}
+```
+
+- lib/list-view/list-view.css
+```css
+.page-index .header {
+	background-color: green;
+}
 ```
 
 ```html
