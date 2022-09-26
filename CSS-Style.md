@@ -2,6 +2,8 @@ WOOD recognizes as good practice and uses W3C separation of concerns: HTML files
 
 Layout styles are part of component core file whereas aspect styles are stored on project theme directory. It is not allowed to use aspect styles on component. This clear distinction assure consistent look and avoid style rules specificity misuse and rule conflicts by overwriting.
 
+## Page Inclusion Order
+
 ## Style Namespace
 CSS styling is intrinsically complex. WOOD component based approach breaks complexity in manageable units but is prone to name collision and style overriding. Now, overriding can be on purpose but also by accident and for complex sites can be hard to detect.
 
