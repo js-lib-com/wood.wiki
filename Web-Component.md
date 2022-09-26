@@ -14,16 +14,6 @@ Usual way to declare a custom element is to use a self-executing anonymous funct
 })();
 ```
 
-- lib/nav-separator.xml
-```xml
-<compo>
-    <groupId>com.js-lib.web</groupId>
-    <artifactId>nav-separator</artifactId>
-    <version>1.0</version>
-    <description>Add an empty space on 'nav' element for menu items grouping.</description>
-</compo>
-```
-
 From WOOD perspective custom elements are exactly the same as the built-in ones. A custom element can be used in any WOOD component: parent or child, template or content. Anyway, need to explicitly include the script into WOOD component descriptor.
 
 - page/index/index.xml
