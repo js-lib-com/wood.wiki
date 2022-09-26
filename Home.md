@@ -90,25 +90,6 @@ And here is the resulting page:
 	</section>
 </body>
 ```
-## Web Components
-W3C has a suite of technologies allowing to create reusable custom elements, named _Web Components_. On this suite there is an API named _Custom Elements_ that help in creating new tags with custom behavior, somewhat similar with WOOD component.
-
-- script/nav-separator.js
-```javascript
-(function () {
-    class NavSeparator extends HTMLElement {
-        constructor() {
-            super();
-        }
-    }
-
-    customElements.define("nav-separator", NavSeparator);
-})();
-```
-
-Key difference is that web component uses JavaScript to define HTML layout and related CSS styles whereas WOOD component follows separation of concern and uses separated files. So more files per WOOD component and separated directory instead a single file for W3C web component.
-
-Major web component advantage is that it can be embedded into any HTML file; need only to include the script into page. Anyway, is acceptable for web component to use external style file and media resources in which case they should be included too.
 
 ## Conclusion
 To sum-up, WOOD tools uses major object oriented features:
