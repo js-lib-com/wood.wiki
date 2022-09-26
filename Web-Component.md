@@ -28,7 +28,7 @@ This way is enough to include the script and newly defined custom tag name is re
 - page/index/index.xml
 ```xml
 <page>
-	<script src="lib/table-view.js"></script>
+	<script src="lib/nav-separator.js"></script>
 </page>
 ```
 
