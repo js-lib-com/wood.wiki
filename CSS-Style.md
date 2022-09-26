@@ -9,7 +9,7 @@ In order to avoid accidental overriding WOOD uses namespace for component CSS st
 
 - page/index/index.htm
 ```html
-<body class="page-index" xmlns:wood="js-lib.com/wood">
+<body class="index" xmlns:wood="js-lib.com/wood">
 	<div class="header"></div>
 
 	<div wood:compo="lib/list-view"></div>
@@ -20,7 +20,7 @@ In order to avoid accidental overriding WOOD uses namespace for component CSS st
 
 - page/index/index.css
 ```css
-.page-index .header {
+.index .header {
 	background-color: red;
 }
 ```
