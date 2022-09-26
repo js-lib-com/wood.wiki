@@ -24,7 +24,8 @@ Usual way to declare a custom element is to use a self-executing anonymous funct
 </compo>
 ```
 
-This way is enough to include the script and newly defined custom tag name is ready to use.
+From WOOD perspective custom elements are exactly the same as the built-in ones. A custom element can be used in any WOOD component: parent or child, template or content. Anyway, need to explicitly include the script into WOOD component descriptor.
+
 - page/index/index.xml
 ```xml
 <page>
