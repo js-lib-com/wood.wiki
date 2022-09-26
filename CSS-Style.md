@@ -25,9 +25,14 @@ In order to avoid accidental overriding WOOD uses namespace for component CSS st
 }
 ```
 
+- lib/list-view/list-view.htm
+```html
+<div class="list-view"></div>
+```
+
 - lib/list-view/list-view.css
 ```css
-.page-index .header {
+.list-view .header {
 	background-color: green;
 }
 ```
