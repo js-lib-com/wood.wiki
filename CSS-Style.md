@@ -10,7 +10,7 @@ Style files syntax is _almost_ standard CSS, including [variables](https://devel
 
 It is _almost_ because of media files references; media file path is not known till build is performed - which depends on target site directories structure, and is not possible to include media files by file path. For a discussion about references see [Resource References](At-Meta-Reference#resource-files).
     
-In sample code `@image/background` is a reference to an image file located into component directory or global assets. By convention media file reference is the file name but without extension. References `@dimen/desktop-width` and `@color/text-color` are variables declared into XML files from component directory or global assets. For a discussion about references see [References](References).
+In sample code `@image/background` is a reference to an image file located into component directory or global assets. By convention media file reference is the file name but without extension.
 
 ```css
 body {
