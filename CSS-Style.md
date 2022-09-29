@@ -7,7 +7,7 @@ Layout styles are part of component core file whereas aspect styles are stored o
 ## Media Queries
 Media queries allow for different layout styles based on device properties, for example screen width and height. For that, a block of CSS rules are controlled by an expression like `@media screen and (min-width:1200px)`; browser will process CSS rules only if device fulfill media query, in example screen wider than 1200px. For details see [Media Queries](https://developer.mozilla.org/en-US/docs/Web/CSS/Media_Queries).
 
-WOOD allows to split media queries styles on style [file variants](File-Variants) with custom alias, for example `page/index/index_portrait.css`.  
+WOOD allows to split media queries styles on style [file variants](File-Variants) with custom alias, for example `page/index/index_portrait.css`. In order to use a media query file variant it should be declared on project descriptor, _media-query_ element; _alias_ attribute is the file variant and _expression_ attribute is media feature always related to _screen_ media type.
 
 ```xml
 <project>
