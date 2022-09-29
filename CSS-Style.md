@@ -122,7 +122,6 @@ In order to avoid accidental overriding WOOD recommend using namespace for compo
 	<div class="header"></div>
 	<!-- child component inclusion -->
 	<div wood:compo="lib/list-view"></div>
-	<div class="footer"></div>
 </body>
 ```
 
@@ -137,7 +136,9 @@ In order to avoid accidental overriding WOOD recommend using namespace for compo
 - lib/list-view/list-view.htm
 ```html
 <!-- child component layout -->
-<div class="list-view"></div>
+<div class="list-view">
+	<div class="header"></div>
+</div>
 ```
 
 - lib/list-view/list-view.css
@@ -154,7 +155,7 @@ Because WOOD includes child style before parent - see [inclusion order](#page-in
 .list-view .header {
 	width: 200px;
 }
-.index-page .header {
+.index .header {
 	width: 400px;
 }    
 ```
