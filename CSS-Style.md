@@ -13,6 +13,8 @@ When browser loads the page, CSS files order mater because CSS styles allow for 
 
 The second WOOD rule is to include project theme styles __before__ component layout styles. This one is to avoiding overriding layout styles by global theme styles.
 
+And rule number three is to include third party styles __first__ in order to avoiding overriding project own styles.
+
 1. external links defined by project descriptor
 2. [links](Component-Descriptor#link-descriptors) defined by page component descriptor
 3. reset.css from project themes, if any
