@@ -9,7 +9,7 @@ To sum up, in a WOOD project we can find CSS style files in one of the two place
 ## Page Inclusion Order
 While aggregating components into site pages build tool takes care to collect style files, usually in a separated directory but this depends on target site directories structure. Also, on generated pages header uses [external resource link](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/link) to include related style files.
 
-When browser loads the page, CSS files order mater because CSS styles allow for rule overriding. One WOOD rule of thumb when processing styles is to always include parent component styles __after__ child styles. This is to avoid children overriding parent styles by accident.
+When browser loads the page, CSS files order mater because CSS styles allow for rule overriding. The first rule of thumb when processing styles is to always include parent component styles __after__ child styles. This is to avoid children overriding parent styles by accident.
 
 The second WOOD rule is to include project theme styles __before__ component layout style. This one is to avoiding overriding layout styles by global theme styles.
 
