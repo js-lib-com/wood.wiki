@@ -15,7 +15,16 @@ In sample code `@image/background` is a reference to an image file located into 
 
 ```css
 body {
+	/* media file reference */
 	background-image: url(@image/background);
+}
+```
+
+Build tool replaces media file references with file path relative to current style file location into target site.
+
+```css
+body {
+	background-image: url(../media/background.png);
 }
 ```
 
