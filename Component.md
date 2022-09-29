@@ -130,7 +130,7 @@ body {
 }
 ```
 
-For details see [Responsive Design](Responsive-Design).
+For details see [Media Queries](CSS-Style#media-queries).
 
 ### CSS Variables
 CSS variables, also knows as [custom properties](https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_custom_properties), are supported by component layout styles. Usually variables are declared on _var.css_ file from [project theme](Project#theme-styles) directory on `:root` pseudo-class. Its probably a good idea to keep variables grouped by types.
