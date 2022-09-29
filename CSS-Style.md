@@ -1,5 +1,3 @@
-ON WORKING
-
 WOOD recognizes as good practice and uses W3C separation of concerns: HTML files for layout and CSS files for styles. Anyway, WOOD goes a step further and divide styles into _layout styles_ - rules for component layout dimension and position, and _aspect styles_ that deals with application visual aspect also known as theme.
 
 Layout styles are part of component core file whereas aspect styles are stored on project theme directory. It is not allowed to use aspect styles on component. This clear distinction assure consistent look and avoid style rules specificity misuse and rule conflicts by overwriting.
@@ -205,32 +203,3 @@ header {
 	}
 }
 ```
-
-## Style Reader
-Style file reader adds style variants, as media queries sections, to given base style file. This class is used in conjunction with SourceReader, see sample code below. Style reader appends media sections to style file and source reader resolves at-meta references. Both tasks are processed on the fly, while style file content is reading.
-
-Be it a component `res/page` with a base style file `res/page/page.css`. Also, component has two style file variants, namely `res/page/page_w1200.css` and `res/page/page_w800.css`.
-
-```
-FilePath styleFile = project.getFile("res/page/page.css");
-Files.copy(new SourceReader(new StyleReader(styleFile)), ...
-```
-
-Resulting style file would be something like snippet below. First <code>body</code> rule set is from base style file `res/page/page.css` whereas the other two are from style variants, `res/page/page_w1200.css` respective `res/page/page_w800.css`. Please notice relation between file path variant and `max-width` expression from media query.
-
-```css
-body {
-	width: 1000px;
-}
-
-@media screen and (max-width:1200px) {
-	body {
-		width: 600px;
-	}
-}
-
-@media screen and (max-width:800px) {
-	body {
-		width: 400px;
-	}
-}
