@@ -17,8 +17,8 @@ The second WOOD rule is to include project theme styles __before__ component lay
 2. [links](Component-Descriptor#link-descriptors) defined by page component
 3. reset.css from project themes, if any
 4. fx.css from project themes, if any
-5. rest of theme styles - theme styles are in no particular order since they are independent of each other
-6. component styles - first use child styles then the parent ones
+5. rest of [theme styles](Project#theme-styles) - theme styles are in no particular order since they are independent of each other
+6. component [layout styles](Component#layout-style) - first use child styles then the parent ones
 
 ## Media Queries
 Media queries allow for different layout styles based on device properties, for example screen width and height. For that, a block of CSS rules are controlled by an expression like `@media screen and (min-width:1200px)`; browser will process CSS rules only if device fulfill media query, in example screen wider than 1200px. For details see [Media Queries](https://developer.mozilla.org/en-US/docs/Web/CSS/Media_Queries).
