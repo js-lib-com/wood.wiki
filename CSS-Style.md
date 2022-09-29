@@ -6,7 +6,17 @@ To sum up, in a WOOD project we can find CSS style files in one of the two place
 - _layout styles_ on [component](Component#layout-style) directories,
 - _aspect styles_ on [project theme](Project#theme-styles) directory.
 
-Style files syntax is _almost_ standard CSS, including [variables](https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_custom_properties) and [calc function](https://developer.mozilla.org/en-US/docs/Web/CSS/calc).
+Style files syntax is _almost_ standard CSS, including [variables](https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_custom_properties) and [calc function](https://developer.mozilla.org/en-US/docs/Web/CSS/calc). 
+
+It is _almost_ because of media files references; media file path is not known till build is performed - which depends on target site directories structure, and is not possible to include media files by file path. For a discussion about references see [References](References).
+    
+In sample code `@image/background` is a reference to an image file located into component directory or global assets. By convention media file reference is the file name but without extension. References `@dimen/desktop-width` and `@color/text-color` are variables declared into XML files from component directory or global assets. For a discussion about references see [References](References).
+
+```css
+body {
+	background-image: url(@image/background);
+}
+```
 
 ## Page Inclusion Order
 While aggregating components into site pages build tool takes care to collect style files, usually in a separated directory but this depends on target site directories structure. Also, on generated pages header uses [external resource link](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/link) to include related style files.
