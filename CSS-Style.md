@@ -113,7 +113,7 @@ body {
 ## Style Namespace
 CSS styling is intrinsically complex. WOOD component based approach breaks complexity in manageable units but is prone to name collision and style overriding. Now, overriding can be on purpose but also by accident and for complex sites can be hard to detect.
 
-In order to avoid accidental overriding WOOD uses namespace for component CSS style file. A namespace is simple an unique name used as CSS class that prefixes all style rules related to component. Name uniqueness should be ensured by developer, perhaps based on components hierarchy.
+In order to avoid accidental overriding WOOD recommend using namespace for component CSS style file. A namespace is simple an unique name used as CSS class that prefixes all style rules related to component. Name uniqueness should be ensured by developer, perhaps based on components hierarchy.
 
 - page/index/index.htm
 ```html
