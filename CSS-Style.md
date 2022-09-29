@@ -2,8 +2,7 @@ WOOD recognizes as good practice and uses W3C separation of concerns: HTML files
 
 Layout styles are part of component core file whereas aspect styles are stored on project theme directory. It is not allowed to use aspect styles on component. This clear distinction assure consistent look and avoid style rules specificity misuse and rule conflicts by overwriting.
 
-## Styles Structure
-In a WOOD project we can find CSS style file in one of the two places:
+To sum up, in a WOOD project we can find CSS style file in one of the two places:
 - _layout styles_ on [component](Component#layout-style) directories,
 - _aspect styles_ on [project theme](Project#theme-styles) directory.
 
