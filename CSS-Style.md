@@ -20,7 +20,7 @@ body {
 }
 ```
 
-Build tool replaces media file references with file path relative to current style file location into target site.
+Build tool replaces media file references with file path, relative to current style file location into target site.
 
 ```css
 body {
