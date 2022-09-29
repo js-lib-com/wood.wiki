@@ -11,7 +11,7 @@ While aggregating components into site pages build tool takes care to collect st
 
 When browser loads the page, CSS files order mater because CSS styles allow for rule overriding. The first rule of thumb when processing styles is to always include parent component styles __after__ child styles. This is to avoid children overriding parent styles by accident.
 
-The second WOOD rule is to include project theme styles __before__ component layout style. This one is to avoiding overriding layout styles by global theme styles.
+The second WOOD rule is to include project theme styles __before__ component layout styles. This one is to avoiding overriding layout styles by global theme styles.
 
 ## Media Queries
 Media queries allow for different layout styles based on device properties, for example screen width and height. For that, a block of CSS rules are controlled by an expression like `@media screen and (min-width:1200px)`; browser will process CSS rules only if device fulfill media query, in example screen wider than 1200px. For details see [Media Queries](https://developer.mozilla.org/en-US/docs/Web/CSS/Media_Queries).
