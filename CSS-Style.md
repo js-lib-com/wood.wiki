@@ -5,6 +5,9 @@ WOOD recognizes as good practice and uses W3C separation of concerns: HTML files
 Layout styles are part of component core file whereas aspect styles are stored on project theme directory. It is not allowed to use aspect styles on component. This clear distinction assure consistent look and avoid style rules specificity misuse and rule conflicts by overwriting.
 
 ## Media Queries
+Media queries allow for different layout styles based on device properties, for example screen width and height. For that, a block of CSS rules are controlled by a media query expression like `@media screen and (min-width:1200px)`; browser will process CSS rules only if device fulfill media query expression, in example screen wider than 1200px.
+
+It is possible cu split media queries styles on style file variants with custom alias declared on project descriptor...
 
 ```xml
 <project>
