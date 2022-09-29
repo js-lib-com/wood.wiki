@@ -45,7 +45,7 @@ Here is summarized styles inclusion order:
 2. [links](Component-Descriptor#link-descriptors) to component and third party style files, defined by page component descriptor
 3. reset.css from project themes, if any
 4. fx.css from project themes, if any
-5. rest of [theme styles](Project#theme-styles) - theme styles are in no particular order since they are independent of each other
+5. the rest of the [theme styles](Project#theme-styles) - theme styles are in no particular order since they are independent of each other
 6. component [layout styles](Component#layout-style) - first use child styles then the parent ones
 
 Reset and effect style files are optional.
