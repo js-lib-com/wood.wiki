@@ -1,4 +1,4 @@
-WOOD recognizes as good practice and uses W3C separation of concerns: HTML files for layout and CSS files for styles. Anyway, WOOD goes a step further and divide styles into _layout styles_ - rules for component layout dimension and position, and _aspect styles_ that deals with application visual aspect also known as theme.
+WOOD recognizes as good practice and uses W3C separation of concerns: HTML files for layout description and CSS files for styles. Anyway, WOOD goes a step further and divide styles into _layout styles_ - rules for component layout dimension and position, and _aspect styles_ that deals with application visual aspect also known as theme.
 
 Layout styles are part of component core file whereas aspect styles are stored on project theme directory. It is not allowed to use aspect styles on component. This clear distinction assure consistent look and avoid style rules specificity misuse and rule conflicts by overwriting.
 
