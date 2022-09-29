@@ -9,7 +9,7 @@ To sum up, in a WOOD project we can find CSS style files in one of the two place
 ## Page Inclusion Order
 While aggregating components into site pages build tool takes care to collect style files, usually in a separated directory but this depends on target site directories structure. Also, on generated pages header uses [external resource link](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/link) to include related style files.
 
-When loading the page CSS files order mater because CSS styles allow for rule overriding. WOOD rule of thumb when processing styles is to always include parent component styles __after__ child styles.
+When browser loads the page, CSS files order mater because CSS styles allow for rule overriding. WOOD rule of thumb when processing styles is to always include parent component styles __after__ child styles.
 
 ## Media Queries
 Media queries allow for different layout styles based on device properties, for example screen width and height. For that, a block of CSS rules are controlled by an expression like `@media screen and (min-width:1200px)`; browser will process CSS rules only if device fulfill media query, in example screen wider than 1200px. For details see [Media Queries](https://developer.mozilla.org/en-US/docs/Web/CSS/Media_Queries).
