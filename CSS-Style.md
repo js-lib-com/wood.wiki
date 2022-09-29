@@ -13,6 +13,7 @@ It is deemed _almost_ because of media files references; media file path is not 
     
 In sample code `@image/background` is a reference to an image file located into component directory or global assets. By convention media file reference is the file name but without extension.
 
+- page/index/index.css
 ```css
 body {
 	/* media file reference */
@@ -22,8 +23,10 @@ body {
 
 Build tool replaces media file references with file path, relative to current style file location into target site.
 
+- site/style/page_index.css
 ```css
 body {
+	/* media file path relative to style file location */
 	background-image: url(../media/background.png);
 }
 ```
