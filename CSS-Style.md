@@ -117,32 +117,46 @@ In order to avoid accidental overriding WOOD uses namespace for component CSS st
 
 - page/index/index.htm
 ```html
+<!-- parent component layout -->
 <body class="index" xmlns:wood="js-lib.com/wood">
 	<div class="header"></div>
-
+	<!-- child component inclusion -->
 	<div wood:compo="lib/list-view"></div>
-
 	<div class="footer"></div>
 </body>
 ```
 
 - page/index/index.css
 ```css
+/* parent component style */
 .index .header {
-	background-color: red;
+	width: 400px;
 }
 ```
 
 - lib/list-view/list-view.htm
 ```html
+<!-- child component layout -->
 <div class="list-view"></div>
 ```
 
 - lib/list-view/list-view.css
 ```css
+/* child component style */
 .list-view .header {
-	background-color: green;
+	width: 200px;
 }
+```
+
+Because WOOD includes child style before parent - see [inclusion order](#page-inclusion-order), resulting style, after browser processing, may look like:
+
+```css
+.list-view .header {
+	width: 200px;
+}
+.index-page .header {
+	width: 400px;
+}    
 ```
 
 ```html
