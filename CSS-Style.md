@@ -59,7 +59,7 @@ Into generated page - _site/index.htm_, beside aggregating HTML layout, there ar
 <HTML>
 	<HEAD>
 		<!-- theme styles, in no particular order -->
-		<LINK href="style/theme_body.css" rel="stylesheet" type="text/css" />
+		<LINK href="style/theme_page.css" rel="stylesheet" type="text/css" />
 		<LINK href="style/theme_list-view.css" rel="stylesheet" type="text/css" />
 		<!-- layout styles, child before parent, recursively -->
 		<LINK href="style/compo_list-view.css" rel="stylesheet" type="text/css" />
