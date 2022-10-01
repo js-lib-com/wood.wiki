@@ -6,36 +6,11 @@ To sum up, in a WOOD project we can find CSS style files in one of the two place
 - _layout styles_ on [component](Component#layout-style) directories,
 - _aspect styles_ on [project theme](Project#theme-styles) directory.
 
-Component layout style describe dimensions and positions for its child elements. A parent component ...
-
 To facilitate third party libraries integration styles can be included into generated pages directly from third party servers using full URL. Also is possible to download third party style files and include into WOOD project into arbitrary directory, perhaps _lib_. For that, third party styles should be declared into project or component descriptors.
 
-## Syntax
-Style files syntax is _almost_ standard CSS, including [variables](https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_custom_properties) and [calc function](https://developer.mozilla.org/en-US/docs/Web/CSS/calc). 
-
-It is deemed _almost_ because of media files references; media file path is not known till build is performed - which depends on target site directories structure, and is not possible to include media files by file path. For a discussion about references see [References](At-Meta-Reference).
-    
-In sample code `@image/background` is a reference to an image file located into component directory or global assets. By convention media file reference is the file name but without extension.
-
-- page/index/index.css
-```css
-body {
-	/* media file reference */
-	background-image: url(@image/background);
-}
-```
-
-Build tool replaces media file references with file path, relative to current style file location into target site.
-
-- site/style/page_index.css
-```css
-body {
-	/* media file path relative to style file location */
-	background-image: url(../media/background.png);
-}
-```
-
 ## Sample
+
+Component layout style describe dimensions and positions for its child elements. A parent component ...
 
 - page/index/index.htm
 ```html
@@ -76,6 +51,31 @@ body {
 		<DIV class="list-view"></DIV>
 	</BODY>
 </HTML>
+```
+
+## Syntax
+Style files syntax is _almost_ standard CSS, including [variables](https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_custom_properties) and [calc function](https://developer.mozilla.org/en-US/docs/Web/CSS/calc). 
+
+It is deemed _almost_ because of media files references; media file path is not known till build is performed - which depends on target site directories structure, and is not possible to include media files by file path. For a discussion about references see [References](At-Meta-Reference).
+    
+In sample code `@image/background` is a reference to an image file located into component directory or global assets. By convention media file reference is the file name but without extension.
+
+- page/index/index.css
+```css
+body {
+	/* media file reference */
+	background-image: url(@image/background);
+}
+```
+
+Build tool replaces media file references with file path, relative to current style file location into target site.
+
+- site/style/page_index.css
+```css
+body {
+	/* media file path relative to style file location */
+	background-image: url(../media/background.png);
+}
 ```
 
 ## Page Inclusion Order
