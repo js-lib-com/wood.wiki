@@ -39,11 +39,23 @@ Component layout style describe dimensions and positions for its child elements.
 .list-view { ... }
 ```
 
+- theme/page.css
+```css
+body { ... }
+```
+
+- theme/list-view.css
+```css
+.list-view { ... }
+```
+
 ```html
 <HTML>
 	<HEAD>
+		<!-- theme styles, in no particular order -->
 		<LINK href="style/theme_body.css" rel="stylesheet" type="text/css" />
-		<!-- another theme styles -->
+		<LINK href="style/theme_list-view.css" rel="stylesheet" type="text/css" />
+		<!-- layout styles, child before parent, recursively -->
 		<LINK href="style/compo_list-view.css" rel="stylesheet" type="text/css" />
 		<LINK href="style/page_index.css" rel="stylesheet" type="text/css" />
 	</HEAD>
