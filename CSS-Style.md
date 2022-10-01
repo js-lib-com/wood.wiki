@@ -42,7 +42,7 @@ Lets consider a page component _page/index_ with a child component _compo/list-v
 
 - page/index/index.htm
 ```html
-<!-- parent component layout -->
+<!-- page component layout -->
 <body xmlns:wood="js-lib.com/wood">
 	<!-- child component inclusion -->
 	<div wood:compo="compo/list-view"></div>
