@@ -35,6 +35,49 @@ body {
 }
 ```
 
+## Sample
+
+- page/index/index.htm
+```html
+<!-- parent component layout -->
+<body class="index" xmlns:wood="js-lib.com/wood">
+	<!-- child component inclusion -->
+	<div wood:compo="compo/list-view"></div>
+</body>
+```
+
+- page/index/index.css
+```css
+/* parent component style */
+.index  { ... }
+```
+
+- compo/list-view/list-view.htm
+```html
+<!-- child component layout -->
+<div class="list-view"> ... </div>
+```
+
+- compo/list-view/list-view.css
+```css
+/* child component style */
+.list-view { ... }
+```
+
+```html
+<HTML>
+	<HEAD>
+		<LINK href="style/theme_body.css" rel="stylesheet" type="text/css" />
+		<!-- another theme styles -->
+		<LINK href="style/compo_list-view.css" rel="stylesheet" type="text/css" />
+		<LINK href="style/page_index.css" rel="stylesheet" type="text/css" />
+	</HEAD>
+	<BODY class="index">
+		<DIV class="list-view"></DIV>
+	</BODY>
+</HTML>
+```
+
 ## Page Inclusion Order
 While aggregating components into site pages build tool takes care to collect style files, usually in a separated directory but this depends on target site directories structure. Also, on generated pages header uses [external resource link](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/link) to include related style files.
 
