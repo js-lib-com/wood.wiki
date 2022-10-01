@@ -100,7 +100,19 @@ Into generated page - _site/index.htm_, beside aggregating HTML layout, there ar
 ```
 
 ## Project Theme
-Component styles deal only with layout properties like child elements dimensions and positions. All other rules, more or less related to visual aspect, are grouped into separated style files, global per all site pages, named project theme. These theme files are stored in a dedicated directory, usually named _theme_ but configurable on project descriptor.
+Component styles deal only with layout properties like child elements dimensions and positions. All other rules, more or less related to visual aspect, are grouped into separated style files, global per all site pages, named project theme. These theme files are stored in a dedicated directory, usually named _theme_, configurable on project descriptor.
+
+For related applications, that uses similar look and feel, theme styles can be reused. It is possible to import the project theme. After import there is the option to customize theme styles or to always rely on import updates.
+
+If there are more theme files, is not allowed to split a component theme on multiple files. The rule is to not created dependencies between theme files. This way theme files are included into generated pages in no particular order, see [styles inclusion order](#page-inclusion-order).
+
+On project theme directory there are also three auxiliary (optional) files, included in all site pages in listed order:
+
+| File        | Name           | Description |
+|-------------|----------------|-------------|
+| var.css     | CSS Variables  | CSS variables assigned to :root pseudo element |
+| default.css | Default Styles | Also known as styles reset, contain initial values for all graphical elements |
+| fx.css      | CSS Animation  | Rules for CSS animations |
 
 ## Third Party Styles
 When working with third party libraries that provide style files need to explicitly declare them. This is true for both third party styles linked from third party servers or downloaded into project.
