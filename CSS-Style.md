@@ -52,7 +52,7 @@ body { ... }
 .list-view { ... }
 ```
 
-Beside aggregating HTML layout, generated page process external resource link elements for style file inclusion. See [styles inclusion order](#page-inclusion-order).
+Into generated page, beside aggregating HTML layout, there are external resource link elements for style file inclusion. See [styles inclusion order](#page-inclusion-order).
 
 - site/index.htm
 ```html
