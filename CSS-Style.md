@@ -10,12 +10,10 @@ To facilitate third party libraries integration styles can be included into gene
 
 ## Sample
 
-Component layout style describe dimensions and positions for its child elements. A parent component ...
-
 - page/index/index.htm
 ```html
 <!-- parent component layout -->
-<body class="index" xmlns:wood="js-lib.com/wood">
+<body xmlns:wood="js-lib.com/wood">
 	<!-- child component inclusion -->
 	<div wood:compo="compo/list-view"></div>
 </body>
@@ -24,7 +22,7 @@ Component layout style describe dimensions and positions for its child elements.
 - page/index/index.css
 ```css
 /* parent component style */
-.index  { ... }
+body { ... }
 ```
 
 - compo/list-view/list-view.htm
@@ -33,11 +31,14 @@ Component layout style describe dimensions and positions for its child elements.
 <div class="list-view"> ... </div>
 ```
 
+Child component layout style describe dimensions and positions for its child elements.
+
 - compo/list-view/list-view.css
 ```css
-/* child component style */
 .list-view { ... }
 ```
+
+Project theme styles contains only _aspect_ rules related to fonts, colors, opacity, round border, etc. It is not allowed to use _layout_ rules into theme styles, e.g. width or height.
 
 - theme/page.css
 ```css
@@ -49,6 +50,9 @@ body { ... }
 .list-view { ... }
 ```
 
+Beside aggregating HTML layout, generated page process external resource link elements for style file inclusion. See [styles inclusion order](#styles-inclusion-order).
+
+- site/index.htm
 ```html
 <HTML>
 	<HEAD>
@@ -59,7 +63,7 @@ body { ... }
 		<LINK href="style/compo_list-view.css" rel="stylesheet" type="text/css" />
 		<LINK href="style/page_index.css" rel="stylesheet" type="text/css" />
 	</HEAD>
-	<BODY class="index">
+	<BODY>
 		<DIV class="list-view"></DIV>
 	</BODY>
 </HTML>
