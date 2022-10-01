@@ -97,7 +97,7 @@ Parent component should define values for all parameter references, using `wood:
 
 For pure separation of concerns and avoiding styles conflict, WOOD does not allow to include visual (aspect) CSS styles into component style file. These rules should be managed by theme styles, global per application.
 
-When aggregate components, build tool takes care to also process related style files automatically. Anyway, if working with third party libraries need to explicitly declare third party styles into component descriptor.
+When aggregate components, build tool takes care to also process related style files automatically. Anyway, if working with third party libraries need to explicitly declare third party styles into [component descriptor](Component-Descriptor#link-descriptors).
 
 Lets consider a page component _page/index_ with a child component _compo/list-view_. Page component has a layout file _page/index/index.htm_ and a style file _page/index/index.css_.
 
