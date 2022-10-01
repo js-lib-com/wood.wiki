@@ -110,9 +110,42 @@ On project theme directory there are also three auxiliary (optional) files, incl
 
 | File        | Name           | Description |
 |-------------|----------------|-------------|
-| var.css     | CSS Variables  | CSS variables assigned to :root pseudo element |
+| var.css     | [CSS Variables](#css-variables)  | CSS variables assigned to :root pseudo element |
 | default.css | Default Styles | Also known as styles reset, contain initial values for all graphical elements |
 | fx.css      | CSS Animation  | Rules for CSS animations |
+
+### CSS Variables
+CSS variables, also knows as [custom properties](https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_custom_properties), are supported by component layout styles. Usually variables are declared on _var.css_ file from [project theme](Project#theme-styles) directory on `:root` pseudo-class. Its probably a good idea to keep variables grouped by types.
+
+- theme/var.css
+```css
+/** dimensions */
+:root {
+	--bar-height: 3rem;
+	...
+}
+
+/** font sizes */
+:root {
+	--font-size: 15px;
+	...
+}
+
+/** colors */
+:root {
+	--danger-color: #d94d48;
+	...
+}
+```
+
+CSS variables can be referred only from CSS style files, with standard syntax `var(--variable)` and is text replaced by browser.
+
+- template/page/page.css
+```css
+.top-menu {
+	height: var(--bar-height);
+}
+```
 
 ### Custom Font
 Custom font files are stored also on project theme directory. For example _Segoe_ fonts file downloaded from open source fonts is stored into _theme/segoe.woff_ file. This font file is a resource that can be references from a style file using [at-meta reference](At-Meta-Reference).
