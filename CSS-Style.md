@@ -80,9 +80,9 @@ Considering example [Component Styles](#component-styles), developer needs to cr
 ```xml
 <page>
 	<!-- third party styles downloaded into lib directory -->
-	<link rel="stylesheet" href="lib/toolbar.css"></link>
+	<link href="lib/toolbar.css"></link>
 	<!-- third party styles loaded from third party server -->
-	<link rel="stylesheet" href="https://bootstrap.com/bootstrap.css"></link>
+	<link href="https://bootstrap.com/bootstrap.css"></link>
 </page>
 ```
 
