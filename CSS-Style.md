@@ -42,7 +42,7 @@ When browser loads the page, CSS files order mater because CSS styles allow for 
 
 The second WOOD rule is to include project theme styles __before__ component layout styles. This one is to avoiding overriding layout styles by global theme styles.
 
-And rule number three is to include third party styles __first__ in order to avoid overriding project own styles. This applies to both styles loaded from third party servers via full URL or style files downloaded and included into project.
+And rule number three is to include third party styles __first__, in order to avoid overriding project own styles. This applies to both styles loaded from third party servers via full URL or style files downloaded and included into project.
 
 Here is summarized styles inclusion order:
 1. third party style files, defined by project descriptor
