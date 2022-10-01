@@ -93,44 +93,56 @@ Parent component should define values for all parameter references, using `wood:
 ```
 
 ## Layout Style
-[Component layout](#html-layout) file defines overall structure but the actual dimensions and positions of constituent graphical elements is described into separator CSS file.
+[Component layout](#html-layout) file defines overall structure but the actual dimensions and positions of constituent graphical elements is described into component style file.
 
 For pure separation of concerns and avoiding styles conflict, WOOD does not allow to include visual (aspect) CSS styles into component style file. These rules should be managed by theme styles, global per application.
 
-### Responsive Design
-WOOD style files supports [variants](File-Variants) for media queries used to adapt component layout to the screen sizes, technique known as [responsive design](https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Responsive_Design).
+When aggregate components, build tool takes care to also process related style files automatically. Anyway, if working with third party libraries need to explicitly declare third party styles into component descriptor.
 
-A style file can have variant, for example, `template/page/page_w1200.csss`. When processed, content from that file is appended to base `template/page/page.css` in a media query block. Both file variant and media query expression are defined on [project descriptor](Project#media-queries).
+Lets consider a page component _page/index_ with a child component _compo/list-view_. Page component has a layout file _page/index/index.htm_ and a style file _page/index/index.css_.
 
-- template/page/page.css
-```css
-body {
-	width: 1000px;
-}
+- page/index/index.htm
+```html
+<body xmlns:wood="js-lib.com/wood">
+	<div wood:compo="compo/list-view"></div>
+</body>
 ```
 
-- template/page/page_w1200.csss 
+Page component layout style describe dimensions and positions for its child elements. It is not allowed to use _aspect_ rules into page component style file.
+
+- page/index/index.css
 ```css
-body {
-	width: 600px;
-}
+body { ... }
 ```
 
-Resulting style file will merge both base and variant style files with media query prefix for styles from variant. The exact expression used for media query is defined into [project media queries](Project#media-queries) section, in example `max-width:1200px`, and always uses `screen` media type.
+Child component _compo/list-view_ has a layout file _compo/list-view/list-view.htm_ and a style file _compo/list-view/list-view.css_.
 
-```css
-body {
-	width: 1000px;
-}
-
-@media screen and (max-width:1200px) {
-body {
-	width: 600px;
-}
-}
+- compo/list-view/list-view.htm
+```html
+<div class="list-view"> ... </div>
 ```
 
-For details see [Media Queries](CSS-Style#media-queries).
+Child component layout style describe dimensions and positions for its child elements. It is not allowed to use _aspect_ rules into component style file.
+
+- compo/list-view/list-view.css
+```css
+.list-view { ... }
+```
+Into generated page - _site/index.htm_, beside aggregating HTML layout, there are external resource link elements for style file inclusion. See [styles inclusion order](#page-inclusion-order). Style links are inferred automatically by build tool based on component relations.
+
+- site/index.htm
+```html
+<HTML>
+	<HEAD>
+		<!-- layout styles, child before parent, recursively -->
+		<LINK href="style/compo_list-view.css" rel="stylesheet" type="text/css" />
+		<LINK href="style/page_index.css" rel="stylesheet" type="text/css" />
+	</HEAD>
+	<BODY>
+		<DIV class="list-view"></DIV>
+	</BODY>
+</HTML>
+```
 
 ## JavaScript
 WOOD uses plain ECMA Script to define component behavior and for dynamic manipulation of the component layout. There is no restriction on version as long it is supported by target browsers.
