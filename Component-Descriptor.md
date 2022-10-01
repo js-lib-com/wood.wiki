@@ -43,7 +43,7 @@ Here is a summary of currently implemented properties, by tag.
 | title       | Page Title       | Title injected into generated page header, <title> element. |
 
 ## Link Descriptors
-A link descriptor is a reference to an external resource, usually third party style files but not limited to. 
+A link descriptor is a reference to an external resource, usually __third party style__ files but not limited to. 
 
 A third party style file can be included remotely, from third party servers or can be downloaded and included as project file, perhaps in a _lib_ directory. Consequently _href_ attribute can be local file path, always relative to project root, or third party full URL.
 
