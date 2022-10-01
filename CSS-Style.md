@@ -11,7 +11,7 @@ To facilitate third party libraries integration styles can be included into gene
 ## Component Styles
 Regarding styles developer need only to create components style files and to import / adjust / create project theme. Component style file describe layout rules whereas project theme describe visuals. 
 
-When aggregate components, build tool takes case to also process related style files automatically. Anyway, if working with [third party libraries](#third-party-styles) need to explicitly declare third party styles into component descriptor.
+When aggregate components, build tool takes care to also process related style files automatically. Anyway, if working with [third party libraries](#third-party-styles) need to explicitly declare third party styles into component descriptor.
 
 - page/index/index.htm
 ```html
