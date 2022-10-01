@@ -115,7 +115,9 @@ On project theme directory there are also three auxiliary (optional) files, incl
 | fx.css      | CSS Animation  | Rules for CSS animations |
 
 ### Custom Font
-Custom font files are stored also on project theme directory. For example _Segoe_ fonts file downloaded from open source fonts is stored into _theme/segoe.woff_ file. Also we have a _theme/font.css_ style file that declare fonts family using `@font/segoe` font reference. In this case _segoe_ reference name match base name for _theme/segoe.woff_ file.
+Custom font files are stored also on project theme directory. For example _Segoe_ fonts file downloaded from open source fonts is stored into _theme/segoe.woff_ file. This font file is a resource that can be references from a style file using (at-meta reference)[At-Meta-Reference].
+
+Also we have a _theme/font.css_ style file that declare fonts family using `@font/segoe` font reference. In this case _segoe_ reference name matches base name for _theme/segoe.woff_ font file.
 
 - theme/font.css
 ```css
