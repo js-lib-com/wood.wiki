@@ -6,6 +6,8 @@ To sum up, in a WOOD project we can find CSS style files in one of the two place
 - _layout styles_ on [component](Component#layout-style) directories,
 - _aspect styles_ on [project theme](Project#theme-styles) directory.
 
+To facilitate third party libraries integration styles can be included into generated pages directly from third party servers using full URL. Also is possible to download third party style files and include into WOOD project into arbitrary directory, perhaps _lib_. For that, third party styles should be declared into project or component descriptors.
+
 ## Syntax
 Style files syntax is _almost_ standard CSS, including [variables](https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_custom_properties) and [calc function](https://developer.mozilla.org/en-US/docs/Web/CSS/calc). 
 
