@@ -19,19 +19,21 @@ To facilitate third party libraries integration styles can be included into gene
 </body>
 ```
 
+Page component layout style describe dimensions and positions for its child elements.
+
 - page/index/index.css
 ```css
-/* parent component style */
 body { ... }
 ```
 
+Child component _compo/list-view_ has a layout file _compo/list-view/list-view.htm_ and a style file _compo/list-view/list-view.css_.
+
 - compo/list-view/list-view.htm
 ```html
-<!-- child component layout -->
 <div class="list-view"> ... </div>
 ```
 
-Child component layout style describe dimensions and positions for its child elements.
+Child component layout style describe dimensions and positions for its child elements. It is not allowed to use _aspect_ rules into component style file.
 
 - compo/list-view/list-view.css
 ```css
