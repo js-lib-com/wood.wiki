@@ -34,7 +34,7 @@ body {
 ```
 
 ## Component Styles
-Regarding styles, developer need only to create components style files and to import / adjust / create [project theme](Project#theme-styles). Component style file describe layout rules whereas project theme describe visuals. 
+Regarding styles, developer need only to create components style files and to import / adjust / create [project theme](#project-theme). Component style file describe layout rules whereas project theme describe visuals. 
 
 When aggregate components, build tool takes care to also process related style files automatically, including merging [media queries](#media-queries). Anyway, if working with [third party libraries](#third-party-styles) need to explicitly declare third party styles into component descriptor.
 
@@ -100,6 +100,8 @@ Into generated page - _site/index.htm_, beside aggregating HTML layout, there ar
 	</BODY>
 </HTML>
 ```
+
+## Project Theme
 
 ## Third Party Styles
 When working with third party libraries that provide style files need to explicitly declare them. This is true for both third party styles linked from third party servers or downloaded into project.
