@@ -131,8 +131,6 @@ Child component layout style describe dimensions and positions for its child ele
 
 Into generated page - _site/index.htm_, beside aggregating HTML layout, there are external resource link elements for style file inclusion. Style links are inferred automatically by build tool based on component relations.
 
-See [CSS Style](CSS-Style) for details.
-
 - site/index.htm
 ```html
 <HTML>
@@ -146,6 +144,8 @@ See [CSS Style](CSS-Style) for details.
 	</BODY>
 </HTML>
 ```
+
+See [CSS Style](CSS-Style) for details.
 
 ## JavaScript
 WOOD uses plain ECMA Script to define component behavior and for dynamic manipulation of the component layout. There is no restriction on version as long it is supported by target browsers.
