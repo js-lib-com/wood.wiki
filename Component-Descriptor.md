@@ -63,7 +63,7 @@ Relation attribute _rel_ is optional if its value is _stylesheet_.
 
 Optionally, link descriptor element can be declared inside a parent for improved readability, for example _links_; anyway, it can be declared anywhere since build tool searches for `link` tag on all descendants.
 
-Note that link elements order maters. It will be preserved when included into generated page header. Anyway, all links declared on component descriptor are included __before__ component core style.
+Note that link elements order maters; it will be preserved when included into generated page header. All links declared on component descriptor are included __before__ component core style, see [styles inclusion order](CSS-Style#page-inclusion-order).
 
 - site/index.htm
 ```html
