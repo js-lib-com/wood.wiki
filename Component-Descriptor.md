@@ -63,8 +63,11 @@ Note that link elements order maters. It will be preserved when included into ge
 ```html
 <HTML>
 	<HEAD>
+		<!-- link descriptors in the order from component descriptor -->
 		<LINK href="style/page-index_toolbar.css" rel="stylesheet" type="text/css" />
 		<LINK href="https://bootstrap.com/bootstrap.css" rel="stylesheet" type="text/css" />
+		...
+		<!-- component layout style included automatically -->
 		<LINK href="style/page_index.css" rel="stylesheet" type="text/css" />
 	</HEAD>
 </HTML>
