@@ -9,6 +9,9 @@ To sum up, in a WOOD project we can find CSS style files in one of the two place
 To facilitate third party libraries integration styles can be included into generated pages directly from third party servers using full URL. Also is possible to download third party style files and include into WOOD project into arbitrary directory, perhaps _lib_. For that, third party styles should be declared into project or component descriptors.
 
 ## Component Styles
+Regarding styles, in a WOOD project developer need only to create components style files and to import / adjust / create project theme. Component style file describe layout rules whereas project theme describe visuals. 
+
+When aggregate components, build tool takes case to also process related style files automatically. Anyway, if working with [third party libraries](#third-party-styles) need to explicitly declare third party styles into component descriptor.
 
 - page/index/index.htm
 ```html
