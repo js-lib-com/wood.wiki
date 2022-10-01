@@ -38,13 +38,11 @@ Regarding styles, developer need only to create components style files and to im
 
 When aggregate components, build tool takes care to also process related style files automatically, including merging [media queries](#media-queries). Anyway, if working with [third party libraries](#third-party-styles) need to explicitly declare third party styles into component descriptor.
 
-Lets consider a page component _page/index_ with a child component _compo/list-view_.
+Lets consider a page component _page/index_ with a child component _compo/list-view_. Page component has a layout file _page/index/index.htm_ and a style file _page/index/index.css_.
 
 - page/index/index.htm
 ```html
-<!-- page component layout -->
 <body xmlns:wood="js-lib.com/wood">
-	<!-- child component inclusion -->
 	<div wood:compo="compo/list-view"></div>
 </body>
 ```
