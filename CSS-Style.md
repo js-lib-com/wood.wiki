@@ -42,17 +42,18 @@ When browser loads the page, CSS files order mater because CSS styles allow for 
 
 The second WOOD rule is to include project theme styles __before__ component layout styles. This one is to avoiding overriding layout styles by global theme styles.
 
-And rule number three is to include third party styles __first__ in order to avoiding overriding project own styles. 
+And rule number three is to include third party styles __first__ in order to avoiding overriding project own styles. This applies to both styles loaded from third party servers via full URL or style files downloaded and included into project.
 
 Here is summarized styles inclusion order:
-1. meta links to project and third party style files, defined by project descriptor
-2. meta [links](Component-Descriptor#link-descriptors) to component and third party style files, defined by page component descriptor
-3. reset.css from project themes, if any
-4. fx.css from project themes, if any
-5. the rest of the [theme styles](Project#theme-styles) - theme styles are in no particular order since they are independent of each other
-6. component [layout styles](Component#layout-style) - first use child styles then the parent ones
+1. third party style files, defined by project descriptor
+2. third party style files, defined by page [component descriptor](Component-Descriptor#link-descriptors)
+3. CSS variables _var.css_ from project themes, if any
+4. default styles, aka styles reset, _default.css_ from project themes, if any
+5. CSS animation _fx.css_ from project themes, if any
+6. the rest of the [theme styles](Project#theme-styles) - theme styles are in no particular order since they are independent of each other
+7. component [layout styles](Component#layout-style) - first use child styles then the parent ones
 
-Reset and effect style files are optional.
+CSS variables, default styles and animation style files are optional.
 
 ## Media Queries
 Media queries allow for different layout styles based on device properties, for example screen width and height. For that, a block of CSS rules are controlled by an expression like `@media screen and (min-width:1200px)`; browser will process CSS rules only if device fulfill media query, in example screen wider than 1200px. For details see [Media Queries](https://developer.mozilla.org/en-US/docs/Web/CSS/Media_Queries).
