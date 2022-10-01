@@ -43,13 +43,19 @@ Here is a summary of currently implemented properties, by tag.
 | title       | Page Title       | Title injected into generated page header, <title> element. |
 
 ## Link Descriptors
-A link descriptor is a reference to an external resource, usually style files but not limited to. Hyper-reference -  _href_, attribute can be local file path, always relative to project root or third party, in which case hyper-reference is a full URL.
+A link descriptor is a reference to an external resource, usually third party style files but not limited to. 
+
+A third party style file can be included remotely, from third party servers or can be downloaded and included as project file, perhaps in a _lib_ directory. Consequently _href_ attribute can be local file path, always relative to project root, or third party full URL.
+
+Relation attribute _rel_ is optional if its value is _stylesheet_. 
 
 - page/index/index.xml
 ```xml
 <compo>
 	<links>
-		<link rel="stylesheet" href="page/index/toolbar.css"></link>
+		<!-- third party styles downloaded into lib directory -->
+		<link rel="stylesheet" href="lib/toolbar.css"></link>
+		<!-- third party styles loaded from third party server -->
 		<link rel="stylesheet" href="https://bootstrap.com/bootstrap.css"></link>
 	</links>
 </compo>
@@ -63,8 +69,8 @@ Note that link elements order maters. It will be preserved when included into ge
 ```html
 <HTML>
 	<HEAD>
-		<!-- link descriptors in the order from component descriptor -->
-		<LINK href="style/page-index_toolbar.css" rel="stylesheet" type="text/css" />
+		<!-- third party styles in the order from link descriptors -->
+		<LINK href="style/lib_toolbar.css" rel="stylesheet" type="text/css" />
 		<LINK href="https://bootstrap.com/bootstrap.css" rel="stylesheet" type="text/css" />
 		...
 		<!-- component layout style included automatically -->
