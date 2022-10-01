@@ -128,7 +128,10 @@ Child component layout style describe dimensions and positions for its child ele
 ```css
 .list-view { ... }
 ```
-Into generated page - _site/index.htm_, beside aggregating HTML layout, there are external resource link elements for style file inclusion. See [styles inclusion order](#page-inclusion-order). Style links are inferred automatically by build tool based on component relations.
+
+Into generated page - _site/index.htm_, beside aggregating HTML layout, there are external resource link elements for style file inclusion. Style links are inferred automatically by build tool based on component relations.
+
+See [CSS Style](CSS-Style) for details.
 
 - site/index.htm
 ```html
