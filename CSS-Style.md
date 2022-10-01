@@ -114,6 +114,19 @@ On project theme directory there are also three auxiliary (optional) files, incl
 | default.css | Default Styles | Also known as styles reset, contain initial values for all graphical elements |
 | fx.css      | CSS Animation  | Rules for CSS animations |
 
+### Custom Font
+
+- theme/font.css
+```css
+@font-face {
+	font-family: 'Segoe';
+	font-style: normal;
+	font-weight: normal;
+	src: local('Segoe'), url('@font/segoe') format('woff');
+}
+```
+
+
 ## Third Party Styles
 When working with third party libraries that provide style files need to explicitly declare them. This is true for both third party styles linked from third party servers or downloaded into project.
 
