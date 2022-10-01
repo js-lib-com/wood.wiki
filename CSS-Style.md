@@ -51,7 +51,7 @@ Here is summarized styles inclusion order:
 4. default styles, aka styles reset, _default.css_ from project themes, if any
 5. CSS animation _fx.css_ from project themes, if any
 6. the rest of the [theme styles](Project#theme-styles) - theme styles are in no particular order since they are independent of each other
-7. component [layout styles](Component#layout-style) - first use child styles then the parent ones
+7. component [layout styles](Component#layout-style) - first include child styles then the parent ones
 
 CSS variables, default styles and animation style files are optional.
 
