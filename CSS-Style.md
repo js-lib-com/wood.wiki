@@ -8,7 +8,7 @@ To sum up, in a WOOD project we can find CSS style files in one of the two place
 
 To facilitate third party libraries integration styles can be included into generated pages directly from third party servers using full URL. Also is possible to download third party style files and include into WOOD project into arbitrary directory, perhaps _lib_. For that, third party styles should be declared into project or component descriptors.
 
-## Sample
+## Component Styles
 
 - page/index/index.htm
 ```html
@@ -58,6 +58,39 @@ Into generated page - _site/index.htm_, beside aggregating HTML layout, there ar
 ```html
 <HTML>
 	<HEAD>
+		<!-- theme styles, in no particular order -->
+		<LINK href="style/theme_page.css" rel="stylesheet" type="text/css" />
+		<LINK href="style/theme_list-view.css" rel="stylesheet" type="text/css" />
+		<!-- layout styles, child before parent, recursively -->
+		<LINK href="style/compo_list-view.css" rel="stylesheet" type="text/css" />
+		<LINK href="style/page_index.css" rel="stylesheet" type="text/css" />
+	</HEAD>
+	<BODY>
+		<DIV class="list-view"></DIV>
+	</BODY>
+</HTML>
+```
+
+## Third Party Styles
+When working with third party libraries that provide style files need to explicitly declare them.
+
+- page/index/index.xml
+```xml
+<page>
+	<!-- third party styles downloaded into lib directory -->
+	<link rel="stylesheet" href="lib/toolbar.css"></link>
+	<!-- third party styles loaded from third party server -->
+	<link rel="stylesheet" href="https://bootstrap.com/bootstrap.css"></link>
+</page>
+```
+
+- site/index.htm
+```html
+<HTML>
+	<HEAD>
+		<!-- third party styles in the order from link descriptors -->
+		<LINK href="style/lib_toolbar.css" rel="stylesheet" type="text/css" />
+		<LINK href="https://bootstrap.com/bootstrap.css" rel="stylesheet" type="text/css" />
 		<!-- theme styles, in no particular order -->
 		<LINK href="style/theme_page.css" rel="stylesheet" type="text/css" />
 		<LINK href="style/theme_list-view.css" rel="stylesheet" type="text/css" />
