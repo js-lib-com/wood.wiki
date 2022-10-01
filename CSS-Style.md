@@ -72,7 +72,9 @@ Into generated page - _site/index.htm_, beside aggregating HTML layout, there ar
 ```
 
 ## Third Party Styles
-When working with third party libraries that provide style files need to explicitly declare them.
+When working with third party libraries that provide style files need to explicitly declare them. This is true for both third party styles linked from third party servers or downloaded into project.
+
+Considering example [Component Styles](#component-styles), developer needs to create [component descriptor](Component-Descriptor) file and declare third party styles. It is also possible to declare global third party styles, per project.
 
 - page/index/index.xml
 ```xml
@@ -83,6 +85,8 @@ When working with third party libraries that provide style files need to explici
 	<link rel="stylesheet" href="https://bootstrap.com/bootstrap.css"></link>
 </page>
 ```
+
+Into generated page third party styles are included on top of all other styles, in the order from descriptor. See [styles inclusion order](#page-inclusion-order) for details.
 
 - site/index.htm
 ```html
