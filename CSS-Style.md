@@ -74,7 +74,7 @@ Into generated page - _site/index.htm_, beside aggregating HTML layout, there ar
 ## Third Party Styles
 When working with third party libraries that provide style files need to explicitly declare them. This is true for both third party styles linked from third party servers or downloaded into project.
 
-Considering example [Component Styles](#component-styles), developer needs to create [component descriptor](Component-Descriptor) file and declare third party styles. It is also possible to declare global third party styles, per project.
+Considering example [Component Styles](#component-styles), developer needs to create [component descriptor](Component-Descriptor#link-descriptors) file and declare third party styles. It is also possible to declare global third party styles, per project.
 
 - page/index/index.xml
 ```xml
@@ -95,16 +95,10 @@ Into generated page third party styles are included on top of all other styles, 
 		<!-- third party styles in the order from link descriptors -->
 		<LINK href="style/lib_toolbar.css" rel="stylesheet" type="text/css" />
 		<LINK href="https://bootstrap.com/bootstrap.css" rel="stylesheet" type="text/css" />
-		<!-- theme styles, in no particular order -->
-		<LINK href="style/theme_page.css" rel="stylesheet" type="text/css" />
-		<LINK href="style/theme_list-view.css" rel="stylesheet" type="text/css" />
-		<!-- layout styles, child before parent, recursively -->
-		<LINK href="style/compo_list-view.css" rel="stylesheet" type="text/css" />
-		<LINK href="style/page_index.css" rel="stylesheet" type="text/css" />
+		<!-- the other styles -->
+		...
 	</HEAD>
-	<BODY>
-		<DIV class="list-view"></DIV>
-	</BODY>
+	...
 </HTML>
 ```
 
