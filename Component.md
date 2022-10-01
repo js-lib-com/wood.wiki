@@ -132,39 +132,6 @@ body {
 
 For details see [Media Queries](CSS-Style#media-queries).
 
-### CSS Variables
-CSS variables, also knows as [custom properties](https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_custom_properties), are supported by component layout styles. Usually variables are declared on _var.css_ file from [project theme](Project#theme-styles) directory on `:root` pseudo-class. Its probably a good idea to keep variables grouped by types.
-
-- theme/var.css
-```css
-/** dimensions */
-:root {
-	--bar-height: 3rem;
-	...
-}
-
-/** font sizes */
-:root {
-	--font-size: 15px;
-	...
-}
-
-/** colors */
-:root {
-	--danger-color: #d94d48;
-	...
-}
-```
-
-CSS variables can be referred only from CSS style files, with standard syntax `var(--variable)` and is text replaced by browser.
-
-- template/page/page.css
-```css
-.top-menu {
-	height: var(--bar-height);
-}
-```
-
 ## JavaScript
 WOOD uses plain ECMA Script to define component behavior and for dynamic manipulation of the component layout. There is no restriction on version as long it is supported by target browsers.
 
