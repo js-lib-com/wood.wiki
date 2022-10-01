@@ -13,6 +13,8 @@ Regarding styles developer need only to create components style files and to imp
 
 When aggregate components, build tool takes care to also process related style files automatically, including merging [media queries](#media-queries). Anyway, if working with [third party libraries](#third-party-styles) need to explicitly declare third party styles into component descriptor.
 
+Lets consider a page component _page/index_ with a child component _compo/list-view_.
+
 - page/index/index.htm
 ```html
 <!-- parent component layout -->
@@ -22,7 +24,7 @@ When aggregate components, build tool takes care to also process related style f
 </body>
 ```
 
-Page component layout style describe dimensions and positions for its child elements.
+Page component layout style describe dimensions and positions for its child elements. It is not allowed to use _aspect_ rules into page component style file.
 
 - page/index/index.css
 ```css
