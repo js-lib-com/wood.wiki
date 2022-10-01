@@ -6,6 +6,8 @@ To sum up, in a WOOD project we can find CSS style files in one of the two place
 - _layout styles_ on [component](Component#layout-style) directories,
 - _aspect styles_ on [project theme](Project#theme-styles) directory.
 
+Component layout style describe dimensions and positions for its child elements. A parent component ...
+
 To facilitate third party libraries integration styles can be included into generated pages directly from third party servers using full URL. Also is possible to download third party style files and include into WOOD project into arbitrary directory, perhaps _lib_. For that, third party styles should be declared into project or component descriptors.
 
 ## Syntax
