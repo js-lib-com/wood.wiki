@@ -100,6 +100,7 @@ Into generated page - _site/index.htm_, beside aggregating HTML layout, there ar
 ```
 
 ## Project Theme
+Component styles deal only with layout properties like child elements dimensions and positions. All other rules, more or less related to visual aspect, are grouped into separated style files, global per all site pages, named project theme. These theme files are stored in a dedicated directory, usually named _theme_ but configurable on project descriptor.
 
 ## Third Party Styles
 When working with third party libraries that provide style files need to explicitly declare them. This is true for both third party styles linked from third party servers or downloaded into project.
