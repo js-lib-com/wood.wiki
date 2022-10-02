@@ -289,6 +289,7 @@ In order to avoid accidental overriding WOOD recommend using namespace for compo
 	<div class="header"></div>
 	<!-- child component inclusion -->
 	<div wood:compo="lib/list-view"></div>
+	<div class="footer"></div>
 </body>
 ```
 
@@ -296,7 +297,7 @@ In order to avoid accidental overriding WOOD recommend using namespace for compo
 ```css
 /* parent component style */
 .index .header {
-	width: 400px;
+	width: 100%;
 }
 ```
 
@@ -312,7 +313,7 @@ In order to avoid accidental overriding WOOD recommend using namespace for compo
 ```css
 /* child component style */
 .list-view .header {
-	width: 200px;
+	width: 50%;
 }
 ```
 
@@ -320,62 +321,32 @@ Because WOOD includes child style before parent - see [inclusion order](#page-in
 
 ```css
 .list-view .header {
-	width: 200px;
+	width: 50%;
 }
 .index .header {
-	width: 400px;
+	width: 100%;
 }    
 ```
 
+And here we face a problem: list view header width is overridden and becomes 100%, although list view header should be opaque for parent page. Solution is to avoid using global namespace on parent. Instead parent parent own elements should be wrapped into namespace blocks.
+
 ```html
 <body xmlns:wood="js-lib.com/wood">
-	<div class="page-index">
+	<div class="index">
 		<div class="header"></div>
 	</div>
 
 	<div wood:compo="lib/list-view"></div>
 
-	<div class="page-index">
+	<div class="index">
 		<div class="footer"></div>
 	</div>    
 </body>
 ```
 
-When including child widgets, parent should avoiding using global namespace. Instead every parent section should use namespace on its direct scope. In example below do not use `ro-gnotis-userpage` class on `body` element but to first and last `div` elements.
+In example do not use `index` class on `body` element but to first and last `div` elements.
 
-```ascii
-    +------------------------------+    <body>                                       user-page.css
-    | +--------------------------+ |      <div class="ro-gnotis-userpage">           .ro-gnotis-userpage .header {
-    | | .ro-gnotis-userpage      | |        <div class="header"></div>                 background-color: red;
-    | | +----------------------+ | |      </div>                                     } 
-    | | | .header              | | |       
-    | | +----------------------+ | |      <div wood:widget="lib/list-view"></div>    list-view.css
-    | +--------------------------+ |                                                 .js-widget-listview .header {
-    |                              |      <div class="ro-gnotis-userpage">             background-color: green;
-    | +--------------------------+ |        <div class="footer"></div>               }
-    | | .js-widget-listview      | |      </div>    
-    | | +----------------------+ | |    </body>
-    | | | .header              | | |
-    | | +----------------------+ | |
-    | +--------------------------+ | 
-    |                              |
-    | +--------------------------+ |
-    | | .ro-gnotis-userpage      | | 
-    | +--------------------------+ |
-    +------------------------------+
-```
+An alternative solution is to shadow DOM provided by [Web Component](Web-Component#shadow-dom).
 
-In depicted context, user page has an header section and include a list view widget somewhere below. List view has its own header. Into generated page, WOOD includes widget style before parent style. This way parent is able to customize widget style, although this technique may be controversial since breaks encapsulation.
-
-Resulting style, after browser processing, may look like:
-
-```css
-.js-widget-listview .header {
-	background-color: green;
-}
-.ro-gnotis-userpage .header {
-	background-color: red;
-}    
-```
-
-If `ro-gnotis-userpage` class would be global on `body` element the parent header style would override list view header and its color would be red instead of green.
+---
+Last updated 9/8/2022.
