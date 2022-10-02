@@ -336,7 +336,7 @@ Because WOOD includes child style before parent - see [inclusion order](#page-in
 }    
 ```
 
-And here we face a problem: list view header width is overridden and becomes 100%, although list view header should be opaque for parent page. Solution is to avoid using global namespace on parent. Instead parent parent own elements should be wrapped into namespace blocks.
+And here we face a problem: list view header width is overridden and becomes 100%, although list view header should be opaque for parent page. Solution is to avoid using global namespace on parent. Instead parent's own elements should be wrapped into namespace blocks.
 
 ```html
 <body xmlns:wood="js-lib.com/wood">
