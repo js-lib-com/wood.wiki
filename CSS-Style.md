@@ -282,9 +282,11 @@ CSS styling is intrinsically complex. WOOD component based approach breaks style
 
 In order to avoid accidental overriding WOOD recommend using namespace for component CSS styles. A namespace is simple an unique name used as CSS class that prefixes all style rules related to component. Name uniqueness should be ensured by developer.
 
+Here is a page component _page/index_. It has CSS namespace _index_ declared by CSS class on component root element. Page component has a child element with a class _header_. 
+
 - page/index/index.htm
 ```html
-<!-- parent component layout -->
+<!-- page component layout -->
 <body class="index" xmlns:wood="js-lib.com/wood">
 	<div class="header"></div>
 	<!-- child component inclusion -->
@@ -293,13 +295,17 @@ In order to avoid accidental overriding WOOD recommend using namespace for compo
 </body>
 ```
 
+Page component style used CSS class to prefix all rules sets.
+
 - page/index/index.css
 ```css
-/* parent component style */
+/* page component style */
 .index .header {
 	width: 100%;
 }
 ```
+
+Here is the child component _lib/list-view_ used by above page component. It happed to also have a child element with the class _header_.
 
 - lib/list-view/list-view.htm
 ```html
@@ -308,6 +314,8 @@ In order to avoid accidental overriding WOOD recommend using namespace for compo
 	<div class="header"></div>
 </div>
 ```
+
+Child component has its own namespace and a different value for its header element width.
 
 - lib/list-view/list-view.css
 ```css
