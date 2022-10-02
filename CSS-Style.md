@@ -354,7 +354,7 @@ And here we face a problem: list view header width is overridden and becomes 100
 
 In example do not use `index` class on `body` element but to first and last `div` elements.
 
-An alternative solution is to shadow DOM provided by [Web Component](Web-Component#shadow-dom).
+An alternative solution is shadow DOM provided by [Web Component](Web-Component#shadow-dom).
 
 ---
 Last updated 9/8/2022.
