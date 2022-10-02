@@ -34,3 +34,5 @@ From WOOD perspective custom elements are exactly the same as the built-in ones.
     ...
 </div>
 ```
+
+## Shadow DOM
