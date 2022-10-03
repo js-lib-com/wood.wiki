@@ -127,7 +127,7 @@ button.danger {
 }
 ```
 
-If there are more theme files, is not allowed to split a component theme on multiple files. The rule is to not created dependencies between theme files. This way theme files are included into generated pages in no particular order, see [styles inclusion order](#page-inclusion-order).
+If there are more theme files, is not allowed to split a component theme on multiple files; in above example, all _button_ related theme styles are in the same file _theme/button.css_. The rule is to not created dependencies between theme files. This way theme files are included into generated pages in no particular order, see [styles inclusion order](#page-inclusion-order).
 
 On project theme directory there are also three auxiliary (optional) files, included in all site pages in listed order:
 
