@@ -104,14 +104,20 @@ Component styles deal only with layout properties like child elements dimensions
 
 For related applications, that uses similar look and feel, theme styles can be reused. It is possible to import the project theme. After import there is the option to customize theme styles or to always rely on import updates.
 
-Usually theme styles apply to element tags. A theme style crosscut entire page and is not confined by container boundaries. For example, all page's buttons look the same not mater component is part to. It is also customary to decorate element tag with CSS class for specific look and feel.
+Usually theme styles apply to element tags. A theme style crosscut entire page and is not confined by container boundaries. For example, all page's buttons look the same not mater component is part to.
 
+- theme/button.css
 ```css
 button {
 	background-color: var(--button-bg-color);
 	color: white;
 }
+```
 
+It is also customary to decorate element tag with CSS class for specific look and feel.
+
+- theme/button.css
+```css
 button.accent {
 	background-color: var(--button-accent-bg-color);
 }
