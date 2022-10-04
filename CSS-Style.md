@@ -35,14 +35,14 @@ body {
 
 There is also a recommended selectors codding: 
 
-For component layout style always uses [namespace](#style-namespace) and child selector combinator. In sample, _.index_ CSS class is used as namespace and combinator is child selector, '>' character; remember that using space, combinator becomes descendant selector and there is the risk to extends rule scope over child components. Also, if selector contains more than two simple selectors, combinator child selector is strictly needed only for the first child.
+For component [layout style](#component-styles) always uses [namespace](#style-namespace) and child selector combinator. In sample, _.index_ CSS class is used as namespace and combinator is child selector, '>' character; remember that using space, combinator becomes descendant selector and there is the risk to extends rule scope over child components. Also, if selector contains more than two simple selectors, combinator child selector is strictly needed only for the first child.
 
 - page/index/index.css
 ```css
 .index > .header { ... }
 ```
 
-For theme style always uses element tag name. It is acceptable to decorate element tag with a CSS class.
+For [theme style](#project-theme) always uses element tag name. It is acceptable to decorate element tag with a CSS class.
 
 - theme/button.css
 ```css
