@@ -40,6 +40,8 @@ For component [layout style](#component-styles) always uses [namespace](#style-n
 - page/index/index.css
 ```css
 .index > .header { ... }
+
+.index > .header span { ... }
 ```
 
 For [theme style](#project-theme) always uses element tag name. It is acceptable to decorate element tag with a CSS class.
