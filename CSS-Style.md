@@ -33,6 +33,21 @@ body {
 }
 ```
 
+There is also a recommended selectors codding: 
+- for component layout style always uses [namespace](#style-namespace) and child selector combinator,
+
+- page/index/index.css
+```css
+/* page component style */
+.index > .header { ... }
+```
+- for theme style always uses element tag name.
+
+- theme/button.css
+```css
+button { ... }
+```
+
 ## Component Styles
 Regarding styles, developer need only to create components style files and to import / adjust / create [project theme](#project-theme). Component style file describe layout rules whereas project theme describe visuals. 
 
