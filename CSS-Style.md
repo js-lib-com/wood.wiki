@@ -185,6 +185,14 @@ Also we have a _theme/font.css_ style file that declare fonts family using `@fon
 }
 ```
 
+After built tool processing font reference is replace with font file path.
+
+```css
+@font-face {
+	...
+	src: local('Segoe'), url('theme_segoe.woff') format('woff');
+}
+```
 
 ## Third Party Styles
 When working with third party libraries that provide style files need to explicitly declare them. This is true for both third party styles linked from third party servers or downloaded into project.
