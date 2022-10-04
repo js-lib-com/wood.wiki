@@ -60,7 +60,7 @@ Lets consider a page component _page/index_ with a child component _compo/list-v
 
 - page/index/index.htm
 ```html
-<body xmlns:wood="js-lib.com/wood">
+<body class="index" xmlns:wood="js-lib.com/wood">
 	<div wood:compo="compo/list-view"></div>
 </body>
 ```
@@ -69,7 +69,7 @@ Page component layout style describe dimensions and positions for its child elem
 
 - page/index/index.css
 ```css
-body { ... }
+.index > element { ... }
 ```
 
 Child component _compo/list-view_ has a layout file _compo/list-view/list-view.htm_ and a style file _compo/list-view/list-view.css_.
@@ -83,7 +83,7 @@ Child component layout style describe dimensions and positions for its child ele
 
 - compo/list-view/list-view.css
 ```css
-.list-view { ... }
+.list-view > element { ... }
 ```
 
 Project theme styles contains only _aspect_ rules related to fonts, colors, opacity, round border, etc. It is not allowed to use _layout_ rules into theme styles, e.g. width or height.
@@ -95,7 +95,7 @@ body { ... }
 
 - theme/list-view.css
 ```css
-.list-view { ... }
+list-view { ... }
 ```
 
 Into generated page - _site/index.htm_, beside aggregating HTML layout, there are external resource link elements for style file inclusion. See [styles inclusion order](#page-inclusion-order). Style links are inferred automatically by build tool based on component relations.
