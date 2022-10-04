@@ -119,11 +119,11 @@ Also, there is the custom to decorate element tag with a CSS class to signal spe
 - theme/button.css
 ```css
 button.accent {
-	background-color: var(--accent-color);
+	background-color: var(--accent-bg-color);
 }
 
 button.danger {
-	background-color: var(--danger-color);
+	background-color: var(--danger-bg-color);
 }
 ```
 
@@ -156,7 +156,7 @@ CSS variables, also knows as [custom properties](https://developer.mozilla.org/e
 
 /** colors */
 :root {
-	--danger-color: #d94d48;
+	--danger-bg-color: #d94d48;
 	...
 }
 ```
@@ -368,23 +368,25 @@ Because WOOD includes child style before parent - see [inclusion order](#page-in
 }    
 ```
 
-And here we face a problem: list view header width is overridden and becomes 100%, although list view header should be opaque for parent page. Solution is to avoid using global namespace on parent. Instead parent's own elements should be wrapped into namespace blocks.
+And here we face a problem: list view header width is overridden and becomes 100%, although list view header should be opaque for parent page. Solution is to use child selector combinator, that is, `.index > .header` instead of `.index .header`. 
 
-```html
-<body xmlns:wood="js-lib.com/wood">
-	<div class="index">
-		<div class="header"></div>
-	</div>
-
-	<div wood:compo="lib/list-view"></div>
-
-	<div class="index">
-		<div class="footer"></div>
-	</div>    
-</body>
+- page/index/index.css
+```css
+/* page component style */
+.index > .header {
+	width: 100%;
+}
 ```
 
-In example do not use `index` class on `body` element but to first and last `div` elements.
+- lib/list-view/list-view.css
+```css
+/* child component style */
+.list-view > .header {
+	width: 50%;
+}
+```
+
+This way parent header rule does not extends to include child header.
 
 An alternative solution is shadow DOM provided by [Web Component](Web-Component#shadow-dom).
 
