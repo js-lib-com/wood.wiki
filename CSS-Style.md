@@ -185,7 +185,7 @@ CSS variables can be referred only from CSS style files, with standard syntax `v
 
 - template/page/page.css
 ```css
-.top-menu {
+.page > .top-menu {
 	height: var(--bar-height);
 }
 ```
@@ -290,21 +290,21 @@ Here is a page template _template/page_ with base style `template/page/page.css`
 
 - template/page/page.css
 ```css
-body {
+.page > .header {
 	width: 1000px;
 }
 ```
 
 - template/page/page_lgd.css 
 ```css
-body {
+.page > .header {
 	width: 600px;
 }
 ```
 
 - template/page/page_smd.css
 ```css 
-body {
+.page > .header {
 	width: 400px;
 }
 ```
@@ -312,18 +312,18 @@ body {
 Resulting CSS file will include all media query variants in media query blocks, using expression from media queries definition from project descriptor.
 
 ```css
-body {
+.page > .header {
 	width: 1000px;
 }
 
 @media screen and (min-width:1200px) {
-body {
+.page > .header {
 	width: 600px;
 }
 }
 
 @media screen and (max-width:768px) {
-body {
+.page > .header {
 	width: 400px;
 }
 }
