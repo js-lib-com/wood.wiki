@@ -110,7 +110,7 @@ Usually theme styles apply to element tags. A theme style crosscuts entire page 
 ```css
 button {
 	background-color: var(--button-bg-color);
-	color: white;
+	color: var(--button-color);
 }
 ```
 
@@ -119,7 +119,7 @@ Also, there is the custom to decorate element tag with a CSS class to signal spe
 - theme/button.css
 ```css
 button.accent {
-	background-color: var(--button-accent-bg-color);
+	background-color: var(--accent-color);
 }
 
 button.danger {
