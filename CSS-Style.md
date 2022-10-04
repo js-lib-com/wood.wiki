@@ -185,8 +185,9 @@ Also we have a _theme/font.css_ style file that declare fonts family using `@fon
 }
 ```
 
-After built tool processing font reference is replace with font file path.
+After built tool processing font reference is replace with font file path, relative to style file location.
 
+- site/style/theme_font.css
 ```css
 @font-face {
 	...
