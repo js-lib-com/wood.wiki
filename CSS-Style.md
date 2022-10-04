@@ -47,6 +47,8 @@ For theme style always uses element tag name. It is acceptable to decorate eleme
 - theme/button.css
 ```css
 button { ... }
+
+button.danger { ... }
 ```
 
 ## Component Styles
