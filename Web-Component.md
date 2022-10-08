@@ -37,3 +37,10 @@ From WOOD perspective custom elements are exactly the same as the built-in ones.
 ```
 
 ## Shadow DOM
+Shadow DOM is a standard W3C API that allows for style selectors, including elements ID, and events encapsulation. It is a way to define a new DOM tree whose root container, or host, is visible in the document, while the shadow root and its children are not.
+
+Here are core concept definitions:
+- shadow host: The regular DOM node that the shadow DOM is attached to,
+- shadow tree: The DOM tree inside the shadow DOM,
+- shadow boundary: the place where the shadow DOM ends, and the regular DOM begins,
+- shadow root: The root node of the shadow tree.
