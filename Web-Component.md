@@ -44,3 +44,5 @@ Here are core concept definitions:
 - shadow tree: The DOM tree inside the shadow DOM,
 - shadow boundary: the place where the shadow DOM ends, and the regular DOM begins,
 - shadow root: The root node of the shadow tree.
+
+For details see [Using Shadow DOM](https://developer.mozilla.org/en-US/docs/Web/Web_Components/Using_shadow_DOM).
