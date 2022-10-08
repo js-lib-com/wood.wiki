@@ -246,26 +246,6 @@ Into generated page third party styles are included on top of all other styles, 
 </HTML>
 ```
 
-## Page Inclusion Order
-While aggregating components into site pages build tool takes care to collect style files, usually in a separated directory but this depends on target site directories structure. Also, on generated pages header uses [external resource link](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/link) to include related style files.
-
-When browser loads the page, CSS files order mater because CSS styles allow for rule overriding. The first rule of thumb when processing styles is to always include parent component styles __after__ child styles. This is to avoid children overriding parent styles by accident.
-
-The second WOOD rule is to include project theme styles __before__ component layout styles. This one is to avoiding overriding layout styles by global theme styles.
-
-And rule number three is to include third party styles __first__, in order to avoid overriding project own styles. This applies to both styles loaded from third party servers via full URL or style files downloaded and included into project.
-
-Here is summarized styles inclusion order:
-1. third party style files, defined by project descriptor
-2. third party style files, defined by page [component descriptor](Component-Descriptor#link-descriptors)
-3. CSS variables _var.css_ from project themes, if any
-4. default styles, aka styles reset, _default.css_ from project themes, if any
-5. CSS animation _fx.css_ from project themes, if any
-6. the rest of the [theme styles](Project#theme-styles) - theme styles are in no particular order since they are independent of each other
-7. component [layout styles](Component#layout-style) - first include child styles then the parent ones
-
-CSS variables, default styles and animation style files are optional.
-
 ## Media Queries
 Media queries allow for different layout styles based on device properties, for example screen width and height. For that, a block of CSS rules are controlled by an expression like `@media screen and (min-width:1200px)`; browser will process CSS rules only if device fulfill media query, in example screen wider than 1200px. For details see [Media Queries](https://developer.mozilla.org/en-US/docs/Web/CSS/Media_Queries).
 
@@ -328,6 +308,26 @@ Resulting CSS file will include all media query variants in media query blocks, 
 }
 }
 ```
+
+## Page Inclusion Order
+While aggregating components into site pages build tool takes care to collect style files, usually in a separated directory but this depends on target site directories structure. Also, on generated pages header uses [external resource link](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/link) to include related style files.
+
+When browser loads the page, CSS files order mater because CSS styles allow for rule overriding. The first rule of thumb when processing styles is to always include parent component styles __after__ child styles. This is to avoid children overriding parent styles by accident.
+
+The second WOOD rule is to include project theme styles __before__ component layout styles. This one is to avoiding overriding layout styles by global theme styles.
+
+And rule number three is to include third party styles __first__, in order to avoid overriding project own styles. This applies to both styles loaded from third party servers via full URL or style files downloaded and included into project.
+
+Here is summarized styles inclusion order:
+1. third party style files, defined by project descriptor
+2. third party style files, defined by page [component descriptor](Component-Descriptor#link-descriptors)
+3. CSS variables _var.css_ from project themes, if any
+4. default styles, aka styles reset, _default.css_ from project themes, if any
+5. CSS animations _fx.css_ from project themes, if any
+6. the rest of the [theme styles](Project#theme-styles) - theme styles are in no particular order since they are independent of each other
+7. component [layout styles](Component#layout-style) - first include child styles then the parent ones
+
+CSS variables, default styles and CSS animations files are optional.
 
 ## Style Namespace
 CSS styling is intrinsically complex. WOOD component based approach breaks styles complexity in manageable units but is prone to name collision and style overriding. Now, overriding can be on purpose but also by accident and for complex sites can be hard to detect.
