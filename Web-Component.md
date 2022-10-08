@@ -46,3 +46,37 @@ Here are core concept definitions:
 - shadow root: The root node of the shadow tree.
 
 For details see [Using Shadow DOM](https://developer.mozilla.org/en-US/docs/Web/Web_Components/Using_shadow_DOM).
+
+- page/index/index.htm
+```html
+<body class="index">
+	<h1>Page Title</h1>
+	<section>
+		<h1>Section Title</h1>
+	</section>
+</body>
+```
+
+```javascript
+const shadowElements = document.getElementsByClassName("shadow");
+
+while (shadowElements.length) {
+	const shadowElement = shadowElements.item(0);
+	shadowElement.classList.remove("shadow");
+
+	const shadowHost = document.createElement(shadowElement.tagName);
+	shadowElement.parentElement.insertBefore(shadowHost, shadowElement);
+	const shadowRoot = shadowHost.attachShadow({ mode: 'open' });
+
+	const shadowStyle = shadowElement.getAttribute("data-style");
+	if (shadowStyle) {
+		shadowElement.removeAttribute("data-style");
+		const linkElement = document.createElement("link");
+		linkElement.setAttribute("rel", "stylesheet");
+		linkElement.setAttribute("href", shadowStyle);
+		shadowRoot.appendChild(linkElement);
+	}
+
+	shadowRoot.appendChild(shadowElement);
+}
+```
