@@ -51,7 +51,7 @@ For details see [Using Shadow DOM](https://developer.mozilla.org/en-US/docs/Web/
 ```html
 <body class="index">
 	<h1>Page Title</h1>
-	<section>
+	<section class="shadow" data-style="@style/section">
 		<h1>Section Title</h1>
 	</section>
 </body>
