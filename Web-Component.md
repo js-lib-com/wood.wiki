@@ -47,6 +47,8 @@ Here are core concept definitions:
 
 For details see [Using Shadow DOM](https://developer.mozilla.org/en-US/docs/Web/Web_Components/Using_shadow_DOM).
 
+Be it a page component _page/index_ with a section. Please note _shadow_ CSS class from section element and custom attribute _data-style_ with style reference to _page/index/section.css_ file.
+
 - page/index/index.htm
 ```html
 <body>
@@ -57,12 +59,16 @@ For details see [Using Shadow DOM](https://developer.mozilla.org/en-US/docs/Web/
 </body>
 ```
 
+Page component descriptor declare a library script, _lib/shadow.js_.
+
 - page/index/index.xml
 ```xml
 <page>
     <script src="lib/shadow.js" />
 </page>
 ```
+
+Page style has a global rule for all _H1_ elements.
 
 - page/index/index.css
 ```css
@@ -71,12 +77,16 @@ h1 {
 }
 ```
 
+Into page component directory we also create style file for shadow section element, _page/index/section.css_.
+
 - page/index/section.css
 ```css
 h1 {
 	color: var(--section-heading-color);
 }
 ```
+
+Library shadow script replaces section element with _shadow_ CSS class with dynamic created shadow host element and shadow root. The dynamically include shadow section styles and move original section element to shadow root. 
 
 - lib/shadow.js
 ```javascript
@@ -102,6 +112,8 @@ while (shadowElements.length) {
 	shadowRoot.appendChild(shadowElement);
 }
 ```
+
+Here is resulting index page from generated site.
 
 - site/index.htm
 ```html
@@ -134,3 +146,6 @@ After _script/lib.shadow.js_ script execution all elements with _shadow_ CSS cla
 	</SECTION>
 </BODY>
 ```
+
+---
+Last updated 9/8/2022.
