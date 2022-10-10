@@ -82,7 +82,7 @@ this.audio.src = "@audio/beep";
 // link element for dynamic style loading
 const linkElement = document.createElement("link");
 linkElement.setAttribute("rel", "stylesheet");
-linkElement.setAttribute("href", @style/section);
+linkElement.setAttribute("href", "@style/section");
 ```
 
 ```xml
