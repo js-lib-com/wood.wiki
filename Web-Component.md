@@ -112,9 +112,25 @@ while (shadowElements.length) {
 	</HEAD>
 	<BODY>
 		<H1>Page Title</H1>
-		<SECTION class="shadow" data-style="@style/section">
+		<SECTION class="shadow" data-style="style/page_section.css">
 			<H1>Section Title</H1>
 		</SECTION>
 	</BODY>
 </HTML>
+```
+
+After _script/lib.shadow.js_ script execution all elements with _shadow_ CSS class are replaced with shadow host element and related shadow document tree. Resulting layout from browser DOM resemble next HTML pseudo-code:
+
+```html
+<BODY>
+	<H1>Page Title</H1>
+	<SECTION>
+		<SHADOW-ROOT>
+			<LINK href="style/page_section.css" rel="stylesheet" type="text/css" />
+			<SECTION>
+				<H1>Section Title</H1>
+			</SECTION>
+		</SHADOW-ROOT>
+	</SECTION>
+</BODY>
 ```
