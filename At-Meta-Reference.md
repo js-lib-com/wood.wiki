@@ -39,6 +39,7 @@ Here are supported at-meta reference types:
 | link   | variable         | Links references to local or third part resources, mainly for `href` attribute. |
 | param  | layout parameter | Layout parameter declared by child component and with value defined by parent. |
 | string | variable         | Plain string values mainly for multi-languages support. |
+| style  | dynamic styles   | CSS style file usable, for example, by dynamic style loading. |
 | text   | variable         | Same as string but allows for HTML format. |
 | tip    | variable         | Tool-tip value, usually for elements supporting `title` attribute. |
 | video  | resource file    | The same as image but with video content. |
