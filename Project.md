@@ -1,3 +1,9 @@
+A WOOD project is a collection of loosely coupled components. It has a root directory and all paths are relative to this project root. Project instance is initialized from {@link ProjectDescriptor}, but all descriptor properties have sensible default values, therefore descriptor is optional. There is also a mandatory project properties file that contains settings for WOOD tools. This properties file is private to local development context and usually is not saved to source code repository.
+
+Project is a not constrained tree of directories and files, source files - layouts, styles, scripts, medias and variables, and descriptors. Directories hierarchy is indeed not constrained but there are naming conventions for component files - see {@link Component} class description.
+
+It is recommended as good practice to have separated modules for user interface and back-end logic. Anyway, there are no constraints that impose this separation of concerns. It is, for example, allowed to embed WOOD project directories in a master Java project, perhaps Eclipse, e.g. a <code>lib</code> directory for both WOOD components and Java archives. Anyway, master project files must not use file extensions expected by this tool library and files name should obey syntax described by {@link FilePath}. Finally, there is the option to exclude certain directories from WOOD builder processing.
+
 ## File System
 
 ## Site Layout
