@@ -60,7 +60,7 @@ LANDSCAPE = "landscape"                  ; device is used in landscape mode
 ```
 
 ### Component Path
-Component path is the [file path](#syntax) of the component directory; being a file path it is always relative to project root and always uses forward slash as path separator. For [widgets](Component#widget), component path is the layout file path but using file base name, that is, not extension.
+Component path is the [file path](#syntax) of the component directory; being a file path it is always relative to project root and always uses forward slash as path separator. For [widgets](Component#widget), component path is the layout file path but using file base name, that is, no variants or extension.
 
 ## Site Layout
 
