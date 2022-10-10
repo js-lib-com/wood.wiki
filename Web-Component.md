@@ -134,18 +134,26 @@ Here is resulting index page from generated site.
 After _script/lib.shadow.js_ script execution all elements with _shadow_ CSS class are replaced with shadow host element and related shadow document tree. Resulting layout from browser DOM resemble next HTML pseudo-code:
 
 ```html
-<BODY>
-	<H1>Page Title</H1>
-	<SECTION>
-		<SHADOW-ROOT>
-			<LINK href="style/page_section.css" rel="stylesheet" type="text/css" />
-			<SECTION>
-				<H1>Section Title</H1>
-			</SECTION>
-		</SHADOW-ROOT>
-	</SECTION>
-</BODY>
+<HTML>
+	<HEAD>
+		<LINK href="style/page_index.css" rel="stylesheet" type="text/css" />
+		<SCRIPT defer="true" src="script/lib.shadow.js" type="text/javascript"></SCRIPT>
+	</HEAD>
+	<BODY>
+		<H1>Page Title</H1>
+		<SECTION>
+			<SHADOW-ROOT>
+				<LINK href="style/page_section.css" rel="stylesheet" type="text/css" />
+				<SECTION>
+					<H1>Section Title</H1>
+				</SECTION>
+			</SHADOW-ROOT>
+		</SECTION>
+	</BODY>
+</HTML>
 ```
+
+Page heading style is controlled by global rules from _site/style/page_index.css_ file. Because section is in a shadow DOM, global heading rules does not apply to section heading. Instead dynamically loaded style _site/style/page_section.css_ is in effect.
 
 ---
 Last updated 9/8/2022.
