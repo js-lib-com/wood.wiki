@@ -78,11 +78,8 @@ body {
 this.section.innerHTML = "@text/message";
 // audio stream reference
 this.audio.src = "@audio/beep";
-
 // link element for dynamic style loading
-const linkElement = document.createElement("link");
-linkElement.setAttribute("rel", "stylesheet");
-linkElement.setAttribute("href", "@style/section");
+document.createElement("link").setAttribute("href", "@style/section");
 ```
 
 ```xml
