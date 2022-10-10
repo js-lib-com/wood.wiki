@@ -6,9 +6,7 @@ Project is a not constrained tree of directories and files, source files, resour
 It is recommended as good practice to have separated modules for user interface and back-end logic. Anyway, there are no constraints that impose this separation of concerns. It is, for example, allowed to embed WOOD project directories in a master Java project, perhaps Eclipse, e.g. a `lib` directory for both WOOD components and Java archives. Anyway, master project files must not use file extensions expected by this tool library and files name should obey syntax described by [file path](#file-path). Finally, there is the option to exclude certain directories from WOOD builder processing.
 
 ## File Path
-File path identify project files, usually component files like layout, styles and scripts. A file path is a standard Java file with couple syntax constrains: it always uses slash (/) for file separator, directory path is optional and file name supports variants. Variants qualify file path so that one can create group of files with the same semantic content but differently presented, e.g. string variables for multi-locale support.
-
-Currently supported variants are locale and media queries for style files. See {@link Variants} class.
+File path identify project files, usually component files like layout, styles and scripts. A file path is a standard Java file with couple syntax constrains: it always uses slash (/) for file separator, directory path is optional and file name supports [variants](#variants), separated by underscore.
 
 ### Syntax
 Characters used by path segments and file base name are US-ASCII alphanumeric characters, dash and dot. Dot is allowed for file names with version, for example `js-lib-1.2.3.js`. Last dot is for extension. Underscore is reserved for variants separator and is not valid in names.
@@ -30,6 +28,9 @@ CH    = ALPHA / DIGIT / "-" / "."   ; character is US-ASCII alphanumeric, dash a
 ```
 
 ### Variants
+Variants qualify file path so that one can create group of files with the same semantic content but differently presented, e.g. string variables for multi-locale support.
+
+Currently supported variants are locale and media queries for style files.
 
 ```bnf
 variants    = +variant                   ; one or more variants
