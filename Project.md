@@ -10,6 +10,7 @@ File path identify project files, usually component files like layout, styles an
 
 Currently supported variants are locale and media queries for style files. See {@link Variants} class.
 
+### File Path Syntax
 Characters used by path segments and file base name are US-ASCII alphanumeric characters, dash and dot. Dot is allowed for file names with version, for example `js-lib-1.2.3.js`. Last dot is for extension. Underscore is reserved for variants separator and is not valid in names.
 
 ```bnf
@@ -28,6 +29,9 @@ CH    = ALPHA / DIGIT / "-" / "."   ; character is US-ASCII alphanumeric, dash a
 ; ALPHA and DIGIT are described by RFC5234, Appendix B.1
 ```
 
+### Component Path
+Component path, also known as component qualified name is the component directory path, relative to project root. It always uses forward slash as path separator and is always relative. For widgets, component path is the layout file path but using file base name, that is, not extension.
+
 ## Site Layout
 
 ## Project Properties
@@ -38,9 +42,6 @@ runtime.home=D\:/runtime/
 runtime.port=8080
 runtime.name=tiny-store
 ```
-
-## Component Path
-Component path, also known as component qualified name is the component directory path, relative to project root. It always uses forward slash as path separator and is always relative. For widgets, component path is the layout file path but using file base name, that is, not extension.
 
 ## Operator Naming
  
