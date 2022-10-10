@@ -6,6 +6,29 @@ It is recommended as good practice to have separated modules for user interface 
 
 ## File System
 
+## File Path
+File path identify project files, usually component files like layout, styles and scripts. A file path is a standard Java file with couple syntax constrains: it always uses slash (/) for file separator, directory path is optional and file name supports variants. Variants qualify file path so that one can create group of files with the same semantic content but differently presented, e.g. string variables for multi-locale support.
+
+Currently supported variants are locale and media queries for style files. See {@link Variants} class.
+
+Characters used by path segments and file base name are US-ASCII alphanumeric characters, dash and dot. Dot is allowed for file names with version, for example `js-lib-1.2.3.js`. Last dot is for extension. Underscore is reserved for variants separator and is not valid in names.
+
+```bnf
+file-path    = *path-segment base-name *variant DOT extension 
+path-segment = 1*CH F-SEP
+base-name    = 1*CH
+variant      = V-SEP 1*(ALPHA / DIGIT / "-")
+extension    = 2*3(ALPHA / DIGIT)
+ 
+; terminal symbols definition
+F-SEP = "/"                         ; file separator is always slash
+V-SEP = "_"                         ; variant separator is always underscore
+DOT   = "."                         ; dot as file extension separator
+CH    = ALPHA / DIGIT / "-" / "."   ; character is US-ASCII alphanumeric, dash and dot
+
+; ALPHA and DIGIT are described by RFC5234, Appendix B.1
+```
+
 ## Site Layout
 
 ## Project Properties
