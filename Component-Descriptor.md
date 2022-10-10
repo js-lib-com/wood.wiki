@@ -132,7 +132,7 @@ Here are couple script attributes. For complete description see [script referenc
 |----------------|-------------|
 | async          | Load script asynchronously and execute as soon as download is complete. |
 | crossorigin    | Sets the mode of the request to an HTTP CORS request. |
-| defer          | Load script asynchronously and execute at page completely parsed. |
+| defer          | Load script asynchronously and execute at page completely parsed; default to true. |
 | embedded       | WOOD proprietary attribute to force script source code inclusion into generated page. |
 | integrity      | Allows browser to check the fetched script to ensure it has not been manipulated. |
 | referrerpolicy | Referrer information to send when fetching a script. |
