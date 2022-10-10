@@ -49,7 +49,7 @@ For details see [Using Shadow DOM](https://developer.mozilla.org/en-US/docs/Web/
 
 - page/index/index.htm
 ```html
-<body class="index">
+<body>
 	<h1>Page Title</h1>
 	<section class="shadow" data-style="@style/section">
 		<h1>Section Title</h1>
@@ -57,6 +57,28 @@ For details see [Using Shadow DOM](https://developer.mozilla.org/en-US/docs/Web/
 </body>
 ```
 
+- page/index/index.xml
+```xml
+<page>
+    <script src="lib/shadow.js" />
+</page>
+```
+
+- page/index/index.css
+```css
+h1 {
+	color: var(--page-heading-color);
+}
+```
+
+- page/index/section.css
+```css
+h1 {
+	color: var(--section-heading-color);
+}
+```
+
+- lib/shadow.js
 ```javascript
 const shadowElements = document.getElementsByClassName("shadow");
 
@@ -79,4 +101,20 @@ while (shadowElements.length) {
 
 	shadowRoot.appendChild(shadowElement);
 }
+```
+
+- site/index.htm
+```html
+<HTML>
+	<HEAD>
+		<LINK href="style/page_index.css" rel="stylesheet" type="text/css" />
+		<SCRIPT defer="true" src="script/lib.shadow.js" type="text/javascript"></SCRIPT>
+	</HEAD>
+	<BODY>
+		<H1>Page Title</H1>
+		<SECTION class="shadow" data-style="@style/section">
+			<H1>Section Title</H1>
+		</SECTION>
+	</BODY>
+</HTML>
 ```
