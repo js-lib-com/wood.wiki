@@ -1,4 +1,4 @@
-A WOOD project is a collection of loosely structure [components](Component); all component's files are stored in a single directory. Excepting [assets](#project-assets) and [theme](#theme-styles) there are no predefined directories. Because project [structure](#file-system) is user defined WOOD project is highly scalable and can accommodate developer style.
+A WOOD project is a collection of loosely structured [components](Component); all component's files are stored in a single directory. Excepting [assets](#project-assets) and [theme](#theme-styles) there are no predefined directories. Because project [structure](#file-system) is user defined WOOD project is highly scalable and can accommodate developer style.
 
 WOOD project has a root directory and all [paths](#file-path) are relative to this project root. 
 
