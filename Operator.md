@@ -96,7 +96,7 @@ Content component should provided content elements for all template editables. I
 ## Template Fragment
 For templates with a single editable element is possible to merge [template reference](#template-reference) and [editable content](#editable-content) operators. 
 
-Resulting operator has syntax `wood:template="template/path#editable-name"`, inspired by URL fragment syntax - hence the operator name. Please not the hash (#) character that separates template path and editable name.
+Resulting operator has syntax `wood:template="template/path#editable-name"`, inspired by URL fragment syntax - hence the operator name. Please note the hash (#) character that separates template path and editable name.
 
 ```html
 <!-- content component -->
