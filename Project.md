@@ -1,4 +1,8 @@
-A WOOD project is a collection of loosely coupled components. It has a root directory and all paths are relative to this project root. Project instance is initialized from {@link ProjectDescriptor}, but all descriptor properties have sensible default values, therefore descriptor is optional. There is also a mandatory project properties file that contains settings for WOOD tools. This properties file is private to local development context and usually is not saved to source code repository.
+A WOOD project is a collection of loosely structure components. Excepting [assets][#project-assets] and [theme](#theme-styles) there are no predefined directories. Because project [structure](#file-system) is user defined WOOD project is highly scalable and can accommodate developer style.
+
+WOOD project has a root directory and all [paths](#file-path) are relative to this project root. 
+
+Project instance is initialized from {@link ProjectDescriptor}, but all descriptor properties have sensible default values, therefore descriptor is optional. There is also a mandatory project properties file that contains settings for WOOD tools. This properties file is private to local development context and usually is not saved to source code repository.
 
 ## File System
 Project is a not constrained tree of directories and files, source files, resource files - mostly media, variables definition files, and descriptors. Directories hierarchy is indeed not constrained but there are naming conventions for component files - see [component](Component) description.
