@@ -64,13 +64,15 @@ Component path is the [file path](#syntax) of the project directory where compon
 
 For [widgets](Component#widget), component path is the layout file path but using file base name, that is, no variants or extension.
 
-Component paths are used on layout files to declare [components relations](Component#layout-relations). Here is a sample usage: [wood:template](Operator#template-fragment) operator declares a reference to an editable element from a template whereas [child reference](wood:compo)(Operator#child-reference) operator is a reference to a reusable component.
+Component paths are used on layout files to declare [components relations](Component#layout-relations). Here is a sample usage: [wood:template](Operator#template-fragment) operator declares a reference to editable _body_ from template _template/page_, whereas [wood:compo](Operator#child-reference) operator is a reference to child component _compo/button_.
 
 ```html
 <div wood:template="template/page#body">
-	<div wood:compo="compo/three-no"></div>
+	<div wood:compo="compo/button"></div>
 </div>
 ```
+
+Both _template/page_ and _compo/button_ are component paths. Their related directory path is _/$project/template/page/_, respective _/$project/compo/page/_.
 
 ## Site Layout
 
