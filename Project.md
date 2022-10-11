@@ -60,9 +60,17 @@ LANDSCAPE = "landscape"                  ; device is used in landscape mode
 ```
 
 ### Component Path
-Component path is the [file path](#syntax) of the component directory; being a file path it is always relative to project root and always uses forward slash as path separator. For [widgets](Component#widget), component path is the layout file path but using file base name, that is, no variants or extension.
+Component path is the [file path](#syntax) of the project directory where component files reside. Being a file path it is always relative to project root and always uses forward slash as path separator; anyway, component path cannot have variants. Component path can be also viewed as a sequence of path segments. Last path segment is usually known as component name.
 
-Component paths are used on layout files to declare [components relations](Component#layout-relations).
+For [widgets](Component#widget), component path is the layout file path but using file base name, that is, no variants or extension.
+
+Component paths are used on layout files to declare [components relations](Component#layout-relations). Here is a sample usage: [wood:template](Operator#template-fragment) operator declares a reference to an editable element from a template whereas [child reference](wood:compo)(Operator#child-reference) operator is a reference to a reusable component.
+
+```html
+<div wood:template="template/page#body">
+	<div wood:compo="compo/three-no"></div>
+</div>
+```
 
 ## Site Layout
 
