@@ -15,7 +15,7 @@ Project properties is a Java properties file, mandatory for all WOOD projects th
 
 Project properties file name is _.project.properties_. Trailing dot is mandatory; it is a mark that file is intended to be hidden.
 
-Here is an excerpt of some common properties. A particular WOOD tasks may or may not need properties; see task manual for required properties description. 
+Here is an excerpt of some common properties. A particular WOOD task may or may not need properties; see task manual for required properties description. 
 
 | Property | Description |
 |----------|-------------|
