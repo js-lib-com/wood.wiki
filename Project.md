@@ -5,7 +5,7 @@ WOOD project has a root directory and all [paths](#file-path) are relative to th
 Every WOOD project should have two mandatory files, both on project root:
 | File | Name  | Description |
 |------|-------|-------------|
-| project.xml | Project Descriptor |  |
+| project.xml | Project Descriptor |  Project global properties like locale, [media queries](#media-queries), etc. |
 | .project.properties | Project Properties | Local properties for WOOD tools, usually not saved on [VCS](Glossary#vcs). |
 
 Project instance is initialized from {@link ProjectDescriptor}, but all descriptor properties have sensible default values, therefore descriptor is optional. There is also a mandatory project properties file that contains settings for WOOD tools. This properties file is private to local development context and usually is not saved to source code repository.
