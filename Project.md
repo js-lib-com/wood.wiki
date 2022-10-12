@@ -13,6 +13,8 @@ Project instance is initialized from {@link ProjectDescriptor}, but all descript
 ## Project Properties
 Project properties is a Java properties file, mandatory for all WOOD projects. It is hidden and, since contains local development environment properties,  is not pushed on VCS. It is used by WOOD tools.
 
+Project properties file name is _.project.properties_. Trailing dot is mandatory; it is a mark that file is intended to be hidden.
+
 Here is an excerpt of some common properties. A WOOD tasks may or may not need properties; see task manual for required properties description. 
 
 | Property | Description |
@@ -20,7 +22,7 @@ Here is an excerpt of some common properties. A WOOD tasks may or may not need p
 | runtime.home | Local runtime directory, e.g. Tomcat server base. |
 | runtime.port | Local runtime listening port. |
 
-Here is a sample project properties file.
+And here is a sample project properties file.
 
 - .project.properties
 ```properties
