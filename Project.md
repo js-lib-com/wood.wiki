@@ -6,9 +6,28 @@ Every WOOD project should have two mandatory files, both on project root:
 | File | Name  | Description |
 |------|-------|-------------|
 | project.xml | Project Descriptor |  Project global properties like locale, [media queries](#media-queries), etc. |
-| .project.properties | Project Properties | Local properties for WOOD tools, usually not saved on [VCS](Glossary#vcs). |
+| .project.properties | [Project Properties](#project-properties) | Local properties for WOOD tools, not saved on [VCS](Glossary#vcs). |
 
 Project instance is initialized from {@link ProjectDescriptor}, but all descriptor properties have sensible default values, therefore descriptor is optional. There is also a mandatory project properties file that contains settings for WOOD tools. This properties file is private to local development context and usually is not saved to source code repository.
+
+## Project Properties
+Project properties is a Java properties file, mandatory for all WOOD projects. It is hidden and, since contains local development environment properties,  is not pushed on VCS. It is used by WOOD tools.
+
+Here is an excerpt of some common properties. A WOOD tasks may or may not need properties; see task manual for required properties description. 
+
+| Property | Description |
+|----------|-------------|
+| runtime.home | Local runtime directory, e.g. Tomcat server base. |
+| runtime.port | Local runtime listening port. |
+
+Here is a sample project properties file.
+
+- .project.properties
+```properties
+runtime.home=D\:/runtime/
+runtime.port=8080
+runtime.name=tiny-store
+```
 
 ## File System
 Project is a not constrained tree of directories and files, source files, resource files - mostly media, variables definition files, and descriptors. Directories hierarchy is indeed not constrained but there are naming conventions for component files - see [component](Component) description.
@@ -85,15 +104,6 @@ Component paths are used on layout files to declare [components relations](Compo
 Both _template/page_ and _compo/button_ are component paths. Their related directory path is _/$project/template/page/_, respective _/$project/compo/button/_.
 
 ## Site Layout
-
-## Project Properties
-
-- .project.properties
-```properties
-runtime.home=D\:/runtime/
-runtime.port=8080
-runtime.name=tiny-store
-```
 
 ## Operator Naming
  
