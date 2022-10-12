@@ -11,11 +11,11 @@ Every WOOD project should have two mandatory files, both on project root:
 Project instance is initialized from {@link ProjectDescriptor}, but all descriptor properties have sensible default values, therefore descriptor is optional. There is also a mandatory project properties file that contains settings for WOOD tools. This properties file is private to local development context and usually is not saved to source code repository.
 
 ## Project Properties
-Project properties is a Java properties file, mandatory for all WOOD projects. It is hidden and, since contains local development environment properties,  is not pushed on VCS. It is used by WOOD tools.
+Project properties is a Java properties file, mandatory for all WOOD projects. It contains local development environment properties. File is hidden and is not pushed on VCS. It is used by WOOD tools.
 
 Project properties file name is _.project.properties_. Trailing dot is mandatory; it is a mark that file is intended to be hidden.
 
-Here is an excerpt of some common properties. A WOOD tasks may or may not need properties; see task manual for required properties description. 
+Here is an excerpt of some common properties. A particular WOOD tasks may or may not need properties; see task manual for required properties description. 
 
 | Property | Description |
 |----------|-------------|
