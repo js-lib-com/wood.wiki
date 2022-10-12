@@ -13,6 +13,8 @@ Project instance is initialized from {@link ProjectDescriptor}, but all descript
 ## Project Descriptor
 Project descriptor is a XML file that contains global project properties similar in structure with [component descriptor](Component-Descriptor). In fact there may be properties present on both project and component descriptor, in which case component takes precedence.
 
+Project descriptor file name is _project.xml_ and is located on project root.
+
 ## Project Properties
 Project properties is a Java properties file, mandatory for all WOOD projects that contains local development environment properties. File is hidden and is not pushed on VCS. It is used by WOOD tools.
 
