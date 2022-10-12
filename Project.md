@@ -3,8 +3,10 @@ A WOOD project is a collection of loosely structured [components](Component); a 
 WOOD project has a root directory and all [paths](#file-path) are relative to this project root. 
 
 Every WOOD project should have two mandatory files:
-- project descriptor
-- project properties
+| File | Description |
+|------|-------------|
+| project.xml | project descriptor |
+| .project.properties | project properties |
 
 Project instance is initialized from {@link ProjectDescriptor}, but all descriptor properties have sensible default values, therefore descriptor is optional. There is also a mandatory project properties file that contains settings for WOOD tools. This properties file is private to local development context and usually is not saved to source code repository.
 
