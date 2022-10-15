@@ -43,6 +43,5 @@ Here is a summary of currently implemented properties, by tag.
 | package        | Package             | empty string     | Qualified package name used to identify the project on Maven coordinates. |
 | script         | Include Script      | empty list       | Reference to JavaScript files or embedded script. |
 | service-worker | PWA Service Worker  | ServiceWorker.js | File path to script implementing PWA service worker. |
-| technology     | Technology          | js-lib           | Technology. |
 | theme-dir      | Project Theme       | theme            | Project theme directory. |
 | title          | Page Title          | project basename | Title injected into generated page header, <title> element. |
