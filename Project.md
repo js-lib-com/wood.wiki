@@ -1,14 +1,8 @@
 A WOOD project is a collection of loosely structured [components](Component); a component's files are stored in a single directory and component directory location into project [file system]((#file-system)) is not constrained. Excepting project [assets](#project-assets) and [theme](#theme-styles) there are no predefined directories.
 
-WOOD project has a root directory and all [paths](#file-path) are relative to this project root. By convention component name is the file path of the component directory. For example component _page/index_ has component directory _/$project/page/index_.
+WOOD project has a root directory and all [paths](#file-path) are relative to this project root. By convention component name is the file path of the component directory. For example, component _page/index_ has component directory _/$project/page/index/_.
 
-
-
-Every WOOD project should have two mandatory files, both on project root:
-| File | Name  | Description |
-|------|-------|-------------|
-| project.xml | Project Descriptor |  Project global properties like locale, [media queries](#media-queries), etc. |
-| .wood.properties | [Project Properties](#project-properties) | Local properties for WOOD tools, not saved on [VCS](Glossary#vcs). |
+Build tool scans project components and create site into build directory. In order to be processed by build tool every WOOD project should have [.wood.properties](#project-properties) file. This file contains local properties for WOOD tools and is not saved on [VCS](Glossary#vcs).
 
 Project instance is initialized from {@link ProjectDescriptor}, but all descriptor properties have sensible default values, therefore descriptor is optional. There is also a mandatory project properties file that contains settings for WOOD tools. This properties file is private to local development context and usually is not saved to source code repository.
 
