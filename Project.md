@@ -6,6 +6,25 @@ Build tool scans project components and create site into build directory. In ord
 
 Project instance is configured from a [project.xml](#project-descriptor) file; since there are sensible default value for all configurations this file is optional.
 
+## Project Properties
+Project properties is a Java properties file, mandatory for all WOOD projects that contains local development environment properties. File is hidden and is not pushed on VCS. It is used by WOOD tools.
+
+Project properties file name is _.project.properties_. Trailing dot is mandatory; it is a mark that file is intended to be hidden. And here is a sample: 
+
+- .project.properties
+```properties
+runtime.home=D\:/runtime/
+runtime.port=8080
+runtime.name=tiny-store
+```
+
+Here is an excerpt of some common properties. A particular WOOD task may or may not need properties; see task manual for required properties description. 
+
+| Property | Description |
+|----------|-------------|
+| runtime.home | Local runtime directory, e.g. Tomcat server base. |
+| runtime.port | Local runtime listening port. |
+
 ## Project Descriptor
 Project descriptor is a XML file that contains global project properties similar in structure with [component descriptor](Component-Descriptor). In fact there may be properties present on both project and component descriptor, in which case component takes precedence.
 
@@ -35,25 +54,6 @@ Project descriptor file name is _project.xml_ and is located on project root.
 	</head>
 </project>
 ```
-
-## Project Properties
-Project properties is a Java properties file, mandatory for all WOOD projects that contains local development environment properties. File is hidden and is not pushed on VCS. It is used by WOOD tools.
-
-Project properties file name is _.project.properties_. Trailing dot is mandatory; it is a mark that file is intended to be hidden. And here is a sample: 
-
-- .project.properties
-```properties
-runtime.home=D\:/runtime/
-runtime.port=8080
-runtime.name=tiny-store
-```
-
-Here is an excerpt of some common properties. A particular WOOD task may or may not need properties; see task manual for required properties description. 
-
-| Property | Description |
-|----------|-------------|
-| runtime.home | Local runtime directory, e.g. Tomcat server base. |
-| runtime.port | Local runtime listening port. |
 
 ## File System
 Project is a not constrained tree of directories and files, source files, resource files - mostly media, variables definition files, and descriptors. Directories hierarchy is indeed not constrained but there are naming conventions for component files - see [component](Component) description.
