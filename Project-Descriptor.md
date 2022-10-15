@@ -32,7 +32,7 @@ Here is a summary of currently implemented properties, by tag.
 | asset-dir      | Project Assets      | res/asset        | [File path](Project#file-path) of the directory containing project assets. |
 | build-dir      | Build Directory     | build            | File path of the project directory where pages are generated. |
 | description    | Page Description    | page title       | Description injected into page meta description. |
-| exclude-dirs   | Exclude Directories | empty list       | Comma separated list of directories to be excluded by WOOD tools. |
+| exclude-dirs   | Exclude Directories | empty list       | Comma separated list of directories excluded by WOOD tools. |
 | favicon        | HTML Favicon        | favicon.ico      | File path to project favicon file. |
 | link           | Resource Link       | empty list       | References to resources, mostly style files. |
 | locale         | Locales             | en               | Comma separated list of project locales. |
