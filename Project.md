@@ -4,7 +4,7 @@ WOOD project has a root directory and all [paths](#file-path) are relative to th
 
 Build tool scans project components and create site into build directory. In order to be processed by build tool every WOOD project should have [.wood.properties](#project-properties) file. This file contains local properties for WOOD tools and is not saved on [VCS](Glossary#vcs).
 
-Project instance is initialized from {@link ProjectDescriptor}, but all descriptor properties have sensible default values, therefore descriptor is optional. There is also a mandatory project properties file that contains settings for WOOD tools. This properties file is private to local development context and usually is not saved to source code repository.
+Project instance is configured from a [project.xml](#project-descriptor) file; since there are sensible default value for all configurations this file is optional.
 
 ## Project Descriptor
 Project descriptor is a XML file that contains global project properties similar in structure with [component descriptor](Component-Descriptor). In fact there may be properties present on both project and component descriptor, in which case component takes precedence.
