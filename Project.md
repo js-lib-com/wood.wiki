@@ -1,12 +1,14 @@
-A WOOD project is a collection of loosely structured [components](Component); a component's files are stored in a single directory and directory location into project file system is not constrained. Excepting project [assets](#project-assets) and [theme](#theme-styles) there are no predefined directories. Because project [structure](#file-system) is user defined WOOD project is highly scalable and can accommodate developer style.
+A WOOD project is a collection of loosely structured [components](Component); a component's files are stored in a single directory and component directory location into project file system is not constrained. Excepting project [assets](#project-assets) and [theme](#theme-styles) there are no predefined directories. Because project [structure](#file-system) is user defined WOOD project is highly scalable and can accommodate developer style.
 
-WOOD project has a root directory and all [paths](#file-path) are relative to this project root. 
+WOOD project has a root directory and all [paths](#file-path) are relative to this project root. By convention component name is the file path of the component directory. For example component _page/index_ has component directory _/$project/page/index_.
+
+
 
 Every WOOD project should have two mandatory files, both on project root:
 | File | Name  | Description |
 |------|-------|-------------|
 | project.xml | Project Descriptor |  Project global properties like locale, [media queries](#media-queries), etc. |
-| .project.properties | [Project Properties](#project-properties) | Local properties for WOOD tools, not saved on [VCS](Glossary#vcs). |
+| .wood.properties | [Project Properties](#project-properties) | Local properties for WOOD tools, not saved on [VCS](Glossary#vcs). |
 
 Project instance is initialized from {@link ProjectDescriptor}, but all descriptor properties have sensible default values, therefore descriptor is optional. There is also a mandatory project properties file that contains settings for WOOD tools. This properties file is private to local development context and usually is not saved to source code repository.
 
