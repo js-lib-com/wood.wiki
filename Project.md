@@ -23,7 +23,13 @@ Here is an excerpt of some common properties. A particular WOOD task may or may 
 | Property | Description |
 |----------|-------------|
 | runtime.home | Local runtime directory, e.g. Tomcat server base. |
+| runtime.name | |
+| runtime.context | |
 | runtime.port | Local runtime listening port. |
+| imagick.convert.path | |
+| dev.server | |
+| repository.url | |
+| repository.dir | |
 
 ## Project Descriptor
 Project descriptor is a XML file that contains global project properties similar in structure with [component descriptor](Component-Descriptor). In fact there may be properties present on both project and component descriptor, in which case component takes precedence.
