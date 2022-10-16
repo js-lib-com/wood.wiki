@@ -100,14 +100,16 @@ CH    = ALPHA / DIGIT / "-" / "."   ; character is US-ASCII alphanumeric, dash a
 ### Variants
 Variants qualify file path so that one can create group of files with the same semantic content but differently presented, for example string variables for multi-locale support.
 
-Variants are appended to file names, separated by underscore (\_) character. Is legal to have multiple variants, but every variant preceded by its separator - underscore (\_) character. Currently supported variants are locale and media queries for style files.
+Variants are appended to file names, separated by underscore (\_) character. Is legal to have multiple variants, but every variant preceded by its separator - underscore (\_) character. Currently supported variants are [locale](locale) and [media queries](media-queries) for style files.
 
+#### Locale
 Locale variants are used for projects with internationalization support. This should be declared on [locale property](Project-Descriptor#locale) from project descriptor.
 
 Pattern for locale variant in format similar to `Accept-Language` HTML header. Strictly, locale variant is not identically HTML header format; it uses only 2 digit ISO 639 alpha-2 language code and additional information is always country code, into ISO 3166 alpha-2 format. Dash separator and country code are optional. For example `en` and `en-US` are both valid variants.
 
 Language code has the same limitations regarding old code as Java Locale class as. It accepts new codes but always generate old ones. For example an hebrew file can use both `iw` and `he` language code for locale variant but generated site page will always use `iw`.
 
+#### Media Queries
 
 ```bnf
 variants    = +variant                   ; one or more variants
