@@ -50,7 +50,7 @@ Note that is not mandatory for locale file variant to be spelled exactly as decl
 
 If a locale is declared on project descriptor but there are no files with that locale variant, WOOD tools uses default locale. So sub-site is generated even if locale is not actually used on any file.
 
-On first sub-site name and _lang_ attribute are both _en_, exactly as declared on project descriptor.
+On first sub-site, sub-site name and _lang_ attribute from HTML element are both _en_, exactly as declared on project descriptor.
 
 - site/en/index.htm
 ```html
