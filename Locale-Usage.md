@@ -1,6 +1,6 @@
 Usage example for project with multiple locale.
 
-## Declare Locale
+## Locale Declaration
 Locale support should be declared on [project descriptor](Project-Descriptor#locale). Locale format is usually [ISO two-letter code](https://en.wikipedia.org/wiki/ISO_639-1) but language with country code is supported. For example both `en` and `ro-RO` are valid locale. See [Locale format](Project#locale).
 
 Locale declaration order maters: first locale is considered the default one. All files without locale variants are considered as default locale.
@@ -46,7 +46,11 @@ Note that is not mandatory for locale file variant to be spelled exactly as decl
 ```
 
 ## Site Layout
-[WOOD tools](https://github.com/js-lib-com/wood-tasks/wiki) produces two sub-sites, one for every locale declared on project descriptor, see [locale declaration](#declare-locale).
+[WOOD tools](https://github.com/js-lib-com/wood-tasks/wiki) produces two sub-sites, one for every locale declared on project descriptor, see [locale declaration](#locale-declaration).
+
+If a locale is declared on project descriptor but there are no file with that locale variant, WOOD tools uses default locale. So sub-site is generated even if locale is not actually used on any file.
+
+Note that sub-site name and _lang_ attribute are both _en_, exactly as declared on project descriptor.
 
 - site/en/index.htm
 ```html
@@ -59,6 +63,8 @@ Note that is not mandatory for locale file variant to be spelled exactly as decl
 	</BODY>
 </HTML>
 ```
+
+Second sub-site name and _lang_ attribute are both _ro-RO_, as declared on project descriptor. Note also the page heading is loaded from string definition file _asset/string_ro.xml_.
 
 - site/ro-RO/index.htm
 ```html
