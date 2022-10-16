@@ -2,7 +2,7 @@ A WOOD project is a collection of loosely structured [components](Component); a 
 
 WOOD project has a root directory and all [paths](#file-path) are relative to this project root. By convention component name is the file path of the component directory. For example, component _page/index_ has component directory _/$project/page/index/_.
 
-Build tool scans project components and create site into build directory. In order to be processed by build tool every WOOD project should have [.wood.properties](#project-properties) file. This file contains local properties for WOOD tools and is not saved on [VCS](Glossary#vcs).
+Command line [build tool](https://github.com/js-lib-com/wood-tasks/wiki) scans project components and create site into build directory. In order to be processed by build tool every WOOD project should have [.wood.properties](#project-properties) file. This file contains local properties for WOOD tools and is not saved on [VCS](Glossary#vcs).
 
 Project instance is configured from a [project.xml](#project-descriptor) file; since there are sensible default value for all configurations this file is optional.
 
