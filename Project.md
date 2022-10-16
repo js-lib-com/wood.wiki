@@ -143,7 +143,7 @@ Use media query variant _portrait_ to annotate component style file.
 }
 ```
 
-For details see [media query](CSS-Style#media-queries) description.
+For details and usage see [media query](CSS-Style#media-queries) description.
 
 ### Component Path
 Component path is the [file path](#syntax) of the project directory where component files reside. Being a file path it is always relative to project root and always uses forward slash as path separator; anyway, component path cannot have variants. Component path can be also viewed as a sequence of path segments. Last path segment is usually known as component name.
