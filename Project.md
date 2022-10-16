@@ -121,7 +121,7 @@ Language code has the same limitations regarding old code as Java Locale class h
 #### Media Queries
 Media queries enable different styles based on device properties, for example screen width and height. On the other hand, WOOD allows to split media queries styles on style file variants with custom alias, for example _page/index/index_portrait.css_. 
 
-In order to use a media query file variant it should be declared on [project descriptor](Project-Descriptor#media-queries), media-query element; alias attribute is the file variant and expression attribute is media feature always related to screen media type.
+In order to use a media query file variant it should be declared on [project descriptor](Project-Descriptor#media-queries), media-query element; _alias_ attribute is the file variant and expression attribute is media feature always related to screen media type.
 
 ### Component Path
 Component path is the [file path](#syntax) of the project directory where component files reside. Being a file path it is always relative to project root and always uses forward slash as path separator; anyway, component path cannot have variants. Component path can be also viewed as a sequence of path segments. Last path segment is usually known as component name.
