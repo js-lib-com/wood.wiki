@@ -2,21 +2,20 @@ A WOOD project is a collection of loosely structured [components](Component); a 
 
 WOOD project has a root directory and all [paths](#file-path) are relative to this project root. By convention component name is the file path of the component directory. For example, component _page/index_ has component directory _/$project/page/index/_.
 
-Command line [build tool](https://github.com/js-lib-com/wood-tasks/wiki) scans project components and create site into build directory. In order to be processed by build tool every WOOD project should have [.wood.properties](#project-properties) file. This file contains local properties for WOOD tools and is not saved on [VCS](Glossary#vcs).
+Command line [build tool](https://github.com/js-lib-com/wood-tasks/wiki) scans components and create site into project build directory. In order to be processed by build tool every WOOD project should have project properties file: [.wood.properties](https://github.com/js-lib-com/wood-tasks/wiki). Trailing dot is a mark that file is intended to be hidden.
 
-Project instance is configured from a [project.xml](#project-descriptor) file; since there are sensible default value for all configurations this file is optional.
+Project properties is a Java properties file, mandatory for all WOOD projects that contains local development environment properties. File is hidden and is not pushed on [VCS](Glossary#vcs).
 
-## Project Properties
-Project properties is a Java properties file, mandatory for all WOOD projects that contains local development environment properties. File is hidden and is not pushed on VCS. It is used by WOOD tools.
-
-Project properties file name is _.wood.properties_. Trailing dot is mandatory; it is a mark that file is intended to be hidden. And here is a sample: 
-
-- .project.properties
+- .wood.properties
 ```properties
 runtime.home=D\:/runtime/
 runtime.port=8080
 runtime.name=tiny-store
 ```
+
+Project instance is configured from a [project.xml](#project-descriptor) file; since there are sensible default value for all configurations this file is optional.
+
+## Project Properties
 
 Here is an excerpt of some common properties. A particular WOOD task may or may not need properties; see task manual for required properties description. 
 
