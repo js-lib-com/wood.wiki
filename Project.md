@@ -98,7 +98,7 @@ CH    = ALPHA / DIGIT / "-" / "."   ; character is US-ASCII alphanumeric, dash a
 ```
 
 ### Variants
-Variants qualify file path so that one can create group of files with the same semantic content but differently presented, for example string variables for multi-locale support. One can see variants as a file name decorator.
+Variants qualify file path so that one can create group of files with the same semantic content but differently presented, for example string variables for multi-locale support.
 
 Variants are appended to file names, separated by underscore (\_) character. Is legal to have multiple variants, but every variant preceded by its separator - underscore (\_) character. Currently supported variants are locale and media queries for style files.
 
