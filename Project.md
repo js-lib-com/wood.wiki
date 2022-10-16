@@ -107,7 +107,7 @@ Locale variants are used for projects with internationalization support. This sh
 
 Pattern for locale variant has format similar to `Accept-Language` HTML header. Strictly speaking, locale variant format is not identical with HTML header; it uses only 2 digit ISO 639 alpha-2 language code and additional information is always country code, into ISO 3166 alpha-2 format. Dash separator and country code are optional. For example, `en` and `en-US` are both valid variants.
 
-Language code has the same limitations regarding old code as Java Locale class as. It accepts new codes but always generate old ones. For example an hebrew file can use both `iw` and `he` language code for locale variant but generated site page will always use `iw`.
+Language code has the same limitations regarding old code as Java Locale class has. It accepts new codes but always generate old ones. For example an hebrew file can use both `iw` and `he` language code for locale variant but generated site page will always use `iw`.
 
 #### Media Queries
 
