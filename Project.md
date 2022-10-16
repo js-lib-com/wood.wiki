@@ -65,7 +65,7 @@ Above directories description and couple new suggestions:
 | page | Web pages. |
 | template | Template components, both pages and child components. |
 | [theme](Project-Descriptor#theme-styles) | Theme styles common to all pages. |
-| widget | Similar to _compo_ but storing only widget components. |
+| widget | Similar to _compo_ but storing only widget components. This directory is optional; if missing widgets are stored on _compo_. |
 
 ## File Path
 File path identify project directories and files, usually component files like layout, styles and scripts. A file path is a standard Java file with couple syntax constrains: it is always relative to project root, always uses slash (/) for file separator, directory path is optional and file name supports [variants](#variants), separated by underscore.
