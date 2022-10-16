@@ -119,33 +119,9 @@ An example of a string definition file localized for Romanian language. Both _as
 Language code has the same limitations regarding old code as Java Locale class has. It accepts new codes but always generate old ones. For example an hebrew file can use both `iw` and `he` language code for locale variant but generated site page will always use `iw`.
 
 #### Media Queries
+Media queries enable different styles based on device properties, for example screen width and height. On the other hand, WOOD allows to split media queries styles on style file variants with custom alias, for example _page/index/index_portrait.css_. 
 
-```bnf
-variants    = +variant                   ; one or more variants
-variant     = V-SEP (locale / viewport / device / orientation / style / theme)
-locale      = language ?('-' country)    ; locale variant has language and optional country separated by dash
-language    = 2ALPHA                     ; lower case ISO 639 alpha-2 language code 
-country     = 2ALPHA                     ; upper case ISO 3166 alpha-2 country code
-viewport    = (V-CODE / H-CODE) 3*4DIGIT ; viewport maximum width or height variant
-device      = MOBILE / DESKTOP / TV-SET  ; the class of the device running web application
-orientation = PORTRAIT / LANDSCAPE       ; device orientation 
-style       = 1*APLHA S-CODE             ; site style variant has an arbitrary name with "-style" suffix
-theme       = 1*APLHA T-CODE             ; site theme variant has an arbitrary name with "-theme" suffix
-
-; terminal symbols definition
-V-SEP     = "_"                          ; variant separator is underscore that is not valid in names
-V-CODE    = "w"                          ; variant code for viewport maximum width
-H-CODE    = "h"                          ; variant code for viewport maximum height
-S-CODE    = "-style"                     ; site style variant code act as suffix
-T-CODE    = "-theme"                     ; site theme variant code act as suffix
-MOBILE    = "mobile"                     ; mobile device variant
-DESKTOP   = "desktop"                    ; desktop device variant
-TV-SET    = "tv-set"                     ; television set variant 
-PORTRAIT  = "portrait"                   ; device is used in portrait mode, that is, vertical
-LANDSCAPE = "landscape"                  ; device is used in landscape mode
-
-; ALPHA and DIGIT are described by RFC5234, Appendix B.1
-```
+In order to use a media query file variant it should be declared on [project descriptor](https://github.com/js-lib-com/wood/wiki/Project#media-queries), media-query element; alias attribute is the file variant and expression attribute is media feature always related to screen media type.
 
 ### Component Path
 Component path is the [file path](#syntax) of the project directory where component files reside. Being a file path it is always relative to project root and always uses forward slash as path separator; anyway, component path cannot have variants. Component path can be also viewed as a sequence of path segments. Last path segment is usually known as component name.
