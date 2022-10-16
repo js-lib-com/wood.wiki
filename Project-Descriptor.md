@@ -60,6 +60,8 @@ Here is a summary of currently implemented properties, by tag.
 
 ## Theme Styles
 
+## Locale
+
 ## Media Queries
 
 ```xml
