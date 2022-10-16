@@ -34,7 +34,7 @@ On project assets we have string definition files. File without variants is cons
 </string>
 ```
 
-String definition file for Romanian locale. If this locale is not declared on project descriptor, string definition file is ignored.
+Here is string definition file for Romanian locale. If this locale would not be declared on project descriptor, this string definition file would be ignored.
 
 Note that is not mandatory for locale file variant to be spelled exactly as declared on project descriptor. In this case declared locale is _ro-RO_ whereas locale variant is _ro_. String definition file could also be _asset/string_ro-RO.xml_; be aware on operating system with case sensitive file names.
 
