@@ -34,6 +34,8 @@ On project assets we have string definition files. File without variants is cons
 </string>
 ```
 
+String definition file for _ro_ locale - Romanian language. If this locale is not declared on project descriptor, string definition file is ignored.
+
 - asset/string_ro.xml
 ```xml
 <string>
