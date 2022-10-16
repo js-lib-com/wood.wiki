@@ -46,7 +46,7 @@ Note that is not mandatory for locale file variant to be spelled exactly as decl
 ```
 
 ## Site Layout
-[WOOD tools](https://github.com/js-lib-com/wood-tasks/wiki) produces two sub-sites, one for every locale declared on project descriptor, see [locale declaration](#locale-declaration).
+[WOOD tools](https://github.com/js-lib-com/wood-tasks/wiki) produces two sub-sites, one for every locale declared on project descriptor, see [locale declaration](#locale-declaration). In our case we will have _site/en_ and _site/ro-RO_ sub-sites.
 
 If a locale is declared on project descriptor but there are no file with that locale variant, WOOD tools uses default locale. So sub-site is generated even if locale is not actually used on any file.
 
