@@ -54,9 +54,18 @@ Here a sample project file system but is by no means imposed by [WOOD tools](htt
 
 ![](images/project-file-system.svg)
 
-| File | Description |
-|------|-------------|
-| asset | Project asset directory. |
+Above directories description and couple new suggestions:
+
+| Directory | Description |
+|-----------|-------------|
+| [assets](Project-Descriptor#project-assets) | Project global asset directory. |
+| compo | Project child components. |
+| gen | Generate script stubs for back-end services. |
+| lib | Third party libraries, scripts and style files. |
+| page | Web pages. |
+| template | Template components, both pages and child components. |
+| [theme](Project-Descriptor#theme-styles) | Theme styles common to all pages. |
+| widget | Similar to _compo_ but storing only widget components. |
 
 ## File Path
 File path identify project directories and files, usually component files like layout, styles and scripts. A file path is a standard Java file with couple syntax constrains: it is always relative to project root, always uses slash (/) for file separator, directory path is optional and file name supports [variants](#variants), separated by underscore.
