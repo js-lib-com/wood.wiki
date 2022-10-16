@@ -25,7 +25,7 @@ Lets consider a page with a reference to a string variable - `@string/title`.
 </body>
 ```
 
-On project assets we have string definition files.
+On project assets we have string definition files. File without variants is considered default locale, in our case _en_. This is because on project descriptor first declared locale is indeed _en_.
 
 - asset/string.xml
 ```xml
