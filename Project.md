@@ -121,7 +121,7 @@ Language code has the same limitations regarding old code as Java Locale class h
 #### Media Queries
 Media queries enable different styles based on device properties, for example screen width and height. On the other hand, WOOD allows to split media queries styles on style file variants with custom alias, for example _page/index/index_portrait.css_. 
 
-In order to use a media query file variant it should be declared on [project descriptor](Project-Descriptor#media-queries), media-query element; _alias_ attribute is the file variant and expression attribute is media feature always related to screen media type.
+In order to use a media query file variant it should be declared on [project descriptor](Project-Descriptor#media-queries), media-query element; _alias_ attribute is the file variant and _expression_ attribute is media feature always related to screen media type.
 
 Declare media query with alias _portrait_.
 
