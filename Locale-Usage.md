@@ -1,3 +1,6 @@
+Usage example for project with multiple locale.
+
+## Declare Locale
 Locale support should be declared on project descriptor.
 
 - project.xml
@@ -6,6 +9,8 @@ Locale support should be declared on project descriptor.
 	<locale>en, ro</locale>
 </project>
 ```
+
+## Locale Variants
 
 - page/index/index.htm
 ```html
@@ -27,6 +32,8 @@ Locale support should be declared on project descriptor.
 	<title>Titlu pagină</title>
 </string>
 ```
+
+## Site Layout
 
 - site/en/index.htm
 ```html
