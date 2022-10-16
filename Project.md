@@ -59,13 +59,13 @@ Above directories description and couple new suggestions:
 | Directory | Description |
 |-----------|-------------|
 | [asset](Project-Descriptor#project-assets) | Project global resource files. |
-| compo | Project child components, optionally including widget components too. |
+| compo | Project child components, optionally including [widget components](Component#widget) too. |
 | gen | Generate script stubs for back-end services integration. |
 | lib | Third party libraries, scripts and style files. |
 | page | Web pages based on page templates from _template_ directory. |
 | template | Template components, both pages and child components. |
 | [theme](Project-Descriptor#theme-styles) | Styles files concerning visual aspect only, common to all pages. Layout styles are on components. |
-| widget | Similar to _compo_ but storing only [widget components](Component#widget), optional; if missing, widgets are stored on _compo_. |
+| widget | Similar to _compo_ but storing only widget components, optional; if missing, widgets are stored on _compo_. |
 
 Project core files:
 
