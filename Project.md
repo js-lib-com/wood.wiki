@@ -107,6 +107,8 @@ Locale variants are used for projects with internationalization support. This sh
 
 Pattern for locale variant has format similar to `Accept-Language` HTML header. Strictly speaking, locale variant format is not identical with HTML header; it uses only 2 digit ISO 639 alpha-2 language code and additional information is always country code, into ISO 3166 alpha-2 format. Dash separator and country code are optional. For example, `ro` and `ro-RO` are both valid variants.
 
+An example of a string definition file localized for Romanian language. Both _asset/string_ro.xml_ and _asset/string_ro-RO.xml_ file names are processed the same.
+
 - asset/string_ro.xml (asset/string_ro-RO.xml)
 ```xml
 <string>
