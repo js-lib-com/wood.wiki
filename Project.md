@@ -17,6 +17,7 @@ Project instance is configured from a [project.xml](Project-Descriptor) file; si
 
 [Project descriptor](Project-Descriptor) is a XML file that contains global project properties similar in structure with [component descriptor](Component-Descriptor). In fact there may be properties present on both project and component descriptor, in which case component takes precedence.
 
+- project.xml
 ```xml
 <project>
 	<asset-dir>asset</asset-dir>
