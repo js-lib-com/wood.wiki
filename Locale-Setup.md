@@ -42,7 +42,7 @@ Locale support should be declared on project descriptor.
 
 - site/ro/index.htm
 ```html
-<HTML lang="en">
+<HTML lang="ro">
 	<HEAD>
 		...
 	</HEAD>
