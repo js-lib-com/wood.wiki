@@ -1,51 +1,34 @@
-A WOOD project is a collection of loosely structured [components](Component); a component's files are stored in a single directory and component directory location into project [file system]((#file-system)) is not constrained. Excepting project [assets](#project-assets) and [theme](#theme-styles) there are no predefined directories.
+A WOOD project is a collection of loosely structured [components](Component); a component's files are stored in a single directory and component directory location into project [file system](#file-system) is not constrained. Excepting project [assets](Project-Descriptor#project-assets) and [theme](Project-Descriptor#theme-styles) there are no predefined directories.
 
-WOOD project has a root directory and all [paths](#file-path) are relative to this project root. By convention component name is the file path of the component directory. For example, component _page/index_ has component directory _/$project/page/index/_.
-
-Build tool scans project components and create site into build directory. In order to be processed by build tool every WOOD project should have [.wood.properties](#project-properties) file. This file contains local properties for WOOD tools and is not saved on [VCS](Glossary#vcs).
-
-Project instance is configured from a [project.xml](#project-descriptor) file; since there are sensible default value for all configurations this file is optional.
+Project has a root directory and all [paths](#file-path) are relative to this project root. By convention component name is the file path of the component directory. For example, component _page/index_ has component directory _/$project/page/index/_.
 
 ## Project Properties
-Project properties is a Java properties file, mandatory for all WOOD projects that contains local development environment properties. File is hidden and is not pushed on VCS. It is used by WOOD tools.
+WOOD [command line tool](https://github.com/js-lib-com/wood-tasks/wiki) manages components and generate W3C site into project build directory. In order to be processed by build tool every WOOD project should have project properties file [.wood.properties](https://github.com/js-lib-com/wood-tasks/wiki/Project-Properties).
 
-Project properties file name is _.wood.properties_. Trailing dot is mandatory; it is a mark that file is intended to be hidden. And here is a sample: 
+Project properties is a Java properties file that contains local development environment properties. Remember that Java properties API requires escaping for equal (=) and colon (:) characters. Project properties file is hidden and is not pushed to [VCS](Glossary#vcs).
 
-- .project.properties
+- .wood.properties
 ```properties
 runtime.home=D\:/runtime/
 runtime.port=8080
 runtime.name=tiny-store
 ```
 
-Here is an excerpt of some common properties. A particular WOOD task may or may not need properties; see task manual for required properties description. 
-
-| Property | Description |
-|----------|-------------|
-| dev.server | |
-| imagick.convert.path | |
-| repository.dir | |
-| repository.url | |
-| runtime.context | |
-| runtime.home | Local runtime directory, e.g. Tomcat server base. |
-| runtime.name | |
-| runtime.port | Local runtime listening port. |
+See WOOD [command line tool](https://github.com/js-lib-com/wood-tasks/wiki) for details.
 
 ## Project Descriptor
-Project descriptor is a XML file that contains global project properties similar in structure with [component descriptor](Component-Descriptor). In fact there may be properties present on both project and component descriptor, in which case component takes precedence.
+Project instance is configured from a [project.xml](Project-Descriptor) file; since there are sensible default value for all configurations this file is optional.
 
-Project descriptor file name is _project.xml_ and is located on project root.
+[Project descriptor](Project-Descriptor) is a XML file that contains global project properties similar in structure with [component descriptor](Component-Descriptor). In fact there may be properties present on both project and component descriptor, in which case component takes precedence.
 
+- project.xml
 ```xml
 <project>
-	<name>tiny-strore</name>
-	<operators>XMLNS</operators>
-
 	<asset-dir>asset</asset-dir>
 	<theme-dir>theme</theme-dir>
 	<build-dir>target/site</build-dir>
-	<exclude-dirs>target/</exclude-dirs>
 
+	<operators>XMLNS</operators>
 	<locale>en-US</locale>
 	...
 	<media-queries>
@@ -54,17 +37,18 @@ Project descriptor file name is _project.xml_ and is located on project root.
 	</media-queries>
 
 	<head>
-		<meta http-equiv="X-UA-Compatible" content="IE=9; IE=8; IE=7; IE=EDGE"></meta>
 		<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0"></meta>
 		...
 	</head>
 </project>
 ```
 
-## File System
-Project is a not constrained tree of directories and files, source files, resource files - mostly media, variables definition files, and descriptors. Directories hierarchy is indeed not constrained but there are naming conventions for component files - see [component](Component) description.
+See [project descriptor](Project-Descriptor) description.
 
-It is recommended as good practice to have separated modules for user interface and back-end logic. Anyway, there are no constraints that impose this separation of concerns. It is, for example, allowed to embed WOOD project directories in a master Java project, perhaps Eclipse, e.g. a `lib` directory for both WOOD components and Java archives. Anyway, master project files must not use file extensions expected by this tool library and files name should obey syntax described by [file path](#file-path). Finally, there is the option to exclude certain directories from WOOD builder processing.
+## File System
+Project is a not constrained tree of directories and files: source files, resource files - mostly media, variables definition files, and descriptors. Directories hierarchy is indeed not constrained but there are naming conventions for component files - see [component](Component) description.
+
+It is recommended as good practice to have separated modules for user interface and back-end logic. Anyway, there are no constraints that impose this separation of concerns and there is the option to [exclude](Project-Descriptor#excluded-directories) certain directories from WOOD tool processing.
 
 ## File Path
 File path identify project directories and files, usually component files like layout, styles and scripts. A file path is a standard Java file with couple syntax constrains: it is always relative to project root, always uses slash (/) for file separator, directory path is optional and file name supports [variants](#variants), separated by underscore.
@@ -136,32 +120,3 @@ Component paths are used on layout files to declare [components relations](Compo
 Both _template/page_ and _compo/button_ are component paths. Their related directory path is _/$project/template/page/_, respective _/$project/compo/button/_.
 
 ## Site Layout
-
-## Operator Naming
- 
-| Strategy | Name | Description |
-|----------|------|-------------|
-| ATTR | Attribute Name | Simple attribute name. Because it does not use prefix it is prone to name collision but is simple to use. |
-| DATA_ATTR | Custom Attribute Name | Uses HTML custom attribute name, that is, prefixed with `data-`. This naming convention is a trade-off between simplicity to use and avoiding name collisions. |
-| XMLNS | XML Namespace | This is default naming strategy and offer a clear separation for WOOD operator name space. Anyway, add complexity because name space should be declared with WOOD URI: `xmlns:wood="js-lib.com/wood"`. |
-
-## Project Assets
-
-## Theme Styles
-
-## Media Queries
-
-```xml
-<project>
-	...
-	<media-queries>
-		<media-query alias="portrait" expression="orientation: portrait" />
-		<media-query alias="lgd" expression="min-width: 1200px" />
-		<media-query alias="mdd" expression="max-width: 992px" />
-		<media-query alias="smd" expression="max-width: 768px" />
-		<media-query alias="xsd" expression="max-width: 560px" />
-		<media-query alias="h700" expression="max-height: 700px" />
-	</media-queries>
-	...
-</project>
-```

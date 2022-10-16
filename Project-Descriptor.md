@@ -43,6 +43,36 @@ Here is a summary of currently implemented properties, by tag.
 | package        | Package             | empty string     | Qualified package name used to identify the project on Maven coordinates. |
 | script         | Include Script      | empty list       | Reference to JavaScript files or embedded script. |
 | service-worker | PWA Service Worker  | ServiceWorker.js | File path to script implementing PWA service worker. |
-| technology     | Technology          | js-lib           | Technology. |
 | theme-dir      | Project Theme       | theme            | Project theme directory. |
 | title          | Page Title          | project basename | Title injected into generated page header, <title> element. |
+
+## Operator Naming
+ 
+| Strategy | Name | Description |
+|----------|------|-------------|
+| ATTR | Attribute Name | Simple attribute name. Because it does not use prefix it is prone to name collision but is simple to use. |
+| DATA_ATTR | Custom Attribute Name | Uses HTML custom attribute name, that is, prefixed with `data-`. This naming convention is a trade-off between simplicity to use and avoiding name collisions. |
+| XMLNS | XML Namespace | This is default naming strategy and offer a clear separation for WOOD operator name space. Anyway, add complexity because name space should be declared with WOOD URI: `xmlns:wood="js-lib.com/wood"`. |
+
+## Excluded Directories
+
+## Project Assets
+
+## Theme Styles
+
+## Media Queries
+
+```xml
+<project>
+	...
+	<media-queries>
+		<media-query alias="portrait" expression="orientation: portrait" />
+		<media-query alias="lgd" expression="min-width: 1200px" />
+		<media-query alias="mdd" expression="max-width: 992px" />
+		<media-query alias="smd" expression="max-width: 768px" />
+		<media-query alias="xsd" expression="max-width: 560px" />
+		<media-query alias="h700" expression="max-height: 700px" />
+	</media-queries>
+	...
+</project>
+```
