@@ -77,3 +77,6 @@ Second sub-site name and _lang_ attribute are both _ro-RO_, as declared on proje
 	</BODY>
 </HTML>
 ```
+
+---
+Last updated 9/8/2022.
