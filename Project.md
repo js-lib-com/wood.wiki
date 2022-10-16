@@ -13,12 +13,9 @@ runtime.port=8080
 runtime.name=tiny-store
 ```
 
-Project instance is configured from a [project.xml](#project-descriptor) file; since there are sensible default value for all configurations this file is optional.
+Project instance is configured from a [project.xml](Project-Descriptor) file; since there are sensible default value for all configurations this file is optional.
 
-## Project Descriptor
 Project descriptor is a XML file that contains global project properties similar in structure with [component descriptor](Component-Descriptor). In fact there may be properties present on both project and component descriptor, in which case component takes precedence.
-
-Project descriptor file name is _project.xml_ and is located on project root.
 
 ```xml
 <project>
