@@ -10,6 +10,7 @@ Locale declaration order maters: first locale is considered the default one. All
 - project.xml
 ```xml
 <project>
+	<!-- project locale declaration -->
 	<locale>en, ro-RO</locale>
 </project>
 ```
