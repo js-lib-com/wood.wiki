@@ -15,21 +15,6 @@ runtime.name=tiny-store
 
 Project instance is configured from a [project.xml](#project-descriptor) file; since there are sensible default value for all configurations this file is optional.
 
-## Project Properties
-
-Here is an excerpt of some common properties. A particular WOOD task may or may not need properties; see task manual for required properties description. 
-
-| Property | Description |
-|----------|-------------|
-| dev.server | |
-| imagick.convert.path | |
-| repository.dir | |
-| repository.url | |
-| runtime.context | |
-| runtime.home | Local runtime directory, e.g. Tomcat server base. |
-| runtime.name | |
-| runtime.port | Local runtime listening port. |
-
 ## Project Descriptor
 Project descriptor is a XML file that contains global project properties similar in structure with [component descriptor](Component-Descriptor). In fact there may be properties present on both project and component descriptor, in which case component takes precedence.
 
