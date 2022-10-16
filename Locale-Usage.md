@@ -1,16 +1,16 @@
 Usage example for project with multiple locale.
 
 ## Declare Locale
-Locale support should be declared on [project descriptor](Project-Descriptor#locale). Locale format is usually [ISO two-letter code](https://en.wikipedia.org/wiki/ISO_639-1) but language with country code is supported. For example both `en` and `en-US` are valid locale. See [Locale format](Project#locale).
+Locale support should be declared on [project descriptor](Project-Descriptor#locale). Locale format is usually [ISO two-letter code](https://en.wikipedia.org/wiki/ISO_639-1) but language with country code is supported. For example both `en` and `ro-RO` are valid locale. See [Locale format](Project#locale).
 
 Locale declaration order maters: first locale is considered the default one. All files without locale variants are considered as default locale.
 
-[WOOD tools](https://github.com/js-lib-com/wood-tasks/wiki) will generate a complete site for every locale defined in project descriptor. Sub-site name is exactly as declared, _en_ or _en-US_.
+[WOOD tools](https://github.com/js-lib-com/wood-tasks/wiki) will generate a complete site for every locale defined in project descriptor. Sub-site names are exactly as declared, _en_ and _ro-RO_. The same goes for _lang_ attribute from HTML element.
 
 - project.xml
 ```xml
 <project>
-	<locale>en, ro</locale>
+	<locale>en, ro-RO</locale>
 </project>
 ```
 
@@ -34,7 +34,9 @@ On project assets we have string definition files. File without variants is cons
 </string>
 ```
 
-String definition file for _ro_ locale - Romanian language. If this locale is not declared on project descriptor, string definition file is ignored.
+String definition file for Romanian locale. If this locale is not declared on project descriptor, string definition file is ignored.
+
+Note that is not mandatory for locale file variant to be spelled exactly as declared on project descriptor. In this case declared locale is _ro-RO_ whereas locale variant is _ro_. String definition file could also be _asset/string_ro-RO.xml_; be aware on operating system with case sensitive file names.
 
 - asset/string_ro.xml
 ```xml
@@ -57,9 +59,9 @@ String definition file for _ro_ locale - Romanian language. If this locale is no
 </HTML>
 ```
 
-- site/ro/index.htm
+- site/ro-RO/index.htm
 ```html
-<HTML lang="ro">
+<HTML lang="ro-RO">
 	<HEAD>
 		...
 	</HEAD>
