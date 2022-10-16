@@ -43,7 +43,7 @@ Project instance is configured from a [project.xml](Project-Descriptor) file; si
 </project>
 ```
 
-See [Project descriptor](Project-Descriptor) description.
+See [project descriptor](Project-Descriptor) description.
 
 ## File System
 Project is a not constrained tree of directories and files, source files, resource files - mostly media, variables definition files, and descriptors. Directories hierarchy is indeed not constrained but there are naming conventions for component files - see [component](Component) description.
