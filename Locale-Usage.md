@@ -3,6 +3,8 @@ Usage example for project with multiple locale.
 ## Declare Locale
 Locale support should be declared on [project descriptor](Project-Descriptor#locale). Locale format is usually [ISO two-letter code](https://en.wikipedia.org/wiki/ISO_639-1) but language with country code is supported. For example both `en` and `en-US` are valid locale. See [Locale format](Project#locale).
 
+Locale declaration order maters: first locale is considered the default one. All files without locale variants are considered as default locale.
+
 [WOOD tools](https://github.com/js-lib-com/wood-tasks/wiki) will generate a complete site for every locale defined in project descriptor. Sub-site name is exactly as declared, _en_ or _en-US_.
 
 - project.xml
@@ -13,13 +15,17 @@ Locale support should be declared on [project descriptor](Project-Descriptor#loc
 ```
 
 ## Locale Variants
+Lets consider a page with a reference to a string variable - `@string/title`.
 
 - page/index/index.htm
 ```html
 <body>
+	<!-- string variable reference -->
 	<h1>@string/title</h1>
 </body>
 ```
+
+On project assets we have string definition files.
 
 - asset/string.xml
 ```xml
