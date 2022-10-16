@@ -2,6 +2,7 @@ A WOOD project is a collection of loosely structured [components](Component); a 
 
 Project has a root directory and all [paths](#file-path) are relative to this project root. By convention component name is the file path of the component directory. For example, component _page/index_ has component directory _/$project/page/index/_.
 
+## Project Properties
 WOOD [command line tool](https://github.com/js-lib-com/wood-tasks/wiki) manages components and generate W3C site into project build directory. In order to be processed by build tool every WOOD project should have project properties file [.wood.properties](https://github.com/js-lib-com/wood-tasks/wiki/Project-Properties).
 
 Project properties is a Java properties file that contains local development environment properties. Remember that Java properties API requires escaping for equal (=) and colon (:) characters. Project properties file is hidden and is not pushed to [VCS](Glossary#vcs).
@@ -13,6 +14,7 @@ runtime.port=8080
 runtime.name=tiny-store
 ```
 
+## Project Descriptor
 Project instance is configured from a [project.xml](Project-Descriptor) file; since there are sensible default value for all configurations this file is optional.
 
 [Project descriptor](Project-Descriptor) is a XML file that contains global project properties similar in structure with [component descriptor](Component-Descriptor). In fact there may be properties present on both project and component descriptor, in which case component takes precedence.
