@@ -50,7 +50,13 @@ Project is a not constrained tree of directories and files: source files, resour
 
 It is recommended as good practice to have separated modules for user interface and back-end logic. Anyway, there are no constraints that impose this separation of concerns and there is the option to [exclude](Project-Descriptor#excluded-directories) certain directories from WOOD tool processing.
 
+Here a sample project file system but is not imposed by WOOD tools. Take it as it is, just a suggestion.
+
 ![](images/project-file-system.svg)
+
+| File | Description |
+|------|-------------|
+| asset | Project asset directory. |
 
 ## File Path
 File path identify project directories and files, usually component files like layout, styles and scripts. A file path is a standard Java file with couple syntax constrains: it is always relative to project root, always uses slash (/) for file separator, directory path is optional and file name supports [variants](#variants), separated by underscore.
