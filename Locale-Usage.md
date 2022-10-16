@@ -1,7 +1,7 @@
 Usage example for project with multiple locale.
 
 ## Declare Locale
-Locale support should be declared on project descriptor.
+Locale support should be declared on project descriptor. See [locale format](Project#locale).
 
 - project.xml
 ```xml
