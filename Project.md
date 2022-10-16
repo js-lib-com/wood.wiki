@@ -46,7 +46,7 @@ Project instance is configured from a [project.xml](Project-Descriptor) file; si
 See [project descriptor](Project-Descriptor) description.
 
 ## File System
-Project is a not constrained tree of directories and files, source files, resource files - mostly media, variables definition files, and descriptors. Directories hierarchy is indeed not constrained but there are naming conventions for component files - see [component](Component) description.
+Project is a not constrained tree of directories and files: source files, resource files - mostly media, variables definition files, and descriptors. Directories hierarchy is indeed not constrained but there are naming conventions for component files - see [component](Component) description.
 
 It is recommended as good practice to have separated modules for user interface and back-end logic. Anyway, there are no constraints that impose this separation of concerns. It is, for example, allowed to embed WOOD project directories in a master Java project, perhaps Eclipse, e.g. a `lib` directory for both WOOD components and Java archives. Anyway, master project files must not use file extensions expected by this tool library and files name should obey syntax described by [file path](#file-path). Finally, there is the option to exclude certain directories from WOOD builder processing.
 
