@@ -50,7 +50,7 @@ Project is a not constrained tree of directories and files: source files, resour
 
 It is recommended as good practice to have separated modules for user interface and back-end logic. Anyway, there are no constraints that impose this separation of concerns and there is the option to [exclude](Project-Descriptor#excluded-directories) certain directories from WOOD tool processing.
 
-Here a sample project file system but is by no means imposed by [WOOD tools](https://github.com/js-lib-com/wood-tasks/wiki). Take it as it is, just a suggestion.
+Here a sample project file system but is by no means imposed by [WOOD tools](https://github.com/js-lib-com/wood-tasks/wiki). Please take it as it is, just a suggestion.
 
 ![](images/project-file-system.svg)
 
