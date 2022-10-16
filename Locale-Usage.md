@@ -1,7 +1,7 @@
 Usage example for project with multiple locale.
 
 ## Declare Locale
-Locale support should be declared on project descriptor. Locale format is usually [ISO two-letter code](https://en.wikipedia.org/wiki/ISO_639-1) but language with country code is supported. For example both `en` and `en-US` are valid locale. See [Locale format](Project#locale).
+Locale support should be declared on [project descriptor](Project-Descriptor#locale). Locale format is usually [ISO two-letter code](https://en.wikipedia.org/wiki/ISO_639-1) but language with country code is supported. For example both `en` and `en-US` are valid locale. See [Locale format](Project#locale).
 
 [WOOD tools](https://github.com/js-lib-com/wood-tasks/wiki) will generate a complete site for every locale defined in project descriptor. Sub-site name is exactly as declared, _en_ or _en-US_.
 
