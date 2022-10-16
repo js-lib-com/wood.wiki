@@ -100,7 +100,7 @@ CH    = ALPHA / DIGIT / "-" / "."   ; character is US-ASCII alphanumeric, dash a
 ### Variants
 Variants qualify file path so that one can create group of files with the same semantic content but differently presented, for example string variables for multi-locale support. One can see variants as a file name decorator.
 
-Variants are appended to file names, separated by underscore (_) character. Is legal to have multiple variants, but every variant preceded by its separator - underscore (_) character. Currently supported variants are locale and media queries for style files.
+Variants are appended to file names, separated by underscore (\_) character. Is legal to have multiple variants, but every variant preceded by its separator - underscore (\_) character. Currently supported variants are locale and media queries for style files.
 
 Pattern for locale variant in format similar to `Accept-Language` HTML header. Strictly, locale variant is not identically HTML header format; it uses only 2 digit ISO 639 alpha-2 language code and additional information is always country code, into ISO 3166 alpha-2 format. Dash separator and country code are optional. For example `en` and `en-US` are both valid variants.
 
