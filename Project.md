@@ -4,7 +4,7 @@ Project has a root directory and all [paths](#file-path) are relative to this pr
 
 WOOD [command line tool](https://github.com/js-lib-com/wood-tasks/wiki) manages components and generate W3C site into project build directory. In order to be processed by build tool every WOOD project should have project properties file [.wood.properties](https://github.com/js-lib-com/wood-tasks/wiki/Project-Properties).
 
-Project properties is a Java properties file that contains local development environment properties. File is hidden and is not pushed on [VCS](Glossary#vcs).
+Project properties is a Java properties file that contains local development environment properties. Remember that Java properties API requires escaping on some characters. Project properties file is hidden and is not pushed to [VCS](Glossary#vcs).
 
 - .wood.properties
 ```properties
