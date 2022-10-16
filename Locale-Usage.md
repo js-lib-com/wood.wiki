@@ -46,6 +46,7 @@ Note that is not mandatory for locale file variant to be spelled exactly as decl
 ```
 
 ## Site Layout
+[WOOD tools](https://github.com/js-lib-com/wood-tasks/wiki) produces two sub-sites, one for every locale declared on project descriptor, see [locale declaration](#declare-locale).
 
 - site/en/index.htm
 ```html
