@@ -19,14 +19,12 @@ Project instance is configured from a [project.xml](Project-Descriptor) file; si
 
 ```xml
 <project>
-	<name>tiny-strore</name>
-	<operators>XMLNS</operators>
-
 	<asset-dir>asset</asset-dir>
 	<theme-dir>theme</theme-dir>
 	<build-dir>target/site</build-dir>
 	<exclude-dirs>target/</exclude-dirs>
 
+	<operators>XMLNS</operators>
 	<locale>en-US</locale>
 	...
 	<media-queries>
