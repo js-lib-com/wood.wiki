@@ -5,6 +5,7 @@ Locale support should be declared on project descriptor.
 <project>
 	<locale>en, ro</locale>
 </project>
+```
 
 - page/index/index.htm
 ```html
