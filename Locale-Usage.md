@@ -38,7 +38,7 @@ Here is string definition file for Romanian locale. If this locale would not be 
 
 Note that is not mandatory for locale file variant to be spelled exactly as declared on project descriptor. In this case declared locale is _ro-RO_ whereas locale variant is _ro_. String definition file could also be _asset/string_ro-RO.xml_; be aware on operating system with case sensitive file names.
 
-- asset/string_ro.xml
+- asset/string_ro.xml (asset/string_ro-RO.xml)
 ```xml
 <string>
 	<title>Titlu pagină</title>
