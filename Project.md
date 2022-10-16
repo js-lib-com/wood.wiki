@@ -113,32 +113,3 @@ Component paths are used on layout files to declare [components relations](Compo
 Both _template/page_ and _compo/button_ are component paths. Their related directory path is _/$project/template/page/_, respective _/$project/compo/button/_.
 
 ## Site Layout
-
-## Operator Naming
- 
-| Strategy | Name | Description |
-|----------|------|-------------|
-| ATTR | Attribute Name | Simple attribute name. Because it does not use prefix it is prone to name collision but is simple to use. |
-| DATA_ATTR | Custom Attribute Name | Uses HTML custom attribute name, that is, prefixed with `data-`. This naming convention is a trade-off between simplicity to use and avoiding name collisions. |
-| XMLNS | XML Namespace | This is default naming strategy and offer a clear separation for WOOD operator name space. Anyway, add complexity because name space should be declared with WOOD URI: `xmlns:wood="js-lib.com/wood"`. |
-
-## Project Assets
-
-## Theme Styles
-
-## Media Queries
-
-```xml
-<project>
-	...
-	<media-queries>
-		<media-query alias="portrait" expression="orientation: portrait" />
-		<media-query alias="lgd" expression="min-width: 1200px" />
-		<media-query alias="mdd" expression="max-width: 992px" />
-		<media-query alias="smd" expression="max-width: 768px" />
-		<media-query alias="xsd" expression="max-width: 560px" />
-		<media-query alias="h700" expression="max-height: 700px" />
-	</media-queries>
-	...
-</project>
-```
