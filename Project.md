@@ -105,7 +105,7 @@ Variants are appended to file names, separated by underscore (\_) character. Is 
 #### Locale
 Locale variants are used for projects with internationalization support. This should be declared on [locale property](Project-Descriptor#locale) from project descriptor.
 
-Pattern for locale variant in format similar to `Accept-Language` HTML header. Strictly, locale variant is not identically HTML header format; it uses only 2 digit ISO 639 alpha-2 language code and additional information is always country code, into ISO 3166 alpha-2 format. Dash separator and country code are optional. For example `en` and `en-US` are both valid variants.
+Pattern for locale variant has format similar to `Accept-Language` HTML header. Strictly, locale variant is not identically HTML header format; it uses only 2 digit ISO 639 alpha-2 language code and additional information is always country code, into ISO 3166 alpha-2 format. Dash separator and country code are optional. For example `en` and `en-US` are both valid variants.
 
 Language code has the same limitations regarding old code as Java Locale class as. It accepts new codes but always generate old ones. For example an hebrew file can use both `iw` and `he` language code for locale variant but generated site page will always use `iw`.
 
