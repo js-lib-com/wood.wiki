@@ -123,6 +123,8 @@ Media queries enable different styles based on device properties, for example sc
 
 In order to use a media query file variant it should be declared on [project descriptor](Project-Descriptor#media-queries), media-query element; _alias_ attribute is the file variant and expression attribute is media feature always related to screen media type.
 
+Declare media query with alias _portrait_.
+
 - project.xml
 ```xml
 <project>
@@ -132,6 +134,8 @@ In order to use a media query file variant it should be declared on [project des
 </project>
 ```
 
+Use media query variant _portrait_ to annotate component style file.
+
 - page/index/index_portrait.css
 ```css
 .page > .header {
@@ -139,7 +143,7 @@ In order to use a media query file variant it should be declared on [project des
 }
 ```
 
-For details see [media query usage](CSS-Style#media-queries).
+For details see [media query](CSS-Style#media-queries) description.
 
 ### Component Path
 Component path is the [file path](#syntax) of the project directory where component files reside. Being a file path it is always relative to project root and always uses forward slash as path separator; anyway, component path cannot have variants. Component path can be also viewed as a sequence of path segments. Last path segment is usually known as component name.
