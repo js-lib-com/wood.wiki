@@ -30,6 +30,7 @@ On project assets we have string definition files. File without variants is cons
 - asset/string.xml
 ```xml
 <string>
+	<!-- string variable definition for English locale -->
 	<title>Page Title</title>
 </string>
 ```
@@ -41,6 +42,7 @@ Note that is not mandatory for locale file variant to be spelled exactly as decl
 - asset/string_ro.xml (asset/string_ro-RO.xml)
 ```xml
 <string>
+	<!-- string variable definition for Romanian locale -->
 	<title>Titlu pagină</title>
 </string>
 ```
