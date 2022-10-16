@@ -2,7 +2,7 @@ A WOOD project is a collection of loosely structured [components](Component); a 
 
 WOOD project has a root directory and all [paths](#file-path) are relative to this project root. By convention component name is the file path of the component directory. For example, component _page/index_ has component directory _/$project/page/index/_.
 
-Command line [build tool](https://github.com/js-lib-com/wood-tasks/wiki) scans components and create site into project build directory. In order to be processed by build tool every WOOD project should have project properties file: [.wood.properties](https://github.com/js-lib-com/wood-tasks/wiki). Trailing dot is a mark that file is intended to be hidden.
+Command line [build tool](https://github.com/js-lib-com/wood-tasks/wiki) scans components and create site into project build directory. In order to be processed by build tool every WOOD project should have project properties file: [.wood.properties](https://github.com/js-lib-com/wood-tasks/wiki/Project-Properties). Trailing dot is a mark that file is intended to be hidden.
 
 Project properties is a Java properties file, mandatory for all WOOD projects that contains local development environment properties. File is hidden and is not pushed on [VCS](Glossary#vcs).
 
