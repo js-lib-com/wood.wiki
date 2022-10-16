@@ -60,7 +60,7 @@ Above directories description and couple new suggestions:
 |-----------|-------------|
 | [asset](Project-Descriptor#project-assets) | Project global resource files. |
 | compo | Project child components. |
-| gen | Generate script stubs for back-end services. |
+| gen | Generate script stubs for back-end services integration. |
 | lib | Third party libraries, scripts and style files. |
 | page | Web pages based on page templates from _template_ directory. |
 | template | Template components, both pages and child components. |
