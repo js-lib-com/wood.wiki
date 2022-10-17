@@ -48,7 +48,7 @@ Here is a summary of currently implemented properties, by tag.
 | title          | [Page Title](#page-title) | project basename | Title injected into generated page header, <title> element. |
 
 ## Authors
-List of comma separated developers. Used to initialize page meta author. Usually author name is followed by its email address.
+List of comma separated developers. Used to initialize page meta author. Usually author name is its email address, in full format: display name and email address in brackets.
 
 ```xml
 <project>
