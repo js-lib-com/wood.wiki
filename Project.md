@@ -161,3 +161,5 @@ Component paths are used on layout files to declare [components relations](Compo
 Both _template/page_ and _compo/button_ are component paths. Their related directory path is _/$project/template/page/_, respective _/$project/compo/button/_.
 
 ## Site Layout
+
+![](images/site-layout.svg)
