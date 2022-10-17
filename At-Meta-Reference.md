@@ -112,7 +112,7 @@ Note that references resolver invocation, at point 3, implements recursive loop 
 See [Variables](Variables) for more details and usage.
 
 ### Resource Files
-Regarding resource files, at-meta reference is a sort of abstract addressing. It does not identify precisely the file; extension and variants are not included into resource reference. Also resource file can be stored private into component directory or global into project [assets](Project-Descriptor#project-assets). Anyway, resource file references support sub-directories, for example `@image/icon/logo`.
+Regarding resource files, at-meta reference is a sort of abstract addressing. It does not identify precisely the file; extension and variants are not included into resource reference. Also resource file can be stored private into component directory or global into [project assets](Project-Descriptor#project-assets). Anyway, resource file references support sub-directories, for example `@image/icon/logo`.
 
 Resource file references can be used in any component source file less variables definition files, that can contain references only to variables.
 
