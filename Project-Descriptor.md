@@ -48,12 +48,22 @@ Here is a summary of currently implemented properties, by tag.
 | title          | [Page Title](#page-title) | project basename | Title injected into generated page header, <title> element. |
 
 ## Authors
-
+List of comma separated developers. Used to initialize page meta author.
 
 ```xml
 <project>
 	<authors>John Doe<john.doe@email.com>, Jane Doe<jane.doe@email.com></authors>
 </project>
+```
+
+Authors value is copied as it is into all pages header. If authors element is missing meta author header is no included. If there are more authors prefix the authors list with _co-authored by_.
+
+```html
+<HTML>
+	<HEAD>
+		<META content="co-authored by John Doe<john.doe@email.com>, Jane Doe<jane.doe@email.com>" name="Author" />
+	</HEAD>
+</HTML>
 ```
 
 ## Project Assets
