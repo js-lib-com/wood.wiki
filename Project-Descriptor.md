@@ -61,6 +61,21 @@ Here is a summary of currently implemented properties, by tag.
 ## Theme Styles
 
 ## Locale
+For multi-language project, developer should declare the list of  (comma separated) locale using `<locale>` element. If locale element is missing project supports only `en`. Locale are used as file [variants](Project#locale).
+
+```xml
+<project>
+	<locale>en, ro-RO</locale>
+</project>
+```
+
+Locale format is usually [ISO two-letter code](https://en.wikipedia.org/wiki/ISO_639-1) but language with country code is supported. Both `en` and `ro-RO` are valid locale.
+
+Locale declaration order maters: first locale is considered the default one. All files without locale variants are considered as default locale.
+
+[WOOD tools](https://github.com/js-lib-com/wood-tasks/wiki) will generate a complete site for every locale defined in project descriptor. Sub-site names are exactly as declared, _en_ and _ro-RO_. The same goes for _lang_ attribute from HTML element. See [Locale Usage](Locale-Usage).
+
+Sub-site is generated even if the declared locale is never used for any file variant. In this case default locale is considered.
 
 ## Media Queries
 
