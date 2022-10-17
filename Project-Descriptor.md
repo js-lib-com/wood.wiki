@@ -56,13 +56,49 @@ Here is a summary of currently implemented properties, by tag.
 
 ## Project Assets
 
+
+```xml
+<project>
+	<asset-dir>asset</asset-dir>
+</project>
+```
+
 ## Build Directory
+
+
+```xml
+<project>
+	<build-dir>target/site</build-dir>
+</project>
+```
 
 ## Page Description
 
+
+```xml
+<project>
+	<description>Site description used when page description is not defined.</description>
+</project>
+```
+
 ## Excluded Directories
 
+Hidden directories - those with trailing dot on name, are excluded by WOOD tools.
+
+```xml
+<project>
+	<exclude-dirs>target/site</exclude-dirs>
+</project>
+```
+
 ## HTML Favicon
+
+
+```xml
+<project>
+	<favicon>asset/favicon.ico</favicon>
+</project>
+```
 
 ## Link Descriptors
 A link descriptor is a reference to an external resource, usually __third party style__ files but not limited to. 
@@ -133,6 +169,13 @@ Sub-site is generated even if the declared locale is never used for any file var
 
 ## PWA Manifest
 
+
+```xml
+<project>
+	<manifest>asset/manifest.json</manifest>
+</project>
+```
+
 ## Media Queries
 
 ```xml
@@ -186,6 +229,13 @@ Here are couple meta element attributes. For complete description see [meta refe
 | name           | Element provides document-level metadata, applying to the whole page. |
 
 ## Operator Naming
+
+
+```xml
+<project>
+	<operators>XMLNS</operators>
+</project>
+```
  
 | Strategy | Name | Description |
 |----------|------|-------------|
@@ -258,7 +308,28 @@ Beside standard W3C attributes script descriptor supports `embedded` boolean att
 
 ## PWA Service Worker
 
+
+```xml
+<project>
+	<service-worker>lib/pwa-worker.js</service-worker>
+</project>
+```
+
 ## Project Theme
 
+
+```xml
+<project>
+	<theme-dir>theme</theme-dir>
+</project>
+```
+
 ## Page Title
+
+
+```xml
+<project>
+	<title>Site Title</title>
+</project>
+```
 
