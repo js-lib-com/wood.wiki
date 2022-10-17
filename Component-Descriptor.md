@@ -42,6 +42,8 @@ Here is a summary of currently implemented properties, by tag.
 | script      | [Include Script](#script-descriptors) | Reference to JavaScript files or embedded script. |
 | title       | Page Title       | Title injected into generated page header, <title> element. |
 
+Component page description and title are similar to [description](Project-Descriptor#page-description), respective [title](Project-Descriptor#page-title) from project desriptor.
+
 ## Link Descriptors
 A link descriptor is a reference to an external resource, usually __third party style__ files but not limited to. 
 
