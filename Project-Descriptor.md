@@ -81,7 +81,7 @@ In this case, WOOD tools takes care to escape angle brackets and generate page i
 ```
 
 ## Project Assets
-Project assets directory is the global store for resource files, mostly media files but no limited to. 
+Project assets directory is the global store for resource files, mostly media files but no limited to. Its value should be a directory path relative to project root.
 
 ```xml
 <project>
