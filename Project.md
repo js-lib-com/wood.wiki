@@ -163,3 +163,6 @@ Both _template/page_ and _compo/button_ are component paths. Their related direc
 ## Site Layout
 
 ![](images/site-layout.svg)
+
+![](images/multi-language-site-layout.svg)
+
