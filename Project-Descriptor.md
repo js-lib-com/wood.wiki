@@ -64,7 +64,7 @@ Authors value is copied as it is into all pages HEAD. If authors element is miss
 </HEAD>
 ```
 
-Is not uncommon to use full email address, that is, email address with display name, for example _John Doe\<john.doe@email.com\>_. In this case, because email address has angle brackets, we need to use XML CDATA construct or to escape with &lt;, respective &gt;. 
+Is not uncommon to use full email address, that is, email address with display name, for example _John Doe\<john.doe@email.com\>_. In this case, because email address has angle brackets, we need to use XML CDATA construct or to escape with &amp;lt;, respective &amp;gt;. 
 
 ```xml
 <project>
