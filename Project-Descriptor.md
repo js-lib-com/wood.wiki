@@ -34,14 +34,14 @@ Here is a summary of currently implemented properties, by tag.
 | description    | Page Description     | page title       | Description injected into page meta description. |
 | exclude-dirs   | Excluded Directories | empty list       | Comma separated list of directories excluded by WOOD tools. |
 | favicon        | HTML Favicon         | favicon.ico      | File path to project favicon file. |
-| link           | Resource Link        | empty list       | References to resources, mostly style files. |
+| link           | [Link Descriptors](#link-descriptors) | empty list       | References to resources, mostly style files. |
 | locale         | Locales              | en               | Comma separated list of project locales. |
 | manifest       | PWA Manifest         | manifest.json    | PWA manifest file path, relative to project root. |
 | media-query    | Media Queries        | empty list       | Media queries definitions for responsive design. |
-| meta           | Page Meta            | empty list       | Generic metadata elements copied into page header. |
+| meta           | [Meta Descriptors](#meta-descriptors) | empty list       | Generic metadata elements copied into page header. |
 | operators      | Operators Naming     | DATA_ATTR        | WOOD operators naming strategy. |
 | package        | Package              | empty string     | Qualified package name used to identify the project on Maven coordinates. |
-| script         | Include Script       | empty list       | Reference to JavaScript files or embedded script. |
+| script         | [Script Descriptors](#script-descriptors) | empty list       | Reference to JavaScript files or embedded script. |
 | service-worker | PWA Service Worker   | ServiceWorker.js | File path to script implementing PWA service worker. |
 | theme-dir      | Project Theme        | theme            | Project theme directory. |
 | title          | Page Title           | project basename | Title injected into generated page header, <title> element. |
@@ -58,7 +58,7 @@ Here is a summary of currently implemented properties, by tag.
 
 ## HTML Favicon
 
-## Resource Link
+## Link Descriptors
 A link descriptor is a reference to an external resource, usually __third party style__ files but not limited to. 
 
 A third party style file can be included remotely, from third party servers or can be downloaded and included as project file, perhaps in a _lib_ directory. Consequently _href_ attribute can be local file path, always relative to project root, or third party full URL.
@@ -144,7 +144,7 @@ Sub-site is generated even if the declared locale is never used for any file var
 </project>
 ```
 
-## Page Meta
+## Meta Descriptors
 Meta descriptors are generic metadata elements, other than links or scripts. Meta descriptors are copied by build tool into generated page header.
 
 - page/index/index.xml
@@ -187,7 +187,7 @@ Here are couple meta element attributes. For complete description see [meta refe
 | DATA_ATTR | Custom Attribute Name | Uses HTML custom attribute name, that is, prefixed with `data-`. This naming convention is a trade-off between simplicity to use and avoiding name collisions. |
 | XMLNS | XML Namespace | This is default naming strategy and offer a clear separation for WOOD operator name space. Anyway, add complexity because name space should be declared with WOOD URI: `xmlns:wood="js-lib.com/wood"`. |
 
-## Include Script
+## Script Descriptors
 Declare supplementary scripts needed by component. Remember that component core script file is included automatically into generated page.
 
 Script source can be local file, always relative to project root or third party script in which case script source is a full URL.
