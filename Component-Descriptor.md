@@ -36,10 +36,10 @@ Here is a summary of currently implemented properties, by tag.
 | Tag         | Property         | Description |
 |-------------|------------------|-------------|
 | description | Page Description | Description injected into page meta description. |
-| group       | Resources Group  | Resources group to which this component belongs. |
-| link        | Resource Link    | References to resources, mostly style files. |
-| meta        | Page Meta        | Generic metadata elements copied into page header. |
-| script      | Include Script   | Reference to JavaScript files or embedded script. |
+| group       | [Resources Group](#resources-group) | Resources group to which this component belongs. |
+| link        | [Resource Link](#link-descriptors) | References to resources, mostly style files. |
+| meta        | [Page Meta](#meta-descriptors) | Generic metadata elements copied into page header. |
+| script      | [Include Script](#script-descriptors) | Reference to JavaScript files or embedded script. |
 | title       | Page Title       | Title injected into generated page header, <title> element. |
 
 ## Link Descriptors
