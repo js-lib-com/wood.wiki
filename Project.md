@@ -167,7 +167,7 @@ Default site layout uses separated directories for styles, scripts and media fil
 
 ![](images/site-layout.svg)
 
-For multi-language projects, replicates single locale directories layout for every locale. Uses locale - as declared on [project descriptor](Project-Descriptor#locale), for sub-site name. 
+For multi-language projects, replicates single locale directories layout for every locale. Uses textual locale value - as declared on [project descriptor](Project-Descriptor#locale), for sub-site name. 
 
 ![](images/multi-language-site-layout.svg)
 
