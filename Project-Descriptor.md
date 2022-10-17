@@ -48,7 +48,7 @@ Here is a summary of currently implemented properties, by tag.
 | title          | [Page Title](#page-title) | project basename | Title injected into generated page header, <title> element. |
 
 ## Authors
-List of comma separated developers. Used to initialize page meta author. Usually author name is its email address.
+List of comma separated developers authoring this project, used to initialize generated site pages meta author. Usually author name is its email address.
 
 ```xml
 <project>
@@ -56,7 +56,7 @@ List of comma separated developers. Used to initialize page meta author. Usually
 </project>
 ```
 
-Authors value is copied as it is into all pages HEAD. If authors element is missing meta author header is no included. If there are more authors prefix the authors list with _co-authored by_.
+Authors value is copied as it is into all pages HEAD. If authors element is missing, meta author header is no included. If there are more authors, prefix the authors list with _co-authored by_.
 
 ```html
 <HEAD>
@@ -64,7 +64,7 @@ Authors value is copied as it is into all pages HEAD. If authors element is miss
 </HEAD>
 ```
 
-Is not uncommon to use full email address, that is, email address with display name, for example _John Doe\<john.doe@email.com\>_. In this case, because email address has angle brackets we need to use XML CDATA. 
+Is not uncommon to use full email address, that is, email address with display name, for example _John Doe\<john.doe@email.com\>_. In this case, because email address has angle brackets, we need to use XML CDATA construct. 
 
 ```xml
 <project>
