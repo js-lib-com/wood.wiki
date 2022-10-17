@@ -48,11 +48,11 @@ Here is a summary of currently implemented properties, by tag.
 | title          | [Page Title](#page-title) | project basename | Title injected into generated page header, <title> element. |
 
 ## Authors
-List of comma separated developers. Used to initialize page meta author. Usually author name is its email address, in full format: display name and email address in brackets.
+List of comma separated developers. Used to initialize page meta author. Usually author name is its email address.
 
 ```xml
 <project>
-	<authors>John Doe<john.doe@email.com>, Jane Doe<jane.doe@email.com></authors>
+	<authors>john.doe@email.com, jane.doe@email.com</authors>
 </project>
 ```
 
@@ -60,7 +60,23 @@ Authors value is copied as it is into all pages HEAD. If authors element is miss
 
 ```html
 <HEAD>
-	<META content="co-authored by John Doe<john.doe@email.com>, Jane Doe<jane.doe@email.com>" name="Author" />
+	<META content="co-authored by john.doe@email.com, jane.doe@email.com" name="Author" />
+</HEAD>
+```
+
+Is not uncommon to use full email address, that is, email address with display name, for example _John Doe<john.doe@email.com>_. In this case, because email address has angle brackets we need to use XML CDATA. 
+
+```xml
+<project>
+	<authors><![CDATA[John Doe<john.doe@email.com>]]></authors>
+</project>
+```
+
+In this case, WOOD tools takes care to escape angle brackets and generate page is still a valid XHTML.
+
+```html
+<HEAD>
+	<META content="John Doe&lt;john.doe@email.com&gt;" name="Author" />
 </HEAD>
 ```
 
