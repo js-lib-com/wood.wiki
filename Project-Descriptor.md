@@ -81,11 +81,11 @@ In this case, WOOD tools takes care to escape angle brackets and generate page i
 ```
 
 ## Project Assets
-Project assets directory is the global store for resource files, mostly media files but no limited to. Its value should be a directory path relative to project root.
+Project assets directory is the global store for resource files, mostly media files but no limited to. Its value should be a directory path relative to project root. Default value is _asset_.
 
 ```xml
 <project>
-	<asset-dir>asset</asset-dir>
+	<asset-dir>res/asset</asset-dir>
 </project>
 ```
 
@@ -135,6 +135,12 @@ Hidden directories - those with trailing dot on name, are excluded by WOOD tools
 <project>
 	<favicon>asset/favicon.ico</favicon>
 </project>
+```
+
+```html
+<HEAD>
+	<LINK href="media/asset_favicon.ico" rel="shortcut icon" type="image/x-icon" />
+</HEAD>
 ```
 
 ## Link Descriptors
