@@ -165,9 +165,7 @@ Default build file system - for short site layout, uses separated directories fo
 
 ![](images/site-layout.svg)
 
-For multi-language projects, replicates single locale directories layout for every locale.
-
-For multi-locale build uses locale language tag for locale directory name. Locale language tag is BCP encoded: language encoded ISO 639 alpha-2 and is always lower case and country, if present, is encoded ISO 3166 alpha-2 and is upper case, separated by hyphen.
+For multi-language projects, replicates single locale directories layout for every locale. Uses locale - as declared on [project descriptor](Project-Descriptor#locale), for sub-site name. 
 
 ![](images/multi-language-site-layout.svg)
 
