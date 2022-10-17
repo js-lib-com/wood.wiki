@@ -31,7 +31,7 @@ Here is a summary of currently implemented properties, by tag.
 | Tag            | Property | Default | Description |
 |----------------|----------|---------|-------------|
 | authors        | [Authors](#authors) | empty list | Comma separated list of project authors. |
-| asset-dir      | [Project Assets](#project-assets) | res/asset | [File path](Project#file-path) of the directory containing project assets. |
+| asset-dir      | [Project Assets](#project-assets) | asset | [File path](Project#file-path) of the directory containing project assets. |
 | build-dir      | [Build Directory](#build-directory) | build | File path of the project directory where pages are generated. |
 | description    | [Page Description](#page-description) | page title | Description injected into page meta description. |
 | exclude-dirs   | [Excluded Directories](#excluded-directories) | empty list | Comma separated list of directories excluded by WOOD tools. |
@@ -81,13 +81,17 @@ In this case, WOOD tools takes care to escape angle brackets and generate page i
 ```
 
 ## Project Assets
-
+Project assets directory is the global store for resource files, mostly media files but no limited to. 
 
 ```xml
 <project>
 	<asset-dir>asset</asset-dir>
 </project>
 ```
+
+A [component](Component) can have its own private resource files or can reuse global resources from project assets.
+
+First attempt to find resource file into component directory then on project assets directory. Resource reference contains only file base name; no variants and no extension. Build tool uses this base name to locate resource file in mentioned directories; this implies is not possible to have resource files with the same base name but with different extensions.
 
 ## Build Directory
 
