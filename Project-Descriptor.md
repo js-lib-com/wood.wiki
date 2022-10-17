@@ -47,6 +47,13 @@ Here is a summary of currently implemented properties, by tag.
 
 ## Authors
 
+
+```xml
+<project>
+	<authors>John Doe<john.doe@email.com>, Jane Doe<jane.doe@email.com></authors>
+</project>
+```
+
 ## Project Assets
 
 ## Build Directory
