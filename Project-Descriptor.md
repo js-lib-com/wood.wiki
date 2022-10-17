@@ -56,7 +56,7 @@ List of comma separated developers. Used to initialize page meta author. Usually
 </project>
 ```
 
-Authors value is copied as it is into all pages header. If authors element is missing meta author header is no included. If there are more authors prefix the authors list with _co-authored by_.
+Authors value is copied as it is into all pages HEAD. If authors element is missing meta author header is no included. If there are more authors prefix the authors list with _co-authored by_.
 
 ```html
 <HEAD>
