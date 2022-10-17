@@ -75,7 +75,7 @@ Locale declaration order maters: first locale is considered the default one. All
 
 [WOOD tools](https://github.com/js-lib-com/wood-tasks/wiki) will generate a complete site for every locale defined in project descriptor. Sub-site names are exactly as declared, _en_ and _ro-RO_. The same goes for _lang_ attribute from HTML element. See [Locale Usage](Locale-Usage).
 
-Sub-site is generated even the declared locale is never used for any file variant. In this case default locale is considered.
+Sub-site is generated even if the declared locale is never used for any file variant. In this case default locale is considered.
 
 ## Media Queries
 
