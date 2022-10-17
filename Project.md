@@ -161,8 +161,13 @@ Component paths are used on layout files to declare [components relations](Compo
 Both _template/page_ and _compo/button_ are component paths. Their related directory path is _/$project/template/page/_, respective _/$project/compo/button/_.
 
 ## Site Layout
+Default build file system implementation - for short site layout, uses separated directories for styles, scripts and media files; all media files are stored in the same place. Pages are placed in site directory root. 
 
 ![](images/site-layout.svg)
+
+For multi-language projects, replicates single locale directories layout for every locale.
+
+For multi-locale build uses locale language tag for locale directory name. Locale language tag is BCP encoded: language encoded ISO 639 alpha-2 and is always lower case and country, if present, is encoded ISO 3166 alpha-2 and is upper case, separated by hyphen.
 
 ![](images/multi-language-site-layout.svg)
 
