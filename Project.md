@@ -171,3 +171,7 @@ For multi-language projects, replicates single locale directories layout for eve
 
 ![](images/multi-language-site-layout.svg)
 
+Sub-site is generated for every declared locale, no mater locale variant is actually used by any file, in which case default locale is considered.
+
+---
+Last updated 9/8/2022.
