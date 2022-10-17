@@ -89,9 +89,16 @@ Project assets directory is the global store for resource files, mostly media fi
 </project>
 ```
 
-A [component](Component) can have its own private resource files or can reuse global resources from project assets.
+A [component](Component) can have its own private resource files or can reuse global resources from project assets. In both cases uses the same [at-meta reference](At-Meta-Reference) to identify the resource file, for example `@image/logo`.
 
-First attempt to find resource file into component directory then on project assets directory. Resource reference contains only file base name; no variants and no extension. Build tool uses this base name to locate resource file in mentioned directories; this implies is not possible to have resource files with the same base name but with different extensions.
+```html
+<div xmlns:wood="js-lib.com/wood">
+	<!-- image reference -->
+	<img src="@image/logo" />
+</div>
+```
+
+WOOD tools tries first to find resource file into component directory then on project assets.
 
 ## Build Directory
 
