@@ -89,7 +89,7 @@ Project assets directory is the global store for resource files, mostly media fi
 </project>
 ```
 
-A [component](Component) can have its own private resource files or can reuse global resources from project assets. In both cases uses the same [at-meta reference](At-Meta-Reference) to identify the resource file, for example `@image/logo`.
+A [component](Component) can have its own private resource files or can reuse global resources from project assets. In both cases uses the same [at-meta reference](At-Meta-Reference#resource-files) to identify the resource file, for example `@image/logo`.
 
 ```html
 <div xmlns:wood="js-lib.com/wood">
