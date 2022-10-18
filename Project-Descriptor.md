@@ -38,11 +38,11 @@ Here is a summary of currently implemented properties, by tag.
 | favicon        | [HTML Favicon](#html-favicon) | favicon.ico | File path to project favicon file. |
 | link           | [Link Descriptors](#link-descriptors) | empty list | References to resources, mostly style files. |
 | locale         | [Locales](#locales) | en | Comma separated list of project locales. |
-| pwa-manifest   | [PWA Manifest](#pwa-manifest) | manifest.json | PWA manifest file path, relative to project root. |
-| pwd-worker     | [PWA Service Worker](#pwa-service-worker) | ServiceWorker.js | File path to script implementing PWA service worker. |
 | media-query    | [Media Queries](#media-queries) | empty list | Media queries definitions for responsive design. |
 | meta           | [Meta Descriptors](#meta-descriptors) | empty list | Generic metadata elements copied into page header. |
 | operators      | [Operators Naming](#operators-naming) | DATA_ATTR | WOOD operators naming strategy. |
+| pwa-manifest   | [PWA Manifest](#pwa-manifest) | manifest.json | PWA manifest file path, relative to project root. |
+| pwd-worker     | [PWA Service Worker](#pwa-service-worker) | worker.js | File path to script implementing PWA service worker. |
 | script         | [Script Descriptors](#script-descriptors) | empty list | Reference to JavaScript files or embedded script. |
 | theme-dir      | [Project Theme](#project-theme) | theme | Project theme directory. |
 | title          | [Page Title](#page-title) | project basename | Title injected into generated page header, <title> element. |
@@ -210,15 +210,6 @@ Locale declaration order maters: first locale is considered the default one. All
 
 Sub-site is generated even if the declared locale is never used for any file variant. In this case default locale is considered.
 
-## PWA Manifest
-
-
-```xml
-<project>
-	<manifest>asset/manifest.json</manifest>
-</project>
-```
-
 ## Media Queries
 
 ```xml
@@ -286,6 +277,24 @@ Here are couple meta element attributes. For complete description see [meta refe
 | DATA_ATTR | Custom Attribute Name | Uses HTML custom attribute name, that is, prefixed with `data-`. This naming convention is a trade-off between simplicity to use and avoiding name collisions. |
 | XMLNS | XML Namespace | This is default naming strategy and offer a clear separation for WOOD operator name space. Anyway, add complexity because name space should be declared with WOOD URI: `xmlns:wood="js-lib.com/wood"`. |
 
+## PWA Manifest
+
+
+```xml
+<project>
+	<manifest>asset/manifest.json</manifest>
+</project>
+```
+
+## PWA Service Worker
+
+
+```xml
+<project>
+	<service-worker>lib/pwa-worker.js</service-worker>
+</project>
+```
+
 ## Script Descriptors
 Declare supplementary scripts needed by component. Remember that component core script file is included automatically into generated page.
 
@@ -347,15 +356,6 @@ Beside standard W3C attributes script descriptor supports `embedded` boolean att
 	</HEAD>
 	...
 </HTML>
-```
-
-## PWA Service Worker
-
-
-```xml
-<project>
-	<service-worker>lib/pwa-worker.js</service-worker>
-</project>
 ```
 
 ## Project Theme
