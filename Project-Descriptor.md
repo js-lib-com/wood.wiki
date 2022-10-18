@@ -38,12 +38,12 @@ Here is a summary of currently implemented properties, by tag.
 | favicon        | [HTML Favicon](#html-favicon) | favicon.ico | File path to project favicon file. |
 | link           | [Link Descriptors](#link-descriptors) | empty list | References to resources, mostly style files. |
 | locale         | [Locales](#locales) | en | Comma separated list of project locales. |
-| manifest       | [PWA Manifest](#pwa-manifest) | manifest.json | PWA manifest file path, relative to project root. |
+| pwa-manifest   | [PWA Manifest](#pwa-manifest) | manifest.json | PWA manifest file path, relative to project root. |
+| pwd-worker     | [PWA Service Worker](#pwa-service-worker) | ServiceWorker.js | File path to script implementing PWA service worker. |
 | media-query    | [Media Queries](#media-queries) | empty list | Media queries definitions for responsive design. |
 | meta           | [Meta Descriptors](#meta-descriptors) | empty list | Generic metadata elements copied into page header. |
 | operators      | [Operators Naming](#operators-naming) | DATA_ATTR | WOOD operators naming strategy. |
 | script         | [Script Descriptors](#script-descriptors) | empty list | Reference to JavaScript files or embedded script. |
-| service-worker | [PWA Service Worker](#pwa-service-worker) | ServiceWorker.js | File path to script implementing PWA service worker. |
 | theme-dir      | [Project Theme](#project-theme) | theme | Project theme directory. |
 | title          | [Page Title](#page-title) | project basename | Title injected into generated page header, <title> element. |
 
