@@ -98,7 +98,7 @@ A [component](Component) can have its own private resource files or can reuse gl
 </div>
 ```
 
-WOOD tools tries first to find resource file into component directory then on project assets.
+[WOOD tools](https://github.com/js-lib-com/wood-tasks/wiki) tries first to find resource file into component directory then on project assets.
 
 ## Build Directory
 
