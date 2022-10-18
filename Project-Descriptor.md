@@ -101,13 +101,15 @@ A [component](Component) can have its own private resource files or can reuse gl
 [WOOD tools](https://github.com/js-lib-com/wood-tasks/wiki) tries first to find resource file into component directory then on project assets.
 
 ## Build Directory
-
+Project build directory is where WOOD tools generate pages and related styles, scripts and resources. Its value should be a directory path relative to project root. Default value is _build_.
 
 ```xml
 <project>
 	<build-dir>target/site</build-dir>
 </project>
 ```
+
+Build directory is automatically added to [excluded directories](#excluded-directories).
 
 ## Page Description
 
