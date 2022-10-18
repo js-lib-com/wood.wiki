@@ -81,7 +81,7 @@ In this case, WOOD tools takes care to escape angle brackets and generate page i
 ```
 
 ## Project Assets
-Project assets directory is the global store for resource files, mostly media files but no limited to. Its value should be a directory path relative to project root. Default value is _asset_.
+Project assets directory is the global store for resource files, mostly media files but no limited to. Its value should be a directory path relative to project root; trailing path separator is optional. Default value is _asset_.
 
 ```xml
 <project>
@@ -101,7 +101,7 @@ A [component](Component) can have its own private resource files or can reuse gl
 [WOOD tools](https://github.com/js-lib-com/wood-tasks/wiki) tries first to find resource file into component directory then on project assets.
 
 ## Build Directory
-Project build directory is where WOOD tools generate pages and related styles, scripts and resources. Its value should be a directory path relative to project root. Default value is _build_.
+Project build directory is where WOOD tools generate pages and related styles, scripts and resources. Its value should be a directory path relative to project root; trailing path separator is optional. Default value is _build_.
 
 ```xml
 <project>
