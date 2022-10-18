@@ -26,26 +26,26 @@ Project descriptor is a XML file that contains global project properties similar
 </project>
 ```
 
-Here is a summary of currently implemented properties, by tag.
+Here is a summary of currently implemented properties, by tag. All list values are comma separated.
 
 | Tag            | Property | Default | Description |
 |----------------|----------|---------|-------------|
-| authors        | [Authors](#authors) | empty list | Comma separated list of project authors. |
-| asset-dir      | [Project Assets](#project-assets) | asset | [File path](Project#file-path) of the directory containing project assets. |
-| build-dir      | [Build Directory](#build-directory) | build | File path of the project directory where pages are generated. |
+| authors        | [Authors](#authors) | empty list | List of project authors. |
+| asset-dir      | [Project Assets](#project-assets) | asset | Project assets directory. |
+| build-dir      | [Build Directory](#build-directory) | build | Project build directory. |
 | description    | [Page Description](#page-description) | page title | Description injected into page meta description. |
-| exclude-dirs   | [Excluded Directories](#excluded-directories) | empty list | Comma separated list of directories excluded by WOOD tools. |
+| exclude-dirs   | [Excluded Directories](#excluded-directories) | empty list | List of directories excluded by WOOD tools. |
 | favicon        | [HTML Favicon](#html-favicon) | favicon.ico | File path to project favicon file. |
 | link           | [Link Descriptors](#link-descriptors) | empty list | References to resources, mostly style files. |
-| locale         | [Locales](#locales) | en | Comma separated list of project locales. |
+| locale         | [Locales](#locales) | en | List of project locales. |
 | media-query    | [Media Queries](#media-queries) | empty list | Media queries definitions for responsive design. |
-| meta           | [Meta Descriptors](#meta-descriptors) | empty list | Generic metadata elements copied into page header. |
+| meta           | [Meta Descriptors](#meta-descriptors) | empty list | Generic meta elements copied into page. |
 | operators      | [Operators Naming](#operators-naming) | DATA_ATTR | WOOD operators naming strategy. |
-| pwa-manifest   | [PWA Manifest](#pwa-manifest) | manifest.json | PWA manifest file path, relative to project root. |
-| pwd-worker     | [PWA Service Worker](#pwa-service-worker) | worker.js | File path to script implementing PWA service worker. |
+| pwa-manifest   | [PWA Manifest](#pwa-manifest) | manifest.json | PWA manifest file path. |
+| pwd-worker     | [PWA Service Worker](#pwa-service-worker) | worker.js | Script implementing PWA service worker. |
 | script         | [Script Descriptors](#script-descriptors) | empty list | Reference to JavaScript files or embedded script. |
 | theme-dir      | [Project Theme](#project-theme) | theme | Project theme directory. |
-| title          | [Page Title](#page-title) | project basename | Title injected into generated page header, <title> element. |
+| title          | [Page Title](#page-title) | project basename | Title injected into generated page header. |
 
 ## Authors
 List of comma separated developers authoring this project, used to initialize generated site pages meta author. Usually author name is its email address.
