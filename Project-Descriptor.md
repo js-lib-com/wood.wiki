@@ -142,7 +142,7 @@ Comma separated list of directories to be excluded by [WOOD tools](https://githu
 
 ```html
 <HEAD>
-	<LINK href="media/asset_favicon.ico" rel="shortcut icon" type="image/x-icon" />
+	<LINK href="media/favicon.ico" rel="shortcut icon" type="image/x-icon" />
 </HEAD>
 ```
 
