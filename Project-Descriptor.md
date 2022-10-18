@@ -121,14 +121,15 @@ Build directory is automatically added to [excluded directories](#excluded-direc
 ```
 
 ## Excluded Directories
-
-Hidden directories - those with trailing dot on name, are excluded by WOOD tools.
+Comma separated list of directories to be excluded by [WOOD tools](https://github.com/js-lib-com/wood-tasks/wiki). Its value should be a directory paths relative to project root; trailing path separator is optional so both _target/site/_ and _target/site_ values are both valid. Default value is empty list.
 
 ```xml
 <project>
-	<exclude-dirs>target/site</exclude-dirs>
+	<exclude-dirs>target/site/</exclude-dirs>
 </project>
 ```
+
+Hidden directories - those with leading dot on name, are excluded implicitly by WOOD tools and is not necessary to list them on excluded directories.
 
 ## HTML Favicon
 
