@@ -360,7 +360,7 @@ Beside standard W3C attributes script descriptor supports `embedded` boolean att
 ```
 
 ## Page Title
-Project title is injected into generated page header. It is free text and is declared in `<title>` element. If not defined, project title is inferred from project directory name, to title case.
+Project title is injected into generated page header. It is free text and is declared in `<title>` element; it is optional.
 
 ```xml
 <project>
@@ -368,7 +368,9 @@ Project title is injected into generated page header. It is free text and is dec
 </project>
 ```
 
-Project title is combined with page component title and inserted into generate page title element. If both project and component title are defined, merged title looks like below. If only one is defined uses only that value. If both are missing 
+Project title is combined with page component title and inserted into generate page title element. If both project and component title are defined, merged title looks like below.
+
+Anyway, both project and component title are optional. If only one is defined uses that value. If both are missing infer page title from project directory name, to title case.
 
 ```html
 <HEAD>
