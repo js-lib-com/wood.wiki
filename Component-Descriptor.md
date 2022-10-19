@@ -35,14 +35,32 @@ Here is a summary of currently implemented properties, by tag.
 
 | Tag         | Property         | Description |
 |-------------|------------------|-------------|
-| description | Page Description | Description injected into page meta description. |
+| description | [Page Description](#page-description) | Description injected into page meta description. |
 | group       | [Resources Group](#resources-group) | Resources group to which this component belongs. |
 | link        | [Resource Link](#link-descriptors) | References to resources, mostly style files. |
 | meta        | [Page Meta](#meta-descriptors) | Generic metadata elements copied into page header. |
 | script      | [Include Script](#script-descriptors) | Reference to JavaScript files or embedded script. |
 | title       | Page Title       | Title injected into generated page header, <title> element. |
 
-Component page description and title are similar to [description](Project-Descriptor#page-description), respective [title](Project-Descriptor#page-title) from project desriptor.
+Component page title is similar to [title](Project-Descriptor#page-title) property from project descriptor.
+
+## Page Description
+Description injected into page meta description, declared with `<description>` element. Description is a free text.
+
+- page/index/index.xml
+```xml
+<page>
+	<description>Page description...</description>
+</page>
+
+Description is copied as it is into page meta description on the page generated from this page component.
+
+- site/index.htm
+```html
+<HEAD>
+	<META content="Page description..." name="Description" />
+</HEAD>
+```
 
 ## Link Descriptors
 A link descriptor is a reference to an external resource, usually __third party style__ files but not limited to. 
@@ -53,14 +71,14 @@ Relation attribute _rel_ is optional if its value is _stylesheet_.
 
 - page/index/index.xml
 ```xml
-<compo>
+<page>
 	<links>
 		<!-- third party styles downloaded into lib directory -->
 		<link rel="stylesheet" href="lib/toolbar.css"></link>
 		<!-- third party styles loaded from third party server -->
 		<link rel="stylesheet" href="https://bootstrap.com/bootstrap.css"></link>
 	</links>
-</compo>
+</page>
 ```
 
 Optionally, link descriptor element can be declared inside a parent for improved readability, for example _links_; anyway, it can be declared anywhere since build tool searches for `link` tag on all descendants.
