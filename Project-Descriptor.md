@@ -340,10 +340,24 @@ Beside standard W3C attributes script descriptor supports `embedded` boolean att
 ## Project Theme
 Project theme directory is the global store for [theme style](CSS-Style#project-theme) files. Its value should be a directory path relative to project root; trailing path separator is optional so both _res/theme/_ and _res/asset_ values are valid. Default value is _theme_.
 
+See [theme style](CSS-Style#project-theme) for theme directory files description.
+
 ```xml
 <project>
 	<theme-dir>res/theme</theme-dir>
 </project>
+```
+
+Style files from project theme directory are loaded into all generated pages. Excepting _var.css_, _default.css_ and _fx.css_, inclusion order is not relevant since theme style files have no dependencies on each other. See [style inclusion order](CSS-Style#page-inclusion-order).
+
+```html
+<HEAD>
+	<LINK href="style/theme_var.css" rel="stylesheet" type="text/css" />
+	<LINK href="style/theme_default.css" rel="stylesheet" type="text/css" />
+	<LINK href="style/theme_fx.css" rel="stylesheet" type="text/css" />
+	<LINK href="style/theme_button.css" rel="stylesheet" type="text/css" />
+	...
+</HEAD>
 ```
 
 ## Page Title
