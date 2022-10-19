@@ -33,14 +33,14 @@ Also build tool takes care to avoid self closing element syntax when required by
 
 Here is a summary of currently implemented properties, by tag.
 
-| Tag         | Property         | Description |
-|-------------|------------------|-------------|
+| Tag         | Property | Description |
+|-------------|----------|-------------|
 | description | [Page Description](#page-description) | Description injected into page meta description. |
 | group       | [Resources Group](#resources-group) | Resources group to which this component belongs. |
 | link        | [Resource Link](#link-descriptors) | References to resources, mostly style files. |
 | meta        | [Page Meta](#meta-descriptors) | Generic metadata elements copied into page header. |
 | script      | [Include Script](#script-descriptors) | Reference to JavaScript files or embedded script. |
-| title       | Page Title       | Title injected into generated page header, <title> element. |
+| title       | [Page Title](#page-title) | Title injected into generated page header, <title> element. |
 
 Component page title is similar to [title](Project-Descriptor#page-title) property from project descriptor.
 
@@ -249,6 +249,25 @@ Servlet container is configured to user private error page when detects a errone
 		<location>/WEB-INF/error.htm</location>
 	</error-page>
 </web-app>
+```
+
+## Page Title
+This property has to do with the title injected into generated page header. It is free text and is declared in `<title>` element.
+
+- page/index/index.xml
+```xml
+<page>
+	<title>Page Title</title>
+</page>
+```
+
+Component title is combined with project title and inserted into page title element. If component title is missing uses only project title. For a discussion about page title generation logic see project [title](Project-Descriptor#page-title).
+
+- site/index.htm
+```html
+<HEAD>
+	<TITLE>Site Title - Page Title</TITLE>
+</HEAD>
 ```
 
 ---
