@@ -201,10 +201,12 @@ Locale declaration order maters: first locale is considered the default one. All
 Sub-site is generated even if the declared locale is never used for any file variant. In this case default locale is considered.
 
 ## Media Queries
+CSS styles [media queries](CSS-Style#media-queries) should be declared in project descriptor before using them as [style file variant](Project#media-queries).
+
+Use `<media-query>` element to declare a media query; _alias_ attribute is the file variant and _expression_ attribute is media feature always related to screen media type. Parent element `<media-queries>` is optional and is used only for readability.
 
 ```xml
 <project>
-	...
 	<media-queries>
 		<media-query alias="portrait" expression="orientation: portrait" />
 		<media-query alias="lgd" expression="min-width: 1200px" />
@@ -213,9 +215,10 @@ Sub-site is generated even if the declared locale is never used for any file var
 		<media-query alias="xsd" expression="max-width: 560px" />
 		<media-query alias="h700" expression="max-height: 700px" />
 	</media-queries>
-	...
 </project>
 ```
+
+For usage sample see [CSS style](CSS-Style#media-queries) description.
 
 ## Meta Descriptors
 Meta descriptors are generic metadata elements, other than links or scripts. Meta descriptors are copied by build tool into generated page header.
