@@ -338,7 +338,7 @@ Beside standard W3C attributes script descriptor supports `embedded` boolean att
 ```
 
 ## Project Theme
-Project theme directory is the global store for [theme style](CSS-Style#project-theme) files. Its value should be a directory path relative to project root; trailing path separator is optional so both _res/theme/_ and _res/asset_ values are valid. Default value is _theme_.
+Project theme directory is the global store for [theme style](CSS-Style#project-theme) files. Its value should be a directory path relative to project root; trailing path separator is optional so both _res/theme/_ and _res/theme_ values are valid. Default value is _theme_.
 
 See [theme style](CSS-Style#project-theme) for theme directory files description.
 
