@@ -2,9 +2,8 @@ Project descriptor is a XML file that contains global project properties similar
 
 ```xml
 <project>
-	<title>tiny-strore</title>
-	<description></description>
-	<authors></authors>
+	<title>Tiny Strore</title>
+	<authors>Iulian Rotaru&lt;mr.iulianrotaru@gmail.com&gt;</authors>
 
 	<asset-dir>asset</asset-dir>
 	<theme-dir>theme</theme-dir>
@@ -33,7 +32,6 @@ Here is a summary of currently implemented properties, by tag. All list values a
 | authors        | [Authors](#authors) | empty list | List of project authors. |
 | asset-dir      | [Project Assets](#project-assets) | asset | Project assets directory. |
 | build-dir      | [Build Directory](#build-directory) | build | Project build directory. |
-| description    | [Page Description](#page-description) | page title | Description injected into page meta description. |
 | exclude-dirs   | [Excluded Directories](#excluded-directories) | empty list | List of directories excluded by WOOD tools. |
 | favicon        | [HTML Favicon](#html-favicon) | favicon.ico | File path to project favicon file. |
 | link           | [Link Descriptors](#link-descriptors) | empty list | References to resources, mostly style files. |
@@ -110,15 +108,6 @@ Project build directory is where WOOD tools generate pages and related styles, s
 ```
 
 Build directory is automatically added to [excluded directories](#excluded-directories).
-
-## Page Description
-
-
-```xml
-<project>
-	<description>Site description used when page description is not defined.</description>
-</project>
-```
 
 ## Excluded Directories
 Comma separated list of directories to be excluded by [WOOD tools](https://github.com/js-lib-com/wood-tasks/wiki). Its values should be directory paths relative to project root; trailing path separator is optional so both _target/site/_ and _target/site_ values are both valid. Default value is empty list.
