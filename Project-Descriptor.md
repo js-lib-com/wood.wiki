@@ -155,7 +155,7 @@ Relation attribute _rel_ is optional if its value is _stylesheet_.
 </project>
 ```
 
-Optionally, link descriptor element can be declared inside a parent for improved readability, for example _links_; anyway, it can be declared anywhere since build tool searches for `link` tag on all descendants.
+Optionally, link descriptor element can be declared inside a parent for improved readability, for example _links_; anyway, it can be declared anywhere since [WOOD tools](https://github.com/js-lib-com/wood-tasks/wiki) searches for `link` tag on all descendants.
 
 Declared link elements are included into all generated pages. Note that link elements order maters; it is preserved. All links declared on project descriptor are included __before__ all components styles, see [styles inclusion order](CSS-Style#page-inclusion-order).
 
@@ -170,7 +170,7 @@ Declared link elements are included into all generated pages. Note that link ele
 </HEAD>
 ```
 
-Note that local style files path is updated by [WOOD tools](https://github.com/js-lib-com/wood-tasks/wiki) in respect with generated site layout; also links from project descriptor are included with order preservation, but before component style _page_index.css_.
+Note that local style files path is updated by WOOD tools in respect with generated site layout; also links from project descriptor are included with order preservation, but before component style _page_index.css_.
 
 Here are couple link attributes. For complete description see [link reference](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/link).
 
