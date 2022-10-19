@@ -259,7 +259,7 @@ This property has to do with the title injected into generated page header. It i
 </page>
 ```
 
-Component title is combined with project title and inserted into page title element. If component title is missing uses only project title. For a discussion about page title generation logic see project [title](Project-Descriptor#page-title).
+Project title is combined with component title and inserted into page title element. If component title is missing uses only project title. For a discussion about page title generation logic see project [title](Project-Descriptor#page-title).
 
 - site/index.htm
 ```html
