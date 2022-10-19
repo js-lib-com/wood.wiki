@@ -140,41 +140,37 @@ Favicon resource link is declared into all generated page headers. If favicon fi
 ## Link Descriptors
 A link descriptor is a reference to an external resource, usually __third party style__ files but not limited to. 
 
-A third party style file can be included remotely, from third party servers or can be downloaded and included as project file, perhaps in a _lib_ directory. Consequently _href_ attribute can be local file path, always relative to project root, or third party full URL.
+A third party style file can be included remotely, from third party servers or can be downloaded and included as project file, perhaps in the [lib](Project#file-system) directory. Consequently _href_ attribute can be local file path, always relative to project root, or third party full URL.
 
 Relation attribute _rel_ is optional if its value is _stylesheet_. 
 
-- page/index/index.xml
 ```xml
-<compo>
+<project>
 	<links>
 		<!-- third party styles downloaded into lib directory -->
 		<link rel="stylesheet" href="lib/toolbar.css"></link>
 		<!-- third party styles loaded from third party server -->
 		<link rel="stylesheet" href="https://bootstrap.com/bootstrap.css"></link>
 	</links>
-</compo>
+</project>
 ```
 
 Optionally, link descriptor element can be declared inside a parent for improved readability, for example _links_; anyway, it can be declared anywhere since build tool searches for `link` tag on all descendants.
 
-Note that link elements order maters; it will be preserved when included into generated page header. All links declared on component descriptor are included __before__ component core style, see [styles inclusion order](CSS-Style#page-inclusion-order).
+Declared link elements are included into all generated pages. Note that link elements order maters; it is preserved. All links declared on project descriptor are included __before__ all components styles, see [styles inclusion order](CSS-Style#page-inclusion-order).
 
-- site/index.htm
 ```html
-<HTML>
-	<HEAD>
-		<!-- third party styles in the order from link descriptors -->
-		<LINK href="style/lib_toolbar.css" rel="stylesheet" type="text/css" />
-		<LINK href="https://bootstrap.com/bootstrap.css" rel="stylesheet" type="text/css" />
-		...
-		<!-- component layout style included automatically -->
-		<LINK href="style/page_index.css" rel="stylesheet" type="text/css" />
-	</HEAD>
-</HTML>
+<HEAD>
+	<!-- third party styles in the order from link descriptors -->
+	<LINK href="style/lib_toolbar.css" rel="stylesheet" type="text/css" />
+	<LINK href="https://bootstrap.com/bootstrap.css" rel="stylesheet" type="text/css" />
+	...
+	<!-- component layout style included automatically -->
+	<LINK href="style/page_index.css" rel="stylesheet" type="text/css" />
+</HEAD>
 ```
 
-Note that local style files path is updated by build tool in respect with generated site layout; also links from component descriptor are included with order preservation, but before component core style _page_index.css_.
+Note that local style files path is updated by [WOOD tools](https://github.com/js-lib-com/wood-tasks/wiki) in respect with generated site layout; also links from project descriptor are included with order preservation, but before component style _page_index.css_.
 
 Here are couple link attributes. For complete description see [link reference](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/link).
 
