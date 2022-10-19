@@ -147,9 +147,7 @@ Relation attribute _rel_ is optional if its value is _stylesheet_.
 ```xml
 <project>
 	<links>
-		<!-- third party styles downloaded into lib directory -->
 		<link rel="stylesheet" href="lib/toolbar.css"></link>
-		<!-- third party styles loaded from third party server -->
 		<link rel="stylesheet" href="https://bootstrap.com/bootstrap.css"></link>
 	</links>
 </project>
@@ -161,11 +159,9 @@ Declared link elements are included into all generated pages. Note that link ele
 
 ```html
 <HEAD>
-	<!-- third party styles in the order from link descriptors -->
 	<LINK href="style/lib_toolbar.css" rel="stylesheet" type="text/css" />
 	<LINK href="https://bootstrap.com/bootstrap.css" rel="stylesheet" type="text/css" />
 	...
-	<!-- component layout style included automatically -->
 	<LINK href="style/page_index.css" rel="stylesheet" type="text/css" />
 </HEAD>
 ```
@@ -221,30 +217,24 @@ Use `<media-query>` element to declare a media query; _alias_ attribute is the f
 For usage sample see [CSS style](CSS-Style#media-queries) description.
 
 ## Meta Descriptors
-Meta descriptors are generic metadata elements, other than links or scripts. Meta descriptors are copied by build tool into generated page header.
+Meta descriptors are generic metadata elements, other than links or scripts. Meta descriptors are copied by [WOOD tools](https://github.com/js-lib-com/wood-tasks/wiki) into all generated pages header.
 
-- page/index/index.xml
 ```xml
-<compo>
+<project>
 	<metas>
-		<meta http-equiv="X-UA-Compatible" content="IE=9; IE=8; IE=7; IE=EDGE"></meta>
 		<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0"></meta>
 	</metas>
-</compo>
+</project>
 ```
 
-Optionally, meta descriptor element can be declared inside a parent for improved readability, for example _metas_; anyway, it can be declared anywhere since build tool searches for _meta_ tag on all descendants.
+Optionally, meta descriptor element can be declared inside a parent for improved readability, for example _metas_; anyway, it can be declared anywhere since WOOD tools searches for _meta_ tag on all descendants.
 
-Note that meta elements order maters. It will be preserved when included into generated page header. 
+Note that meta elements order maters. It will be preserved when include into (all) generated pages header. 
 
-- site/index.htm
 ```html
-<HTML>
-	<HEAD>
-		<META http-equiv="X-UA-Compatible" content="IE=9; IE=8; IE=7; IE=EDGE" />
-		<META name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
-	</HEAD>
-</HTML>
+<HEAD>
+	<META name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
+</HEAD>
 ```
 
 Here are couple meta element attributes. For complete description see [meta reference](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/meta).
@@ -289,38 +279,34 @@ Here are couple meta element attributes. For complete description see [meta refe
 ```
 
 ## Script Descriptors
-Declare supplementary scripts needed by component. Remember that component core script file is included automatically into generated page.
+Declare supplementary scripts, usually third party libraries, needed by project. These will be included into all generated pages.
 
 Script source can be local file, always relative to project root or third party script in which case script source is a full URL.
 
-- page/index/index.xml
 ```xml
-<compo>
+<project>
 	<scripts>
 		<script src="lib/format.js" defer="true"></script>
 		<script src="https://bootstrap.com/bootstrap.min.js" defer="true"></script>
 	</scripts>
-</compo>
+</project>
 ```
 
-Optionally, script descriptor element can be declared inside a parent for improved readability, for example _scripts_; anyway, it can be declared anywhere since build tool searches for `script` tag on all descendants.
+Optionally, script descriptor element can be declared inside a parent for improved readability, for example _scripts_; anyway, it can be declared anywhere since build tool searches for _script_ tag on all descendants.
 
-Note that script elements order maters. It will be preserved when included into generated page header. Anyway, all scripts declared on component descriptor are included __before__ component core script.
+Note that script elements order maters. It will be preserved when included into (all) generated page header. Anyway, all scripts declared on project descriptor are included __before__ component scripts.
 
-Build tool copy script descriptor elements into generated page header. Also build tool takes care to avoid self closing element so that script descriptor element can use shorter syntaxes `<script ... \>`.
+[WOOD tools](https://github.com/js-lib-com/wood-tasks/wiki) copy script descriptor elements into all generated pages header. Also WOOD tools take care to avoid self closing element so that script descriptor element can use shorter syntaxes `<script ... \>`.
 
-- site/index.htm
 ```html
-<HTML>
-	<HEAD>
-		<SCRIPT src="script/lib.format.js" type="text/javascript" defer="true"></SCRIPT>
-		<SCRIPT src="https://bootstrap.com/bootstrap.min.js" type="text/javascript" defer="true"></SCRIPT>
-		<SCRIPT src="script/page.index.js" type="text/javascript" defer="true"></SCRIPT>
-	</HEAD>
-</HTML>
+<HEAD>
+	<SCRIPT src="script/lib.format.js" type="text/javascript" defer="true"></SCRIPT>
+	<SCRIPT src="https://bootstrap.com/bootstrap.min.js" type="text/javascript" defer="true"></SCRIPT>
+	<SCRIPT src="script/page.index.js" type="text/javascript" defer="true"></SCRIPT>
+</HEAD>
 ```
 
-Note that local scripts path is updated by build tool in respect with generated site layout; also scripts from component descriptor are included with order preservation, but before component core script _page.index.js_.
+Note that local scripts path is updated by WOOD tool in respect with generated site layout; also scripts from project descriptor are included with order preservation, but before component script _script/page.index.js_.
 
 Here are couple script attributes. For complete description see [script reference](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/script).
 
