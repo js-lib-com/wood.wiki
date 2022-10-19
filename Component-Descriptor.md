@@ -42,8 +42,6 @@ Here is a summary of currently implemented properties, by tag.
 | script      | [Include Script](#script-descriptors) | Reference to JavaScript files or embedded script. |
 | title       | [Page Title](#page-title) | Title injected into generated page header, <title> element. |
 
-Component page title is similar to [title](Project-Descriptor#page-title) property from project descriptor.
-
 ## Page Description
 Description injected into page meta description, declared with `<description>` element. Description is a free text.
 
