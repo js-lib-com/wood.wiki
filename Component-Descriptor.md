@@ -250,7 +250,7 @@ Servlet container is configured to user private error page when detects a errone
 ```
 
 ## Page Title
-This property has to do with the title injected into generated page header. It is free text and is declared in `<title>` element.
+This property has to do with the title injected into generated page header. It is free text and is declared in `<title>` element; it is optional.
 
 - page/index/index.xml
 ```xml
