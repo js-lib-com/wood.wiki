@@ -319,7 +319,7 @@ The second WOOD rule is to include project theme styles __before__ component lay
 And rule number three is to include third party styles __first__, in order to avoid overriding project own styles. This applies to both styles loaded from third party servers via full URL or style files downloaded and included into project.
 
 Here is summarized styles inclusion order:
-1. third party style files, defined by project descriptor
+1. third party style files, defined by [project descriptor](Project-Descriptor#link-descriptors)
 2. third party style files, defined by page [component descriptor](Component-Descriptor#link-descriptors)
 3. CSS variables _var.css_ from project themes, if any
 4. default styles, aka styles reset, _default.css_ from project themes, if any
