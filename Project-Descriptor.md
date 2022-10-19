@@ -121,13 +121,15 @@ Comma separated list of directories to be excluded by [WOOD tools](https://githu
 [Build directory](#build-directory) is added automatically into excluded directories list, on list post-processing. Hidden directories - those with leading dot on name, are excluded implicitly by WOOD tools and is not necessary to list them on excluded directories.
 
 ## HTML Favicon
-
+File path to project favicon file is declared using `<favicon>` element. Its value should be a [file path](Project#file-path) relative to project root. Default value is _favicon.ico_, an icon file stored on project root.
 
 ```xml
 <project>
 	<favicon>asset/favicon.ico</favicon>
 </project>
 ```
+
+Favicon resource link is declared into all generated page headers. If favicon file is not found at specified file path favicon resource link is not created.
 
 ```html
 <HEAD>
