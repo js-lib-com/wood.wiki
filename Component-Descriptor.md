@@ -54,7 +54,7 @@ Description injected into page meta description, declared with `<description>` e
 </page>
 ```
 
-Description is copied as it is into page meta description on the page generated from this page component.
+Description is copied as it is into page head, the meta description element, from the page generated from this component.
 
 - site/index.htm
 ```html
