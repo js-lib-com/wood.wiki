@@ -38,7 +38,7 @@ Here is a summary of currently implemented properties, by tag. All list values a
 | locale         | [Locales](#locales) | en | List of project locales. |
 | media-query    | [Media Queries](#media-queries) | empty list | Media queries definitions for responsive design. |
 | meta           | [Meta Descriptors](#meta-descriptors) | empty list | Generic meta elements copied into page. |
-| operators      | [Operators Naming](#operators-naming) | DATA_ATTR | Component [operators](Operators) [naming strategy](Component#layout-operators). |
+| operators      | [Operators Naming](#operators-naming) | DATA_ATTR | Component [operators](Operator) [naming strategy](Component#layout-operators). |
 | pwa-manifest   | [PWA Manifest](#pwa-manifest) | manifest.json | PWA manifest file path. |
 | pwd-worker     | [PWA Service Worker](#pwa-service-worker) | worker.js | Script implementing PWA service worker. |
 | script         | [Script Descriptors](#script-descriptors) | empty list | Reference to JavaScript files or embedded script. |
