@@ -245,7 +245,7 @@ Here are couple meta element attributes. For complete description see [meta refe
 | http-equiv     | Pragma directive, providing information equivalent to a similarly-named HTTP header. |
 | name           | Element provides document-level metadata, applying to the whole page. |
 
-## Operator Naming
+## Operators Naming
 Declare [operator naming strategy](Component#layout-operators) using `<operators>` element. Default value is _DATA_ATTR_.
 
 ```xml
