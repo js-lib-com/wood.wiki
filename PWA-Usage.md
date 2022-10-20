@@ -6,28 +6,28 @@
     "short_name": "kids (a)cademy",
     "icons": [
         {
-            "src": "media/res-asset_app-icon-128.png",
+            "src": "@image/app-icon-128",
             "sizes": "128x128",
             "type": "image/png"
         },
         {
-            "src": "media/res-asset_app-icon-144.png",
+            "src": "@image/app-icon-144",
             "sizes": "144x144",
             "type": "image/png"
         },
         {
-            "src": "media/res-asset_app-icon-152.png",
+            "src": "@image/app-icon-152",
             "sizes": "152x152",
             "type": "image/png"
         },
         {
-            "src": "media/res-asset_app-icon-192.png",
+            "src": "@image/app-icon-192",
             "sizes": "192x192",
             "type": "image/png",
             "purpose": "maskable any"
         },
         {
-            "src": "media/res-asset_app-icon-256.png",
+            "src": "@image/app-icon-256",
             "sizes": "256x256",
             "type": "image/png"
         }
