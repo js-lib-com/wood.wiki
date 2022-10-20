@@ -165,19 +165,16 @@ CSS variables, also knows as [custom properties](https://developer.mozilla.org/e
 /** dimensions */
 :root {
 	--bar-height: 3rem;
-	...
 }
 
 /** font sizes */
 :root {
 	--font-size: 15px;
-	...
 }
 
 /** colors */
 :root {
 	--danger-bg-color: #d94d48;
-	...
 }
 ```
 
