@@ -44,7 +44,7 @@ Component relations are implemented into layout files. In fact, when we discuss 
 | [Inline Template](Inline-Template) | A template used inside a component with content declared inline. It is a simplified syntax replacing an aggregation and an inheritance. |
 
 ### Layout Operators
-All WOOD [operators](Operator) are used on layout files. Operators are declared using well known HTML attributes syntax; there is no programing language mixed in. There are three syntax variants, formally known as operator naming strategy, defined per [project](Project#Naming-Strategy):
+All WOOD [operators](Operator) are used on layout files. Operators are declared using well known HTML attributes syntax; there is no programing language mixed in. There are three syntax variants, formally known as __operator naming strategy__, defined per [project](Project#Naming-Strategy):
 
 - Attribute Name: simple attribute name. Because it does not use prefix it is prone to name collision but is simple to use.
 ```html
