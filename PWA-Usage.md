@@ -40,7 +40,7 @@
 }
 ```
 
-- ServiceWorker.js
+- worker.js
 ```javascript
 var cacheName = 'fables-store';
 var filesToCache = [
@@ -61,4 +61,16 @@ self.addEventListener('install', error => {
 self.addEventListener('fetch', error => {
 	error.respondWith(caches.match(error.request).then(response => response || fetch(error.request)))
 });
+```
+
+- loader.js
+```javascript
+if ('serviceWorker' in navigator) {
+    navigator.serviceWorker
+        .register('/ngo/worker.js', { scope: '/ngo/' })
+        .then(registration => console.log('Service worker registration succeeded: ', registration))
+        .catch(error => console.log('Service worker registration failed: ', error));
+} else {
+    console.log('Service workers are not supported.');
+}
 ```
