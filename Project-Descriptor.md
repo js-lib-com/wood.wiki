@@ -38,7 +38,7 @@ Here is a summary of currently implemented properties, by tag. All list values a
 | locale         | [Locales](#locales) | en | List of project locales. |
 | media-query    | [Media Queries](#media-queries) | empty list | Media queries definitions for responsive design. |
 | meta           | [Meta Descriptors](#meta-descriptors) | empty list | Generic meta elements copied into page. |
-| operators      | [Operators Naming](#operators-naming) | DATA_ATTR | WOOD operators naming strategy. |
+| operators      | [Operators Naming](#operators-naming) | DATA_ATTR | Component [operators](Operators) [naming strategy](Component#layout-operators). |
 | pwa-manifest   | [PWA Manifest](#pwa-manifest) | manifest.json | PWA manifest file path. |
 | pwd-worker     | [PWA Service Worker](#pwa-service-worker) | worker.js | Script implementing PWA service worker. |
 | script         | [Script Descriptors](#script-descriptors) | empty list | Reference to JavaScript files or embedded script. |
@@ -246,7 +246,7 @@ Here are couple meta element attributes. For complete description see [meta refe
 | name           | Element provides document-level metadata, applying to the whole page. |
 
 ## Operator Naming
-
+Declare [operator naming strategy](Component#layout-operators) using `<operators>` element. Default value is _DATA_ATTR_.
 
 ```xml
 <project>
@@ -254,6 +254,8 @@ Here are couple meta element attributes. For complete description see [meta refe
 </project>
 ```
  
+Accepted strategy values:
+
 | Strategy | Name | Description |
 |----------|------|-------------|
 | ATTR | Attribute Name | Simple attribute name. Because it does not use prefix it is prone to name collision but is simple to use. |
