@@ -74,3 +74,9 @@ if ('serviceWorker' in navigator) {
     console.log('Service workers are not supported.');
 }
 ```
+
+```xml
+<project>
+	<script src="loader.js" embedded="true" />
+</project>
+```
