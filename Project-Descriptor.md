@@ -263,7 +263,7 @@ Accepted strategy values:
 | XMLNS | XML Namespace | This is default naming strategy and offer a clear separation for WOOD operator name space. Anyway, add complexity because name space should be declared with WOOD URI: `xmlns:wood="js-lib.com/wood"`. |
 
 ## PWA Manifest
-Define manifest [file path](Project#file-path) for [PWA](https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps) web application. Value should be a file path relative to project root. Default value is _manifest.json_.
+Define manifest [file path](Project#file-path) for [PWA](https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps) web applications. Value should be a file path relative to project root. Default value is _manifest.json_.
 
 ```xml
 <project>
@@ -274,7 +274,7 @@ Define manifest [file path](Project#file-path) for [PWA](https://developer.mozil
 See PWA [sample usage](PWA-Usage).
 
 ## PWA Service Worker
-Define service worker [file path](Project#file-path) for [PWA](https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps) web application. Value should be a file path relative to project root. Default value is _worker.js_.
+Define service worker [file path](Project#file-path) for [PWA](https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps) web applications. Value should be a file path relative to project root. Default value is _worker.js_.
 
 
 ```xml
@@ -385,4 +385,7 @@ Anyway, both project and component title are optional. If only one is defined us
 	<TITLE>Site Title - Page Title</TITLE>
 </HEAD>
 ```
+
+---
+Last updated 9/8/2022.
 
