@@ -246,7 +246,7 @@ Here are couple meta element attributes. For complete description see [meta refe
 | name           | Element provides document-level metadata, applying to the whole page. |
 
 ## Operators Naming
-Declare [operator naming strategy](Component#layout-operators) using `<operators>` element. Default value is _DATA_ATTR_.
+Define [operator naming strategy](Component#layout-operators) using `<operators>` element. Default value is _DATA_ATTR_.
 
 ```xml
 <project>
@@ -263,7 +263,7 @@ Accepted strategy values:
 | XMLNS | XML Namespace | This is default naming strategy and offer a clear separation for WOOD operator name space. Anyway, add complexity because name space should be declared with WOOD URI: `xmlns:wood="js-lib.com/wood"`. |
 
 ## PWA Manifest
-
+Define manifest [file path](Project#file-path) for [PWA](https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps) web application. Value should be a file path relative to project root. Default value is _manifest.json_.
 
 ```xml
 <project>
@@ -271,7 +271,10 @@ Accepted strategy values:
 </project>
 ```
 
+See PWA [sample usage](PWA-Usage).
+
 ## PWA Service Worker
+Define service worker [file path](Project#file-path) for [PWA](https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps) web application. Value should be a file path relative to project root. Default value is _worker.js_.
 
 
 ```xml
@@ -279,6 +282,8 @@ Accepted strategy values:
 	<service-worker>lib/pwa-worker.js</service-worker>
 </project>
 ```
+
+See PWA [sample usage](PWA-Usage).
 
 ## Script Descriptors
 Declare supplementary scripts, usually third party libraries, needed by project. These will be included into all generated pages.
