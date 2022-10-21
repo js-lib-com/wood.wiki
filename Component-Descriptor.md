@@ -62,7 +62,7 @@ Description is copied as it is into page head, the meta description element, fro
 ```
 
 ## Link Descriptors
-A link descriptor is a reference to an external resource, declared by `<link>` element. It is the same as [project link](Project-Descriptor#link-descriptors) but applies only on pages using the component. 
+A link descriptor is a reference to an external resource, declared by `<link>` element. It is the same as [project link](Project-Descriptor#link-descriptors) but with smaller scope. 
 
 - page/index/index.xml
 ```xml
@@ -80,73 +80,29 @@ If component is a page, as in example above, resource links are included only in
 
 Resource links declared in component descriptor are included after those declared in project descriptor.
 
-See [project link](Project-Descriptor#link-descriptors) for details.
+See [project links](Project-Descriptor#link-descriptors) for details.
 
 ## Script Descriptors
-Declare supplementary scripts needed by component. Remember that component core script file is included automatically into generated page.
-
-Script source can be local file, always relative to project root or third party script in which case script source is a full URL.
+Declare supplementary scripts needed by component. Remember that component core script file is included automatically into generated page. It is the same as [project script](Project-Descriptor#script-descriptors) but with smaller scope. 
 
 - page/index/index.xml
 ```xml
-<compo>
+<page>
 	<scripts>
 		<script src="lib/format.js" defer="true"></script>
 		<script src="https://bootstrap.com/bootstrap.min.js" defer="true"></script>
 	</scripts>
-</compo>
+</page>
 ```
 
-Optionally, script descriptor element can be declared inside a parent for improved readability, for example _scripts_; anyway, it can be declared anywhere since build tool searches for `script` tag on all descendants.
+If component is a page, as in example above, scripts are included only in page created from page component. If declared in a template or child component, scripts are included in all pages using that component.
 
-Note that script elements order maters. It will be preserved when included into generated page header. Anyway, all scripts declared on component descriptor are included __before__ component core script.
+Scripts declared in component descriptor are included after those declared in project descriptor.
 
-Build tool copy script descriptor elements into generated page header. Also build tool takes care to avoid self closing element so that script descriptor element can use shorter syntaxes `<script ... \>`.
-
-- site/index.htm
-```html
-<HTML>
-	<HEAD>
-		<SCRIPT src="script/lib.format.js" type="text/javascript" defer="true"></SCRIPT>
-		<SCRIPT src="https://bootstrap.com/bootstrap.min.js" type="text/javascript" defer="true"></SCRIPT>
-		<SCRIPT src="script/page.index.js" type="text/javascript" defer="true"></SCRIPT>
-	</HEAD>
-</HTML>
-```
-
-Note that local scripts path is updated by build tool in respect with generated site layout; also scripts from component descriptor are included with order preservation, but before component core script _page.index.js_.
-
-Here are couple script attributes. For complete description see [script reference](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/script).
-
-| Attribute      | Description |
-|----------------|-------------|
-| async          | Load script asynchronously and execute as soon as download is complete. |
-| crossorigin    | Sets the mode of the request to an HTTP CORS request. |
-| defer          | Load script asynchronously and execute at page completely parsed; default to true. |
-| embedded       | WOOD proprietary attribute to force script source code inclusion into generated page. |
-| integrity      | Allows browser to check the fetched script to ensure it has not been manipulated. |
-| referrerpolicy | Referrer information to send when fetching a script. |
-| type           | Script type, always `text/javascript`. If missing, build tool injects this attribute. |
-
-Beside standard W3C attributes script descriptor supports `embedded` boolean attribute: if true, script content is loaded in place into generated page.
-
-```xml
-<script src="lib/format.js" embedded="true" />
-```
-
-```html
-<HTML>
-	<HEAD>
-		<SCRIPT type="text/javascript">FormatFactory = {
-...
-};</SCRIPT>
-	</HEAD>
-	...
-</HTML>
-```
+See [project scripts](Project-Descriptor#link-descriptors) for details.
 
 ## Meta Descriptors
-Meta descriptors are generic metadata elements, other than links or scripts. Meta descriptors are copied by build tool into generated page header.
+Meta descriptors are generic metadata elements, other than links or scripts. It is the same as [project meta](Project-Descriptor#meta-descriptors) but with smaller scope. 
 
 - page/index/index.xml
 ```xml
@@ -158,27 +114,11 @@ Meta descriptors are generic metadata elements, other than links or scripts. Met
 </compo>
 ```
 
-Optionally, meta descriptor element can be declared inside a parent for improved readability, for example _metas_; anyway, it can be declared anywhere since build tool searches for _meta_ tag on all descendants.
+If component is a page, as in example above, meta elements are included only in the page created from page component. If declared in a template or child component, meta elements are included in all pages using that component.
 
-Note that meta elements order maters. It will be preserved when included into generated page header. 
+Meta elements declared in component descriptor are included after those declared in project descriptor.
 
-- site/index.htm
-```html
-<HTML>
-	<HEAD>
-		<META http-equiv="X-UA-Compatible" content="IE=9; IE=8; IE=7; IE=EDGE" />
-		<META name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
-	</HEAD>
-</HTML>
-```
-
-Here are couple meta element attributes. For complete description see [meta reference](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/meta).
-
-| Attribute      | Description |
-|----------------|-------------|
-| content        | Contains the value for the `http-equiv` or `name` attribute. |
-| http-equiv     | Pragma directive, providing information equivalent to a similarly-named HTTP header. |
-| name           | Element provides document-level metadata, applying to the whole page. |
+See [project meta elements](Project-Descriptor#meta-descriptors) for details.
 
 ## Resources Group
 Resources groups allow to split HTML files for a large site into sub-domains, for example [security domains](Security-Domains), but not limited to.
