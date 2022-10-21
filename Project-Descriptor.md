@@ -25,7 +25,7 @@ Project descriptor is a XML file that contains global project properties similar
 
 Here is a summary of currently implemented properties, by tag. Directories and files have syntax described by [file path](Project#file-path) and all list values are comma separated.
 
-| Tag            | Property | Default | Description |
+| Element        | Property | Default | Description |
 |----------------|----------|---------|-------------|
 | authors        | [Authors](#authors) | empty list | List of project authors. |
 | asset-dir      | [Project Assets](#project-assets) | asset | Project assets directory. |
