@@ -67,12 +67,8 @@ A link descriptor is a reference to an external resource, declared by `<link>` e
 - page/index/index.xml
 ```xml
 <page>
-	<links>
-		<!-- third party styles downloaded into lib directory -->
-		<link rel="stylesheet" href="lib/toolbar.css"></link>
-		<!-- third party styles loaded from third party server -->
-		<link rel="stylesheet" href="https://bootstrap.com/bootstrap.css"></link>
-	</links>
+	<link rel="stylesheet" href="lib/toolbar.css"></link>
+	<link rel="stylesheet" href="https://bootstrap.com/bootstrap.css"></link>
 </page>
 ```
 
@@ -88,10 +84,8 @@ Declare supplementary scripts needed by component. Remember that component core 
 - page/index/index.xml
 ```xml
 <page>
-	<scripts>
-		<script src="lib/format.js" defer="true"></script>
-		<script src="https://bootstrap.com/bootstrap.min.js" defer="true"></script>
-	</scripts>
+	<script src="lib/format.js" defer="true"></script>
+	<script src="https://bootstrap.com/bootstrap.min.js" defer="true"></script>
 </page>
 ```
 
@@ -106,12 +100,9 @@ Meta descriptors are generic metadata elements, other than links or scripts. It 
 
 - page/index/index.xml
 ```xml
-<compo>
-	<metas>
-		<meta http-equiv="X-UA-Compatible" content="IE=9; IE=8; IE=7; IE=EDGE"></meta>
-		<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0"></meta>
-	</metas>
-</compo>
+<page>
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0"></meta>
+</page>
 ```
 
 If component is a page, as in example above, meta elements are included only in the page created from page component. If declared in a template or child component, meta elements are included in all pages using that component.
