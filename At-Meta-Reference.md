@@ -149,6 +149,14 @@ Parent component should define values for all parameter references, using wood:p
 See [Layout Parameters](Layout-Parameters) for details.
 
 ### Project Property
+It is possible to use at-meta to refer values defined by [project descriptor](Project-Descriptor). In sample, [authors](Project-Descriptor#authors) are loaded project descriptor.
+
+```html
+<body>
+	<!-- project property reference -->
+	<footer>@project/authors</footer>
+</body>
+```
 
 ---
 Last updated 9/5/2022.
