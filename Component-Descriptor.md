@@ -74,7 +74,7 @@ A link descriptor is a reference to an external resource, declared by `<link>` e
 
 If component is a page, as in example above, resource links are included only in page created from page component. If declared in a template or child component, resource links are included in all pages using that component.
 
-Resource links declared in component descriptor are included after those declared in project descriptor.
+Resource links declared in component descriptor are included after those declared in project descriptor, see [styles inclusion order](CSS-Style#page-inclusion-order).
 
 See [project links](Project-Descriptor#link-descriptors) for details.
 
