@@ -77,7 +77,7 @@ In this case, WOOD tools takes care to escape angle brackets and generate page i
 ```
 
 ## Project Assets
-Project assets directory is the global store for resource files, mostly media files but no limited to. Its value should be a directory path relative to project root; trailing path separator is optional so both _res/asset/_ and _res/asset_ values are valid. Default value is _asset_.
+Project assets directory is the global store for resource files, mostly media files but no limited to, and variables [definition files](Variables#definition-file). Its value should be a directory path relative to project root; trailing path separator is optional so both _res/asset/_ and _res/asset_ values are valid. Default value is _asset_.
 
 ```xml
 <project>
