@@ -38,7 +38,7 @@ Here are supported at-meta reference types:
 | image   | resource file    | Image file stored on server and linked via URLs from source files. |
 | link    | variable         | Links references to local or third part resources, mainly for `href` attribute. |
 | param   | layout parameter | Layout parameter declared by child component and with value defined by parent. |
-| project | project value    | Value element defined in [project discriminator](Project-Discriminator). |
+| project | project value    | Value element defined in [project descriptor](Project-Descriptor). |
 | string  | variable         | Plain string values mainly for multi-languages support. |
 | style   | dynamic styles   | CSS style file usable, for example, by dynamic style loading. |
 | text    | variable         | Same as string but allows for HTML format. |
