@@ -38,7 +38,7 @@ Here are supported at-meta reference types:
 | image   | resource file    | Image file stored on server and linked via URLs from source files. |
 | link    | variable         | Links references to local or third part resources, mainly for `href` attribute. |
 | param   | layout parameter | Layout parameter declared by child component and with value defined by parent. |
-| project | project value    | Value element defined in [project descriptor](Project-Descriptor). |
+| project | project property | Property defined by value element from [project descriptor](Project-Descriptor). |
 | string  | variable         | Plain string values mainly for multi-languages support. |
 | style   | dynamic styles   | CSS style file usable, for example, by dynamic style loading. |
 | text    | variable         | Same as string but allows for HTML format. |
@@ -147,6 +147,8 @@ Layout parameters map is initialized from `wood:param="name:value;*"` operator a
 Parent component should define values for all parameter references, using wood:param="name:value;*" [operator](Operator#layout-parameters). Is parent component responsibility to match parameter names and number. Order is not relevant.
 
 See [Layout Parameters](Layout-Parameters) for details.
+
+### Project Property
 
 ---
 Last updated 9/5/2022.
