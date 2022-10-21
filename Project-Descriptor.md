@@ -43,6 +43,8 @@ Here is a summary of currently implemented properties, by tag. Directories and f
 | theme-dir      | [Project Theme](#project-theme) | theme | Project theme directory. |
 | title          | [Page Title](#page-title) | project basename | Title injected into generated page header. |
 
+All elements with text content can be refered in source files using [@project/property](At-Meta-Reference#project-property) at-meta reference.
+
 ## Authors
 List of comma separated developers authoring this project, used to initialize generated site pages meta author. Usually author name is its email address.
 
