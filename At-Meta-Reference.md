@@ -30,19 +30,20 @@ CH  = ALPHA / DIGIT / "-" ; character is US-ASCII alphanumeric and dash
 
 Here are supported at-meta reference types:
 
-| Type   | Family    | Description |
-|--------|-----------|-------------|
-| audio  | resource file    | The same as image but with audio content. |
-| file   | resource file    | Generic file, for example license text file. |
-| font   | resource file    | Font family file loaded from server and declared by `@font-face` style rule. |
-| image  | resource file    | Image file stored on server and linked via URLs from source files. |
-| link   | variable         | Links references to local or third part resources, mainly for `href` attribute. |
-| param  | layout parameter | Layout parameter declared by child component and with value defined by parent. |
-| string | variable         | Plain string values mainly for multi-languages support. |
-| style  | dynamic styles   | CSS style file usable, for example, by dynamic style loading. |
-| text   | variable         | Same as string but allows for HTML format. |
-| tip    | variable         | Tool-tip value, usually for elements supporting `title` attribute. |
-| video  | resource file    | The same as image but with video content. |
+| Type    | Family    | Description |
+|---------|-----------|-------------|
+| audio   | resource file    | The same as image but with audio content. |
+| file    | resource file    | Generic file, for example license text file. |
+| font    | resource file    | Font family file loaded from server and declared by `@font-face` style rule. |
+| image   | resource file    | Image file stored on server and linked via URLs from source files. |
+| link    | variable         | Links references to local or third part resources, mainly for `href` attribute. |
+| param   | layout parameter | Layout parameter declared by child component and with value defined by parent. |
+| project | project value    | Value element defined in [project discriminator](Project-Discriminator). |
+| string  | variable         | Plain string values mainly for multi-languages support. |
+| style   | dynamic styles   | CSS style file usable, for example, by dynamic style loading. |
+| text    | variable         | Same as string but allows for HTML format. |
+| tip     | variable         | Tool-tip value, usually for elements supporting `title` attribute. |
+| video   | resource file    | The same as image but with video content. |
 
 All at-meta references start with _at_ character (@). If _at_ character is to be present into source file content ad litteram need to repeating it, i.e. `@@`.
 
