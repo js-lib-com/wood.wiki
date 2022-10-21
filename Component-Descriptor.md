@@ -62,11 +62,7 @@ Description is copied as it is into page head, the meta description element, fro
 ```
 
 ## Link Descriptors
-A link descriptor is a reference to an external resource, usually __third party style__ files but not limited to. 
-
-A third party style file can be included remotely, from third party servers or can be downloaded and included as project file, perhaps in a _lib_ directory. Consequently _href_ attribute can be local file path, always relative to project root, or third party full URL.
-
-Relation attribute _rel_ is optional if its value is _stylesheet_. 
+A link descriptor is a reference to an external resource, declared by `<link>` element. It is the same as [project link](Project-Descriptor#link-descriptors) but applies only on pages using the component. 
 
 - page/index/index.xml
 ```xml
@@ -80,36 +76,11 @@ Relation attribute _rel_ is optional if its value is _stylesheet_.
 </page>
 ```
 
-Optionally, link descriptor element can be declared inside a parent for improved readability, for example _links_; anyway, it can be declared anywhere since build tool searches for `link` tag on all descendants.
+If component is a page, as in example above, resource links are included only in page created from page component. If declared in a template or child component, resource links are included in all pages using that component.
 
-Note that link elements order maters; it will be preserved when included into generated page header. All links declared on component descriptor are included __before__ component core style, see [styles inclusion order](CSS-Style#page-inclusion-order).
+Resource links declared in component descriptor are included after those declared in project descriptor.
 
-- site/index.htm
-```html
-<HTML>
-	<HEAD>
-		<!-- third party styles in the order from link descriptors -->
-		<LINK href="style/lib_toolbar.css" rel="stylesheet" type="text/css" />
-		<LINK href="https://bootstrap.com/bootstrap.css" rel="stylesheet" type="text/css" />
-		...
-		<!-- component layout style included automatically -->
-		<LINK href="style/page_index.css" rel="stylesheet" type="text/css" />
-	</HEAD>
-</HTML>
-```
-
-Note that local style files path is updated by build tool in respect with generated site layout; also links from component descriptor are included with order preservation, but before component core style _page_index.css_.
-
-Here are couple link attributes. For complete description see [link reference](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/link).
-
-| Attribute      | Description |
-|----------------|-------------|
-| crossorigin    | Sets the mode of the request to an HTTP CORS request. |
-| href           | URL of the linked resource: project relative path for local or full URL for external resource. |
-| integrity      | Allows browser to check the fetched resource to ensure it has not been manipulated. |
-| referrerpolicy | Referrer information to send when fetching a script. |
-| rel            | Relationship between page and linked resource, default to `stylesheet`. |
-| type           | Link reference type, default to `text/css`. |
+See [project link](Project-Descriptor#link-descriptors) for details.
 
 ## Script Descriptors
 Declare supplementary scripts needed by component. Remember that component core script file is included automatically into generated page.
