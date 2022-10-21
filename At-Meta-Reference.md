@@ -158,5 +158,7 @@ It is possible to use at-meta to refer values defined by [project descriptor](Pr
 </body>
 ```
 
+The name of the project property reference should textually match the element from project descriptor.
+
 ---
 Last updated 9/5/2022.
