@@ -36,12 +36,12 @@ Here are supported at-meta reference types:
 | file    | [resource file](#resource-files) | Generic file, for example license text file. |
 | font    | [resource file](#resource-files) | Font family file loaded from server and declared by `@font-face` style rule. |
 | image   | [resource file](#resource-files) | Image file stored on server and linked via URLs from source files. |
-| layout  | [source file](#source-files) | HTML source file. |
+| layout  | [layout file](#layout-file) | HTML layout file for generated site page. |
 | link    | [variable](#variables) | Links references to local or third part resources, mainly for `href` attribute. |
 | param   | [layout parameter](#layout-parameters) | Layout parameter declared by child component and with value defined by parent. |
 | project | [project property](#project-properties) | Property defined by value element from [project descriptor](Project-Descriptor). |
 | string  | [variable](#variables) | Plain string values mainly for multi-languages support. |
-| style   | [source file](#source-files) | CSS style source file usable, for example, by dynamic style loading. |
+| style   | [style file](#style-file) | Site CSS style file usable, for example, by dynamic style loading. |
 | text    | [variable](#variables) | Same as string but allows for HTML format. |
 | tip     | [variable](#variables) | Tool-tip value, usually for elements supporting `title` attribute. |
 | video   | [resource file](#resource-files) | The same as image but with video content. |
@@ -113,28 +113,6 @@ Note that references resolver invocation, at point 3, implements recursive loop 
 
 See [Variables](Variables) for more details and usage.
 
-### Source Files
-Regarding source files, at-meta reference is a sort of abstract addressing. It does not identify precisely the file; extension and variants are not included into source file references. 
-
-```html
-<!-- layout file -->
-<section>
-	<!-- layout source file reference -->
-	<a href="@layout/page/index">...</a>
-</section>
-```
-
-The abstract syntax is the [same](#at-meta-syntax) but a more semantically closed syntax would be `@file-type/file-path`, where _file-type_ is `layout` or `style` and _file-path_ is a [file path](Project#file-path) relative to project root, without variants and extension.
-
-[WOOD tools](https://github.com/js-lib-com/wood-tasks/wiki) resolve layout reference and replace it with URL, relative to current context.
-
-```html
-<SECTION>
-	<!-- index page URL relative to current context -->
-	<A href="index.htm">...</A>
-</SECTION>
-```
-
 ### Resource Files
 Regarding resource files, at-meta reference is a sort of abstract addressing. It does not identify precisely the file; extension and variants are not included into resource reference. Also resource file can be stored private into component directory or global into [project assets](Project-Descriptor#project-assets). Anyway, resource file references support sub-directories, for example `@image/icon/logo`.
 
@@ -170,6 +148,29 @@ Layout parameters map is initialized from `wood:param="name:value;*"` operator a
 Parent component should define values for all parameter references, using wood:param="name:value;*" [operator](Operator#layout-parameters). Is parent component responsibility to match parameter names and number. Order is not relevant.
 
 See [Layout Parameters](Layout-Parameters) for details.
+
+### Layout File
+Regarding source files, at-meta reference is a sort of abstract addressing. It does not identify precisely the file; extension and variants are not included into source file references. 
+
+```html
+<section>
+	<!-- page layout file reference -->
+	<a href="@layout/page/index">...</a>
+</section>
+```
+
+The abstract syntax is the [same](#at-meta-syntax) but a more semantically closed syntax would be `@file-type/file-path`, where _file-type_ is `layout` or `style` and _file-path_ is a [file path](Project#file-path) relative to project root, without variants and extension.
+
+[WOOD tools](https://github.com/js-lib-com/wood-tasks/wiki) resolve layout reference and replace it with URL, relative to current context.
+
+```html
+<SECTION>
+	<!-- index page URL relative to current context -->
+	<A href="index.htm">...</A>
+</SECTION>
+```
+### Style File
+__EXPERIMENTAL__
 
 ### Project Properties
 It is possible to use at-meta to refer values defined by [project descriptor](Project-Descriptor). In sample, [authors](Project-Descriptor#authors) are loaded project descriptor.
