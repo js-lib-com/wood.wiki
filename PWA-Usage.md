@@ -24,11 +24,11 @@ Service loader script takes care to register [service worker](#service-worker); 
 </project>
 ```
 
-See service loader [sample](#service-loader-sample) file.
+See service loader [sample](#loader-sample) file.
 
 ## Service Worker
 
-See service worker [sample](#service-worker-sample) file.
+See service worker [sample](#worker-sample) file.
 
 ## Sample Files
 To facilitate PWA files integration is recommended to declare two global string variables, perhaps in a separated variable definition file named _pwa.xml_.
