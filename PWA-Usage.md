@@ -1,3 +1,8 @@
+In order to convert a classic web application into [PWA](https://en.wikipedia.org/wiki/Progressive_web_app) - Progressive Web Application - one needs to:
+- create icons with various sizes,
+- create PWA manifest file,
+- include PWA service loader script,
+- include PWA service worker script.
 
 - manifest.json
 ```json
