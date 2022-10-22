@@ -27,6 +27,7 @@ Service loader script takes care to register [service worker](#service-worker); 
 ## Sample Files
 To facilitate PWA files integration is recommended to declare two global string variables, perhaps in a separated variable definition file named _pwa.xml_.
 
+- asset/pwa.xml
 ```xml
 <string>
 	<pwa-name>Kids Fables</pwa-name>
