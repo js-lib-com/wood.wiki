@@ -13,7 +13,7 @@ See [manifest icons](https://developer.mozilla.org/en-US/docs/Web/Manifest/icons
 
 ## Manifest File
 [Manifest](https://developer.mozilla.org/en-US/docs/Web/Manifest) file location is 
-See manifest [sample](#manifest-file-sample) file.
+See manifest [sample](#manifest-sample) file.
 
 ## Service Loader
 Service loader script takes care to register [service worker](#service-worker); it should be declared into [project scripts](Project-Descriptor#script-descriptors), usually embedded.
@@ -43,7 +43,7 @@ To facilitate PWA files integration is recommended to declare two global string 
 
 Note that, for _pwa-context_, leading path separator is mandatory.
 
-### Manifest File Sample
+### Manifest Sample
 Manifest file requires keeping in sync _icons_ property with the size variants of application icon.
 
 - manifest.json
@@ -85,8 +85,23 @@ Manifest file requires keeping in sync _icons_ property with the size variants o
 }
 ```
 
-### Service Worker Sample
-Developer need to update and keep in sync the list of files to cache.
+### Loader Sample
+This script file does not require customization but file location should be consistent with that declared on project descriptor, see [service loader](#service-loader) description.
+
+- loader.js
+```javascript
+if ('serviceWorker' in navigator) {
+    navigator.serviceWorker
+        .register('@string/pwa-context/worker.js', { scope: '@string/pwa-context/' })
+        .then(registration => console.log('Service worker registration succeeded: ', registration))
+        .catch(error => console.log('Service worker registration failed: ', error));
+} else {
+    console.log('Service workers are not supported.');
+}
+```
+
+### Worker Sample
+For service worker developer needs to update and keep in sync the list of files to cache.
 
 - worker.js
 ```javascript
@@ -109,19 +124,4 @@ self.addEventListener('install', error => {
 self.addEventListener('fetch', error => {
 	error.respondWith(caches.match(error.request).then(response => response || fetch(error.request)))
 });
-```
-
-### Service Loader Sample
-This script file does not require customization but file location should be consistent with that declared on project descriptor, see [service loader](#service-loader) description.
-
-- loader.js
-```javascript
-if ('serviceWorker' in navigator) {
-    navigator.serviceWorker
-        .register('@string/pwa-context/worker.js', { scope: '@string/pwa-context/' })
-        .then(registration => console.log('Service worker registration succeeded: ', registration))
-        .catch(error => console.log('Service worker registration failed: ', error));
-} else {
-    console.log('Service workers are not supported.');
-}
 ```
