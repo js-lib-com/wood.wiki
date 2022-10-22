@@ -12,8 +12,9 @@ Application icons are declared into [manifest file](#manifest-file). Developer s
 See [manifest icons](https://developer.mozilla.org/en-US/docs/Web/Manifest/icons) for details.
 
 ## Manifest File
-[Manifest](https://developer.mozilla.org/en-US/docs/Web/Manifest) file location is 
-See manifest [sample](#manifest-sample) file.
+[Manifest](https://developer.mozilla.org/en-US/docs/Web/Manifest) file is a JSON file providing information about a web application, necessary for the web app to be downloaded and used similarly to a native app.
+
+Default file location is _manifest.json_ but can be configured on [project-descriptor](Project-Descriptor#pwa-manifest). There is also a [sample](#manifest-sample) file that can be used as template on new projects.
 
 ## Service Loader
 Service loader script takes care to register [service worker](#service-worker); it should be declared into [project scripts](Project-Descriptor#script-descriptors), usually embedded.
