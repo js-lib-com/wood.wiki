@@ -14,7 +14,7 @@ See [manifest icons](https://developer.mozilla.org/en-US/docs/Web/Manifest/icons
 ## Manifest File
 [Manifest](https://developer.mozilla.org/en-US/docs/Web/Manifest) file is a JSON file providing information about a web application, necessary for the web app to be downloaded and used similarly to a native app.
 
-Default file location is _manifest.json_ but can be configured on [project-descriptor](Project-Descriptor#pwa-manifest). 
+Default file location is _manifest.json_ but can be configured in [project-descriptor](Project-Descriptor#pwa-manifest). 
 
 - project.xml
 ```xml
