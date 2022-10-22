@@ -150,6 +150,7 @@ Parent component should define values for all parameter references, using wood:p
 See [Layout Parameters](Layout-Parameters) for details.
 
 ### Layout File
+TODO: update this section
 Regarding source files, at-meta reference is a sort of abstract addressing. It does not identify precisely the file; extension and variants are not included into source file references. 
 
 ```html
@@ -170,7 +171,7 @@ The abstract syntax is the [same](#at-meta-syntax) but a more semantically close
 </SECTION>
 ```
 ### Style File
-__EXPERIMENTAL__
+TODO: EXPERIMENTAL
 
 ### Project Properties
 It is possible to use at-meta to refer values defined by [project descriptor](Project-Descriptor). In sample, [authors](Project-Descriptor#authors) are loaded project descriptor.
