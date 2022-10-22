@@ -13,6 +13,8 @@ See [manifest icons](https://developer.mozilla.org/en-US/docs/Web/Manifest/icons
 
 ## Manifest File
 
+See manifest [sample](#manifest-file-sample) file.
+
 ## Service Loader
 Service loader script takes care to register [service worker](#service-worker); it should be declared into [project scripts](Project-Descriptor#script-descriptors), usually embedded.
 
@@ -22,7 +24,11 @@ Service loader script takes care to register [service worker](#service-worker); 
 </project>
 ```
 
+See service loader [sample](#service-loader-sample) file.
+
 ## Service Worker
+
+See service worker [sample](#service-worker-sample) file.
 
 ## Sample Files
 To facilitate PWA files integration is recommended to declare two global string variables, perhaps in a separated variable definition file named _pwa.xml_.
