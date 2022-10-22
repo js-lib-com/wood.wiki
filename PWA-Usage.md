@@ -35,7 +35,7 @@ To facilitate PWA files integration is recommended to declare two global string 
 </string>
 ```
 
-### Manifest File
+### Manifest File Sample
 Manifest file requires keeping in sync _icons_ property with the size variants of application icon.
 
 - manifest.json
@@ -79,9 +79,10 @@ Manifest file requires keeping in sync _icons_ property with the size variants o
 }
 ```
 
-### Service Worker
+### Service Worker Sample
 Developer need to update and keep in sync the list of files to cache.
 
+- worker.js
 ```javascript
 var cacheName = '@string/pwa-name';
 var filesToCache = [
@@ -104,9 +105,10 @@ self.addEventListener('fetch', error => {
 });
 ```
 
-### Service Loader
-This script file does not require customization.
+### Service Loader Sample
+This script file does not require customization but file location should be consistent with that declared on project descriptor, see (service loader)[#service-loader] description.
 
+- loader.js
 ```javascript
 if ('serviceWorker' in navigator) {
     navigator.serviceWorker
