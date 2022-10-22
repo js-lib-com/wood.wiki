@@ -36,6 +36,9 @@ To facilitate PWA files integration is recommended to declare two global string 
 ```
 
 ### Manifest File
+Manifest file requires keeping in sync _icons_ property with the size variants of application icon.
+
+- manifest.json
 ```json
 {
     "name": "@string/pwa-name",
@@ -77,8 +80,10 @@ To facilitate PWA files integration is recommended to declare two global string 
 ```
 
 ### Service Worker
+Developer need to update and keep in sync the list of files to cache.
+
 ```javascript
-var cacheName = 'fables-store';
+var cacheName = '@string/pwa-name';
 var filesToCache = [
     '@string/pwa-context/@layout/about',
     '/apps/fables/catalog.htm',
@@ -100,6 +105,8 @@ self.addEventListener('fetch', error => {
 ```
 
 ### Service Loader
+This script file does not require customization.
+
 ```javascript
 if ('serviceWorker' in navigator) {
     navigator.serviceWorker
