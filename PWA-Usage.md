@@ -54,7 +54,9 @@ To facilitate PWA files integration is recommended to declare two global string 
 Note that, for _pwa-context_, leading path separator is mandatory.
 
 ### Manifest Sample
-Manifest file requires keeping in sync _icons_ property with the size variants of application icon.
+This manifest file is a working example, usable as its is on small projects. It requires only keeping in sync [icons](#icons) property with the size variants of application icon.
+
+Anyway, there are some properties a developer may want to customize, depending on specific use case. See [manifest](https://developer.mozilla.org/en-US/docs/Web/Manifest) online documentation.
 
 - manifest.json
 ```json
