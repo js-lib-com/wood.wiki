@@ -25,12 +25,20 @@ Service loader script takes care to register [service worker](#service-worker); 
 ## Service Worker
 
 ## Sample Files
+To facilitate PWA files integration is recommended to declare two global string variables, perhaps in a separated variable definition file named _pwa.xml_.
 
-- manifest.json
+```xml
+<string>
+	<pwa-name>Kids Fables</pwa-name>
+	<pwa-context>/apps/fables</pwa-context>
+</string>
+```
+
+### Manifest File
 ```json
 {
-    "name": "kids (a)cademy",
-    "short_name": "kids (a)cademy",
+    "name": "@string/pwa-name",
+    "short_name": "@string/pwa-name",
     "icons": [
         {
             "src": "@image/app-icon-128",
@@ -60,18 +68,18 @@ Service loader script takes care to register [service worker](#service-worker); 
         }
     ],
     "lang": "en-US",
-    "start_url": "/apps/site/index.htm",
+    "start_url": "@string/pwa-context/@layout/index",
     "display": "fullscreen",
     "background_color": "white",
     "theme_color": "white"
 }
 ```
 
-- worker.js
+### Service Worker
 ```javascript
 var cacheName = 'fables-store';
 var filesToCache = [
-    '/apps/fables/about.htm',
+    '@string/pwa-context/@layout/about',
     '/apps/fables/catalog.htm',
     '/apps/fables/index.htm',
     '/apps/fables/legal.htm',
@@ -94,7 +102,7 @@ self.addEventListener('fetch', error => {
 ```javascript
 if ('serviceWorker' in navigator) {
     navigator.serviceWorker
-        .register('/ngo/worker.js', { scope: '/ngo/' })
+        .register('@string/pwa-context/worker.js', { scope: '@string/pwa-context/' })
         .then(registration => console.log('Service worker registration succeeded: ', registration))
         .catch(error => console.log('Service worker registration failed: ', error));
 } else {
