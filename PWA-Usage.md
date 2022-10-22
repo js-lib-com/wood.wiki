@@ -9,6 +9,13 @@ In order to convert a classic web application into [PWA](https://en.wikipedia.or
 ## Manifest File
 
 ## Service Loader
+Service loader script takes care to register service worker; it should be declared into [project scripts](Project-Descriptor#script-descriptors), usually embedded.
+
+```xml
+<project>
+	<script src="loader.js" embedded="true" />
+</project>
+```
 
 ## Service Worker
 
@@ -88,10 +95,4 @@ if ('serviceWorker' in navigator) {
 } else {
     console.log('Service workers are not supported.');
 }
-```
-
-```xml
-<project>
-	<script src="loader.js" embedded="true" />
-</project>
 ```
