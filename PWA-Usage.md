@@ -90,7 +90,7 @@ self.addEventListener('fetch', error => {
 });
 ```
 
-- loader.js
+### Service Loader
 ```javascript
 if ('serviceWorker' in navigator) {
     navigator.serviceWorker
