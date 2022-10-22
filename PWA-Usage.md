@@ -12,7 +12,7 @@ Application icons are declared into [manifest file](#manifest-file). Developer s
 See [manifest icons](https://developer.mozilla.org/en-US/docs/Web/Manifest/icons) for details.
 
 ## Manifest File
-
+[Manifest](https://developer.mozilla.org/en-US/docs/Web/Manifest) file location is 
 See manifest [sample](#manifest-file-sample) file.
 
 ## Service Loader
