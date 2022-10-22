@@ -4,6 +4,16 @@ In order to convert a classic web application into [PWA](https://en.wikipedia.or
 - include PWA service loader script,
 - include PWA service worker script.
 
+## Icons
+
+## Manifest File
+
+## Service Loader
+
+## Service Worker
+
+## Sample Files
+
 - manifest.json
 ```json
 {
