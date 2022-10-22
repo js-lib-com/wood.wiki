@@ -41,7 +41,7 @@ To facilitate PWA files integration is recommended to declare two global string 
 </string>
 ```
 
-Note that leading path separator is mandatory.
+Note that, for _pwa-context_, leading path separator is mandatory.
 
 ### Manifest File Sample
 Manifest file requires keeping in sync _icons_ property with the size variants of application icon.
