@@ -50,7 +50,6 @@ Manifest file requires keeping in sync _icons_ property with the size variants o
 ```json
 {
     "name": "@string/pwa-name",
-    "short_name": "@string/pwa-name",
     "icons": [
         {
             "src": "@image/app-icon-128",
@@ -79,7 +78,6 @@ Manifest file requires keeping in sync _icons_ property with the size variants o
             "type": "image/png"
         }
     ],
-    "lang": "en-US",
     "start_url": "@string/pwa-context/@layout/index",
     "display": "fullscreen",
     "background_color": "white",
