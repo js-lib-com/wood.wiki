@@ -151,6 +151,7 @@ See [Layout Parameters](Layout-Parameters) for details.
 
 ### Layout File
 TODO: update this section
+
 Regarding source files, at-meta reference is a sort of abstract addressing. It does not identify precisely the file; extension and variants are not included into source file references. 
 
 ```html
