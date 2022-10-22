@@ -114,7 +114,7 @@ Note that references resolver invocation, at point 3, implements recursive loop 
 See [Variables](Variables) for more details and usage.
 
 ### Source Files
-Regarding source files, at-meta reference is a sort of abstract addressing. It does not identify precisely the file; extension and variants are not included into source file references. The abstract syntax is the [same](at-meta-syntax) but a more semantically closed syntax would be `@file-type/file-path`, where file-type is `layout` or `style` and file-type is a project [file path](Project#file-path).
+Regarding source files, at-meta reference is a sort of abstract addressing. It does not identify precisely the file; extension and variants are not included into source file references. The abstract syntax is the [same](#at-meta-syntax) but a more semantically closed syntax would be `@file-type/file-path`, where file-type is `layout` or `style` and file-type is a project [file path](Project#file-path).
 
 ```html
 <!-- layout file -->
