@@ -5,6 +5,11 @@ In order to convert a classic web application into [PWA](https://en.wikipedia.or
 - include PWA service worker script.
 
 ## Icons
+It seems mandatory to have application icon with multiple size variants. [WOOD tools](https://github.com/js-lib-com/wood-tasks/wiki) have command to create resize a base application icon to required size variants. Here are recommended sizes: 128, 144, 152, 192, 256.
+
+Application icons are declared into [manifest file](#manifest-file). Developer should keep in sync the actual created icon size variants with icons declared in manifest.
+
+See [manifest icons](https://developer.mozilla.org/en-US/docs/Web/Manifest/icons) for details.
 
 ## Manifest File
 
