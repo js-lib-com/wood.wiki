@@ -116,14 +116,23 @@ See [Variables](Variables) for more details and usage.
 ### Source Files
 Regarding source files, at-meta reference is a sort of abstract addressing. It does not identify precisely the file; extension and variants are not included into source file references. 
 
-The abstract syntax is the [same](#at-meta-syntax) but a more semantically closed syntax would be `@file-type/file-path`, where _file-type_ is `layout` or `style` and _file-path_ is a [file path](Project#file-path) relative to project root, without variants and extension.
-
 ```html
 <!-- layout file -->
 <section>
 	<!-- layout source file reference -->
 	<a href="@layout/page/index">...</a>
 </section>
+```
+
+The abstract syntax is the [same](#at-meta-syntax) but a more semantically closed syntax would be `@file-type/file-path`, where _file-type_ is `layout` or `style` and _file-path_ is a [file path](Project#file-path) relative to project root, without variants and extension.
+
+[WOOD tools](https://github.com/js-lib-com/wood-tasks/wiki) resolve layout reference and replace it with URL, relative to current context.
+
+```html
+<SECTION>
+	<!-- index page URL relative to current context -->
+	<A href="index.htm">...</A>
+</SECTION>
 ```
 
 ### Resource Files
