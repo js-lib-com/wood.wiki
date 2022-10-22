@@ -106,7 +106,7 @@ self.addEventListener('fetch', error => {
 ```
 
 ### Service Loader Sample
-This script file does not require customization but file location should be consistent with that declared on project descriptor, see (service loader)[#service-loader] description.
+This script file does not require customization but file location should be consistent with that declared on project descriptor, see [service loader](#service-loader) description.
 
 - loader.js
 ```javascript
