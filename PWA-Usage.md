@@ -1,8 +1,8 @@
 In order to convert a classic web application into [PWA](https://en.wikipedia.org/wiki/Progressive_web_app) - Progressive Web Application - one needs to:
-- create icons with various sizes,
-- create PWA manifest file,
-- include PWA service loader script,
-- include PWA service worker script.
+- create [icons](#icons) with various sizes,
+- create PWA [manifest](#manifest-file) file,
+- include PWA service [loader](#service-loader) script,
+- include PWA service [worker](#service-worker) script.
 
 ## Icons
 It seems mandatory to have application icon with multiple size variants. [WOOD tools](https://github.com/js-lib-com/wood-tasks/wiki/Create-Icons) have command to resize a base application icon to required size variants. Here are recommended sizes: 128, 144, 152, 192, 256.
