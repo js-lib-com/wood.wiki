@@ -9,7 +9,7 @@ In order to convert a classic web application into [PWA](https://en.wikipedia.or
 ## Manifest File
 
 ## Service Loader
-Service loader script takes care to register service worker; it should be declared into [project scripts](Project-Descriptor#script-descriptors), usually embedded.
+Service loader script takes care to register [service worker](#service-worker); it should be declared into [project scripts](Project-Descriptor#script-descriptors), usually embedded.
 
 ```xml
 <project>
