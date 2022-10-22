@@ -90,7 +90,7 @@ Anyway, there are some properties a developer may want to customize, depending o
             "type": "image/png"
         }
     ],
-    "start_url": "@string/pwa-context/@page/index",
+    "start_url": "@string/pwa-context/@layout/page/index",
     "display": "fullscreen",
     "background_color": "white",
     "theme_color": "white"
@@ -119,7 +119,7 @@ For service worker developer needs to update and keep in sync the list of files 
 ```javascript
 var cacheName = '@string/pwa-name';
 var filesToCache = [
-    '@string/pwa-context/@page/index'
+    '@string/pwa-context/@layout/page/index'
 ];
 
 /* Start the service worker and cache all of the app's content */
