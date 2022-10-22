@@ -17,7 +17,7 @@ Here is the formal at-meta reference syntax, for short at-meta syntax:
 ```BNF
 reference = AT type SEP ?(path SEP) name
 path      = 1*CH           ; optional path, for ?(re)source files only
-name      = 1*CH           ; reference name, unique in scope
+name      = 1*CH           ; reference name, unique in scope; for ?(re)sources it is the file base name
 ; type is defined in references description table
 
 ; terminal symbols definition
@@ -114,6 +114,15 @@ Note that references resolver invocation, at point 3, implements recursive loop 
 See [Variables](Variables) for more details and usage.
 
 ### Source Files
+Regarding source files, at-meta reference is a sort of abstract addressing. It does not identify precisely the file; extension and variants are not included into source file references. The abstract syntax is the [same](at-meta-syntax) but a more semantically closed syntax would be `@file-type/file-path`, where file-type is `layout` or `style` and file-type is a project [file path](Project#file-path).
+
+```html
+<!-- layout file -->
+<section>
+	<!-- layout source file reference -->
+	<a href="@layout/page/index">...</a>
+</section>
+```
 
 ### Resource Files
 Regarding resource files, at-meta reference is a sort of abstract addressing. It does not identify precisely the file; extension and variants are not included into resource reference. Also resource file can be stored private into component directory or global into [project assets](Project-Descriptor#project-assets). Anyway, resource file references support sub-directories, for example `@image/icon/logo`.
