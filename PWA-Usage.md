@@ -41,6 +41,8 @@ See service loader [sample](#loader-sample) file.
 See service worker [sample](#worker-sample) file.
 
 ## Sample Files
+Beside creating application [icons](#icons) developer need to import and update this three files.
+
 To facilitate PWA files integration is recommended to declare two global string variables, perhaps in a separated variable definition file named _pwa.xml_.
 
 - asset/pwa.xml
