@@ -7,7 +7,7 @@ In order to convert a classic web application into [PWA](https://en.wikipedia.or
 ## Icons
 It seems mandatory to have application icon with multiple size variants. [WOOD tools](https://github.com/js-lib-com/wood-tasks/wiki/Create-Icons) have command to resize a base application icon to required size variants. Here are recommended sizes: 128, 144, 152, 192, 256.
 
-Application icons are declared into [manifest file](#manifest-file). Developer should keep in sync the actual created icon size variants with icons declared in manifest.
+Application icons are declared into [manifest file](#manifest-file). WOOD tools read icons property from manifest file and create all necessary sizes.
 
 See [manifest icons](https://developer.mozilla.org/en-US/docs/Web/Manifest/icons) for details.
 
@@ -56,7 +56,7 @@ To facilitate PWA files integration is recommended to declare two global string 
 Note that, for _pwa-context_, leading path separator is mandatory.
 
 ### Manifest Sample
-This manifest file is a working example, usable as its is on small projects. It requires only keeping in sync [icons](#icons) property with the size variants of application icon.
+This manifest file is a working example, usable as its is on small projects. It requires only keeping in sync [icons](#icons) property with the size variants of application icon - which can be performed with a single WOOD CLI command.
 
 Anyway, there are some properties a developer may want to customize, depending on specific use case. See [manifest](https://developer.mozilla.org/en-US/docs/Web/Manifest) online documentation.
 
