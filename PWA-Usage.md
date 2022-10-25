@@ -68,6 +68,8 @@ Here is a minimal but working manifest file that can be used as template on new 
 }
 ```
 
+Update _start_url_ property if home component page is not _page/index_.
+
 ## Service Loader
 Service loader script takes care to register [service worker](#service-worker); it should be declared into [project scripts](Project-Descriptor#script-descriptors), usually embedded.
 
