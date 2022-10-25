@@ -37,7 +37,7 @@ Here is a summary of currently implemented properties, by tag. Directories and f
 | media-query    | [Media Queries](#media-queries) | empty list | Media queries definitions for responsive design. |
 | meta           | [Meta Descriptors](#meta-descriptors) | empty list | Generic meta elements copied into page. |
 | operators      | [Operators Naming](#operators-naming) | DATA_ATTR | Component [operators](Operator) [naming strategy](Component#layout-operators). |
-| pwd-loader     | [PWA Service Loader](#pwa-service-loader) | loader.js | Script implementing PWA service laoder. |
+| pwa-loader     | [PWA Service Loader](#pwa-service-loader) | loader.js | Script implementing PWA service laoder. |
 | pwa-manifest   | [PWA Manifest](#pwa-manifest) | manifest.json | PWA manifest file path. |
 | pwd-worker     | [PWA Service Worker](#pwa-service-worker) | worker.js | Script implementing PWA service worker. |
 | script         | [Script Descriptors](#script-descriptors) | empty list | Reference to JavaScript files or embedded script. |
