@@ -39,7 +39,7 @@ Here is a summary of currently implemented properties, by tag. Directories and f
 | operators      | [Operators Naming](#operators-naming) | DATA_ATTR | Component [operators](Operator) [naming strategy](Component#layout-operators). |
 | pwa-loader     | [PWA Service Loader](#pwa-service-loader) | loader.js | Script implementing PWA service laoder. |
 | pwa-manifest   | [PWA Manifest](#pwa-manifest) | manifest.json | PWA manifest file path. |
-| pwd-worker     | [PWA Service Worker](#pwa-service-worker) | worker.js | Script implementing PWA service worker. |
+| pwa-worker     | [PWA Service Worker](#pwa-service-worker) | worker.js | Script implementing PWA service worker. |
 | script         | [Script Descriptors](#script-descriptors) | empty list | Reference to JavaScript files or embedded script. |
 | theme-dir      | [Project Theme](#project-theme) | theme | Project theme directory. |
 | title          | [Page Title](#page-title) | project basename | Title injected into generated page header. |
