@@ -130,3 +130,6 @@ self.addEventListener("fetch", event => {
 
 See [service worker](https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_API) API.
 
+---
+Last updated 9/8/2022.
+
