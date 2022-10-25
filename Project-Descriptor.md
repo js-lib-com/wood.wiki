@@ -37,6 +37,7 @@ Here is a summary of currently implemented properties, by tag. Directories and f
 | media-query    | [Media Queries](#media-queries) | empty list | Media queries definitions for responsive design. |
 | meta           | [Meta Descriptors](#meta-descriptors) | empty list | Generic meta elements copied into page. |
 | operators      | [Operators Naming](#operators-naming) | DATA_ATTR | Component [operators](Operator) [naming strategy](Component#layout-operators). |
+| pwd-loader     | [PWA Service Loader](#pwa-service-loader) | loader.js | Script implementing PWA service laoder. |
 | pwa-manifest   | [PWA Manifest](#pwa-manifest) | manifest.json | PWA manifest file path. |
 | pwd-worker     | [PWA Service Worker](#pwa-service-worker) | worker.js | Script implementing PWA service worker. |
 | script         | [Script Descriptors](#script-descriptors) | empty list | Reference to JavaScript files or embedded script. |
@@ -267,7 +268,19 @@ Define manifest [file path](Project#file-path) for [PWA](https://developer.mozil
 
 ```xml
 <project>
-	<manifest>asset/manifest.json</manifest>
+	<pwa-manifest>asset/manifest.json</pwa-manifest>
+</project>
+```
+
+See PWA [sample usage](PWA-Usage).
+
+## PWA Service Loader
+Define PWA service loader [file path](Project#file-path) for [PWA](https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps) web applications. Value should be a file path relative to project root. Default value is _loader.js_.
+
+
+```xml
+<project>
+	<pwa-loader>script/pwa-loader.js</pwa-worker>
 </project>
 ```
 
@@ -279,7 +292,7 @@ Define service worker [file path](Project#file-path) for [PWA](https://developer
 
 ```xml
 <project>
-	<service-worker>lib/pwa-worker.js</service-worker>
+	<pwa-worker>script/pwa-worker.js</pwa-worker>
 </project>
 ```
 
