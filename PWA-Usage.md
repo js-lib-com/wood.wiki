@@ -1,11 +1,11 @@
 In order to convert a classic web application into [PWA](https://en.wikipedia.org/wiki/Progressive_web_app) - Progressive Web Application - one needs to:
 - create [icons](#icons) with various sizes,
 - create PWA [manifest](#manifest-file) file,
-- include PWA service [loader](#service-loader) script,
-- include PWA service [worker](#service-worker) script.
+- create PWA service [loader](#service-loader) script,
+- create PWA service [worker](#service-worker) script.
 
 ## Icons
-It seems mandatory to have application icon with multiple size variants. [WOOD tools](https://github.com/js-lib-com/wood-tasks/wiki/Create-Icons) have command to resize a base application icon to required size variants. Here are recommended sizes: 128, 144, 152, 192, 256.
+It seems mandatory to have application icon with multiple size variants. Here are recommended sizes: 128, 144, 152, 192, 256. WOOD tools have a [command](https://github.com/js-lib-com/wood-tasks/wiki/Create-Icons) that can help.
 
 Application icons are declared into [manifest file](#manifest-file). WOOD tools read icons property from manifest file and create all necessary sizes.
 
@@ -23,42 +23,7 @@ Default file location is _manifest.json_ but can be configured in [project-descr
 </project>
 ```
 
-There is also a working [sample](#manifest-sample) file that can be used as template on new projects. Beside application [icons](#icons), there are couple options a developer may want to customize. See [manifest](https://developer.mozilla.org/en-US/docs/Web/Manifest) description.
-
-## Service Loader
-Service loader script takes care to register [service worker](#service-worker); it should be declared into [project scripts](Project-Descriptor#script-descriptors), usually embedded.
-
-```xml
-<project>
-	<script src="loader.js" embedded="true" />
-</project>
-```
-
-See service loader [sample](#loader-sample) file.
-
-## Service Worker
-
-See service worker [sample](#worker-sample) file.
-
-## Sample Files
-Beside creating application [icons](#icons) developer need to import and update this three files.
-
-To facilitate PWA files integration is recommended to declare two global string variables, perhaps in a separated variable definition file named _pwa.xml_.
-
-- asset/pwa.xml
-```xml
-<string>
-	<pwa-name>Kids Fables</pwa-name>
-	<pwa-context>/apps/fables</pwa-context>
-</string>
-```
-
-Note that, for _pwa-context_, leading path separator is mandatory.
-
-### Manifest Sample
-This manifest file is a working example, usable as its is on small projects. It requires only keeping in sync [icons](#icons) property with the size variants of application icon - which can be performed with a single WOOD CLI command.
-
-Anyway, there are some properties a developer may want to customize, depending on specific use case. See [manifest](https://developer.mozilla.org/en-US/docs/Web/Manifest) online documentation.
+Here is a minimal but working manifest file that can be used as template on new projects. Beside application [icons](#icons), there are couple options a developer may want to customize. See [manifest](https://developer.mozilla.org/en-US/docs/Web/Manifest) description.
 
 - manifest.json
 ```json
@@ -103,7 +68,15 @@ Anyway, there are some properties a developer may want to customize, depending o
 }
 ```
 
-### Loader Sample
+## Service Loader
+Service loader script takes care to register [service worker](#service-worker); it should be declared into [project scripts](Project-Descriptor#script-descriptors), usually embedded.
+
+```xml
+<project>
+	<script src="loader.js" embedded="true" />
+</project>
+```
+
 This script file does not require customization but file location should be consistent with that declared on project descriptor, see [service loader](#service-loader) description.
 
 - loader.js
@@ -118,7 +91,8 @@ if ("serviceWorker" in navigator) {
 }
 ```
 
-### Worker Sample
+## Service Worker
+
 For service worker developer needs to update and keep in sync the list of files to cache.
 
 - worker.js
@@ -138,3 +112,4 @@ self.addEventListener("fetch", event => {
 	event.respondWith(caches.match(event.request).then(response => response || fetch(event.request)))
 });
 ```
+
