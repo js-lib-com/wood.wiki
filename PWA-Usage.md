@@ -19,7 +19,7 @@ Default file location is _manifest.json_ but can be configured in [project descr
 - project.xml
 ```xml
 <project>
-	<manifest>asset/manifest.json</manifest>
+	<pwa-manifest>asset/manifest.json</pwa-manifest>
 </project>
 ```
 
@@ -71,15 +71,18 @@ Here is a minimal but working manifest file that can be used as template on new 
 Update _start_url_ property if home component page is not _page/index_.
 
 ## Service Loader
-Service loader script takes care to register [service worker](#service-worker); it should be declared into [project scripts](Project-Descriptor#script-descriptors), usually embedded.
+Service loader script takes care to register PWA [service worker](#service-worker). [WOOD tools](https://github.com/js-lib-com/wood-tasks/wiki/) embeds loader script into every generated page.
 
+Default file location is _loader.js_ but can be configured in [project descriptor](Project-Descriptor#pwa-loader). 
+
+- project.xml
 ```xml
 <project>
-	<script src="loader.js" embedded="true" />
+	<pwa-loader>script/loader.js</pwa-loader>
 </project>
 ```
 
-This script file does not require customization but file location should be consistent with that declared on project descriptor, see [service loader](#service-loader) description.
+This script file does not require customization.
 
 - loader.js
 ```javascript
@@ -94,8 +97,18 @@ if ("serviceWorker" in navigator) {
 ```
 
 ## Service Worker
+Service worker is primarily a proxy used to managed offline experience. Sample file provides the skeleton but only minimal support for caching.
 
-For service worker developer needs to update and keep in sync the list of files to cache.
+Default file location is _worker.js_ but can be configured in [project descriptor](Project-Descriptor#pwa-worker). 
+
+- project.xml
+```xml
+<project>
+	<pwa-worker>script/worker.js</pwa-worker>
+</project>
+```
+
+For service worker developer needs to update and keep in sync the list of files to cache. 
 
 - worker.js
 ```javascript
@@ -114,4 +127,6 @@ self.addEventListener("fetch", event => {
 	event.respondWith(caches.match(event.request).then(response => response || fetch(event.request)))
 });
 ```
+
+See [service worker](https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_API) API.
 
