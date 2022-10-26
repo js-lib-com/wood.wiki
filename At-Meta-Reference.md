@@ -178,7 +178,7 @@ Layout file reference is especially useful for site pages navigation.
 ```
 
 ### Style File
-TODO: EXPERIMENTAL
+Style file reference is similar to [layout reference](#layout-file). It is experimental and currently used for [shadow styles](Web-Component#shadow-dom).
 
 ### Project Properties
 It is possible to use at-meta to refer values defined by [project descriptor](Project-Descriptor). In sample, [authors](Project-Descriptor#authors) are loaded project descriptor.
