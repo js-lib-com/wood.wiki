@@ -2,6 +2,8 @@ By default all HTML pages are created into site root.
 
 ![](images/site-layout-no-security.svg)
 
+## Security Groups
+
 Enroll _page/console_ page component into _admin_ group.
 
 - page/console/console.xml
@@ -23,6 +25,8 @@ Enroll _page/product_ page component into _info_ group.
 After declaring about _groups_ into page component descriptors HTML pages are created into separated directories.
 
 ![](images/site-layout-security.svg)
+
+## Container Security
 
 ```xml
 <webapp>
