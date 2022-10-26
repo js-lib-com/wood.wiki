@@ -1,5 +1,5 @@
 
-![](images/site-layout-no-security)
+![](images/site-layout-no-security.svg)
 
 ```xml
 <page>
@@ -13,7 +13,7 @@
 </page>
 ```
 
-![](images/site-layout-security)
+![](images/site-layout-security.svg)
 
 ```xml
 <webapp>
