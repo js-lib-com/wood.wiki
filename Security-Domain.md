@@ -1,4 +1,15 @@
 
+```xml
+<page>
+    <group>admin</group>
+</page>
+```
+
+```xml
+<page>
+    <group>info</group>
+</page>
+```
 
 ```xml
 <webapp>
