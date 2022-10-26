@@ -2,12 +2,18 @@ By default all HTML pages are created into site root.
 
 ![](images/site-layout-no-security.svg)
 
+Enroll _page/console_ page component into _admin_ group.
+
+- page/console/console.xml
 ```xml
 <page>
     <group>admin</group>
 </page>
 ```
 
+Enroll _page/product_ page component into _info_ group.
+
+- page/product/product.xml
 ```xml
 <page>
     <group>info</group>
