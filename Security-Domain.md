@@ -1,4 +1,6 @@
 
+![](images/site-layout-no-security)
+
 ```xml
 <page>
     <group>admin</group>
@@ -10,6 +12,8 @@
     <group>info</group>
 </page>
 ```
+
+![](images/site-layout-security)
 
 ```xml
 <webapp>
