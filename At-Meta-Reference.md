@@ -184,7 +184,7 @@ It is possible to use at-meta to refer values defined by [project descriptor](Pr
 </body>
 ```
 
-The name of the project property reference should textually match the element from project descriptor. [WOOD tools](https://github.com/js-lib-com/wood-tasks/wiki) fails if reference name is not recognized by [project descriptor](Project-Descriptor).
+The name of the project property reference should textually match the element from project descriptor. [WOOD tools](https://github.com/js-lib-com/wood-tasks/wiki) fails if reference name is not recognized by project descriptor.
 
 Uses project descriptor default value if property name is correct but its value is not defined.
 
