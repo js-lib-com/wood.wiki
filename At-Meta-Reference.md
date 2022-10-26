@@ -150,7 +150,7 @@ Parent component should define values for all parameter references, using wood:p
 See [Layout Parameters](Layout-Parameters) for details.
 
 ### Layout File
-When there is the need to refer a site page relative URL developer can use page layout file reference, `@layout/compo-path`. In this case reference type is _layout_ and reference name is the page [component path](Project#component-path).
+When there is the need to refer a site page URL, developer can use page layout file reference - `@layout/compo-path`. In this case reference type is _layout_ and reference name is the page [component path](Project#component-path).
 
 ```html
 <section>
