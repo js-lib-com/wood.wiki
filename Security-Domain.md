@@ -1,22 +1,32 @@
 
+```xml
+<page>
+    <group>admin</group>
+</page>
+```
+
+```xml
+<page>
+    <group>info</group>
+</page>
+```
 
 ```xml
 <webapp>
 
 	<security-constraint>
 		<web-resource-collection>
-			<web-resource-name>Editor private pages</web-resource-name>
+			<web-resource-name>Editor pages</web-resource-name>
 			<url-pattern>/admin/*</url-pattern>
 		</web-resource-collection>
 		<auth-constraint>
-			<role-name>ROOT</role-name>
 			<role-name>EDITOR</role-name>
 		</auth-constraint>
 	</security-constraint>
 
 	<security-constraint>
 		<web-resource-collection>
-			<web-resource-name>Viewer private pages</web-resource-name>
+			<web-resource-name>Viewer pages</web-resource-name>
 			<url-pattern>/info/*</url-pattern>
 		</web-resource-collection>
 		<auth-constraint>
@@ -25,4 +35,16 @@
 	</security-constraint>
 
 </webapp>
+```
+
+User roles definition depends on authorization implementation. Here is an example using _tomcat-users.xml_ file. 
+
+```xml
+<tomcat-users>
+	<role rolename="EDITOR"/>
+	<role rolename="VIEWER"/>
+
+	<user username="john" password="secret" roles="EDITOR" />
+	<user username="jane" password="secret" roles="VIEWER" />
+</tomcat-users>
 ```
