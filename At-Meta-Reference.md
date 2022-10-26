@@ -193,7 +193,7 @@ Custom project descriptor properties are allowed. These are properties not recog
 
 ```html
 <body>
-	<!-- project property reference -->
+	<!-- custom project property reference -->
 	<footer>@project/display</footer>
 </body>
 ```
@@ -202,6 +202,7 @@ In sample, _display_ is not a property recognized by current project descriptor 
 
 ```xml
 <project>
+	<!-- custom property definition -->
 	<display>Custom Project</display>
 </project>
 ```
