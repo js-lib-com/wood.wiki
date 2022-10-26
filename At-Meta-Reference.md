@@ -188,4 +188,22 @@ The name of the project property reference - _authors_ in our example - should t
 
 Uses project descriptor default value if property name is correct but its value is not defined.
 
+Custom project descriptor properties are allowed. These are properties not recognized by [project descriptor](Project-Descriptor) but used only for project property references. For custom properties there is no default value.
+
+
+```html
+<body>
+	<!-- project property reference -->
+	<footer>@project/display</footer>
+</body>
+```
+
+In sample, _display_ is not a property recognized by current project descriptor implementation; anyway, since it is defined by project descriptor it can be used by project property reference.
+
+```xml
+<project>
+	<display>Custom Project</display>
+</project>
+```
+
 ---
