@@ -1,3 +1,4 @@
+By default all HTML pages are created into site root.
 
 ![](images/site-layout-no-security.svg)
 
@@ -12,6 +13,8 @@
     <group>info</group>
 </page>
 ```
+
+After declaring about _groups_ into page component descriptors HTML pages are created into separated directories.
 
 ![](images/site-layout-security.svg)
 
