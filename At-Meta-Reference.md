@@ -150,9 +150,7 @@ Parent component should define values for all parameter references, using wood:p
 See [Layout Parameters](Layout-Parameters) for details.
 
 ### Layout File
-TODO: update this section
-
-Regarding source files, at-meta reference is a sort of abstract addressing. It does not identify precisely the file; extension and variants are not included into source file references. 
+When there is the need to refer a site page relative URL developer can use page layout file reference, `@layout/compo-path`. In this case reference type is _layout_ and reference name is the page [component path](Project#component-path).
 
 ```html
 <section>
@@ -161,9 +159,7 @@ Regarding source files, at-meta reference is a sort of abstract addressing. It d
 </section>
 ```
 
-The abstract syntax is the [same](#at-meta-syntax) but a more semantically closed syntax would be `@file-type/file-path`, where _file-type_ is `layout` or `style` and _file-path_ is a [file path](Project#file-path) relative to project root, without variants and extension.
-
-[WOOD tools](https://github.com/js-lib-com/wood-tasks/wiki) resolve layout reference and replace it with URL, relative to current context.
+[WOOD tools](https://github.com/js-lib-com/wood-tasks/wiki) resolve layout reference and replace it with URL, relative to current context. This URL depended on generated site file system.
 
 ```html
 <SECTION>
@@ -171,6 +167,16 @@ The abstract syntax is the [same](#at-meta-syntax) but a more semantically close
 	<A href="index.htm">...</A>
 </SECTION>
 ```
+
+Layout file reference is especially useful for site pages navigation.
+
+```html
+<nav>
+	<A href="@layout/page/index">Index</A>
+	<A href="@layout/page/about">About</A>
+</nav>
+```
+
 ### Style File
 TODO: EXPERIMENTAL
 
