@@ -5,7 +5,7 @@
 
 	<security-constraint>
 		<web-resource-collection>
-			<web-resource-name>Editor private pages</web-resource-name>
+			<web-resource-name>Editor pages</web-resource-name>
 			<url-pattern>/admin/*</url-pattern>
 		</web-resource-collection>
 		<auth-constraint>
@@ -15,7 +15,7 @@
 
 	<security-constraint>
 		<web-resource-collection>
-			<web-resource-name>Viewer private pages</web-resource-name>
+			<web-resource-name>Viewer pages</web-resource-name>
 			<url-pattern>/info/*</url-pattern>
 		</web-resource-collection>
 		<auth-constraint>
