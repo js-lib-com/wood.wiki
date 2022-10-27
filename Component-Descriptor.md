@@ -114,7 +114,7 @@ See [project meta elements](Project-Descriptor#meta-descriptors) for details.
 ## Resources Group
 Resources groups allow to split HTML files for a large site into sub-domains, for example [security domains](Security-Domains), but not limited to.
 
-On classic [site layout](Project#Site-Layout) all HTML files are stored on the site directory root. In this case there is no page component with `group` property declared (missing `group` property means that generated page belongs to root).
+On default [site layout](Project#Site-Layout) all HTML files are stored on the site directory root. In this case there is no page component with `group` property declared (missing `group` property means that generated page belongs to root).
 
 ![](images/site-layout.svg)
 
@@ -137,7 +137,7 @@ On _private/error_ component descriptor we declare `group` property to `WEB-INF`
 </page>
 ```
 
-Build tool uses `group` property and store generated HTML file for error page into _WEB-INF_ directory. This way error page becomes private.
+[WOOD tools](https://github.com/js-lib-com/wood-tasks/wiki/) uses `group` property and store generated HTML file for error page into _WEB-INF_ directory. This way error page becomes private.
 
 ![](images/site-layout-web-inf.svg)
 
