@@ -29,7 +29,7 @@ Optionally, for improved readability, page header elements can be declared insid
 </compo>
 ```
 
-Also build tool takes care to avoid self closing element syntax when required by W3C HTML specs. For example, on component descriptor developer can use self closing syntax `<script ... \>` but on generated page will be inserted as `<script ...></script>` - as mandated by HTML specs.
+Also build tool takes care to avoid self closing element syntax when required by W3C HTML specs. For example, on component descriptor developer can use self closing syntax `<script ... />` but on generated page will be inserted as `<script ...></script>` - as mandated by HTML specs.
 
 Here is a summary of currently implemented properties, by tag.
 
