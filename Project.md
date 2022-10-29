@@ -73,7 +73,10 @@ Project core files:
 |------|-------------|
 | [.wood.properties](https://github.com/js-lib-com/wood-tasks/wiki/Project-Properties) | Local development environment properties used by WOOD tools. |
 | favicon.ico | HTML favicon can be stored on project root or on _asset_ directory. |
+| [loader.js](Project-Descriptor#pwa-service-loader) | PWA service loader script. |
+| [manifest.json](Project-Descriptor#pwa-manifest) | PWA manifest file. |
 | [project.xml](Project-Descriptor) | Project global properties, optional since all properties have sensible defaults. |
+| [worker.js](Project-Descriptor#pwa-service-worker) | PWA service worker script. |
 
 ## File Path
 File path identify project directories and files, usually component files like layout, styles and scripts. A file path is a standard Java file with couple syntax constrains: it is always relative to project root, always uses slash (/) for file separator, directory path is optional and file name supports [variants](#variants), separated by underscore.
