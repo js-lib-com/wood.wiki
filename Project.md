@@ -101,9 +101,9 @@ CH    = ALPHA / DIGIT / "-" / "."   ; character is US-ASCII alphanumeric, dash a
 ```
 
 ### Variants
-Variants qualify file path so that one can create group of files with the same semantic content but differently presented, for example string variables for multi-locale support.
+Variants qualify file path so that one can create group of files with the same semantic content but differently presented, for example string variables for multi-language support.
 
-Variants are appended to file names, separated by underscore (\_) character. Is legal to have multiple variants, but every variant preceded by its separator - underscore (\_) character. Currently supported variants are [locale](locale) and [media queries](media-queries) for style files.
+Variants are appended to file names, separated by underscore (\_) character. Is legal to have multiple variants, but every variant preceded by its separator - underscore (\_) character. Currently supported variants are [language](#language) and [media queries](#media-queries) for style files.
 
 #### Language
 Language variants are used for projects with internationalization support. This should be declared on [language property](Project-Descriptor#language) from project descriptor. A not declared language variant is ignored.
@@ -119,7 +119,7 @@ An example of a string definition file localized for Romanian language. Both _as
 </string>
 ```
 
-Language code has the same limitations regarding old code as Java Locale class has. It accepts new codes but always generate old ones. For example an hebrew file can use both `iw` and `he` language code for locale variant but generated site page will always use `iw`.
+Language code has the same limitations regarding old language code as Java Locale class has. It accepts new codes but always generate old ones. For example an hebrew file can use both `iw` and `he` language code for locale variant but generated site page will always use `iw`.
 
 #### Media Queries
 Media queries enable different styles based on device properties, for example screen width and height. On the other hand, WOOD allows to split media queries styles on style file variants with custom alias, for example _page/index/index_portrait.css_. 
