@@ -189,7 +189,7 @@ For multi-language project, developer should declare the list of  (comma separat
 </project>
 ```
 
-Language format is usually [ISO two-letter code](https://en.wikipedia.org/wiki/ISO_639-1) but language with country code is supported. Both `en` and `ro-RO` are valid locale.
+Language format is usually [ISO two-letter code](https://en.wikipedia.org/wiki/ISO_639-1) but language with country code is supported. Both `en` and `ro-RO` are valid language values.
 
 Language declaration order maters: first language is considered the default one. All files without language variants are considered as default language.
 
