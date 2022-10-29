@@ -11,7 +11,7 @@ Project descriptor is a XML file that contains global project properties similar
 	<exclude-dirs>target/</exclude-dirs>
 
 	<operators>XMLNS</operators>
-	<locale>en-US</locale>
+	<language>en-US</language>
 
 	<media-queries>
 		<media-query alias="portrait" expression="orientation: portrait" />
@@ -33,11 +33,11 @@ Here is a summary of currently implemented properties, by tag. Directories and f
 | exclude-dirs   | [Excluded Directories](#excluded-directories) | empty list | List of directories excluded by WOOD tools. |
 | favicon        | [HTML Favicon](#html-favicon) | favicon.ico | File path to project favicon file. |
 | link           | [Link Descriptors](#link-descriptors) | empty list | References to resources, mostly style files. |
-| locale         | [Locales](#locales) | en | List of project locales. |
+| language       | [Language](#locales) | en | List of project languages. |
 | media-query    | [Media Queries](#media-queries) | empty list | Media queries definitions for responsive design. |
 | meta           | [Meta Descriptors](#meta-descriptors) | empty list | Generic meta elements copied into page. |
 | operators      | [Operators Naming](#operators-naming) | DATA_ATTR | Component [operators](Operator) [naming strategy](Component#layout-operators). |
-| pwa-loader     | [PWA Service Loader](#pwa-service-loader) | loader.js | Script implementing PWA service laoder. |
+| pwa-loader     | [PWA Service Loader](#pwa-service-loader) | loader.js | Script implementing PWA service loader. |
 | pwa-manifest   | [PWA Manifest](#pwa-manifest) | manifest.json | PWA manifest file path. |
 | pwa-worker     | [PWA Service Worker](#pwa-service-worker) | worker.js | Script implementing PWA service worker. |
 | script         | [Script Descriptors](#script-descriptors) | empty list | Reference to JavaScript files or embedded script. |
@@ -180,22 +180,22 @@ Here are couple link attributes. For complete description see [link reference](h
 | rel            | Relationship between page and linked resource, default to `stylesheet`. |
 | type           | Link reference type, default to `text/css`. |
 
-## Locale
-For multi-language project, developer should declare the list of  (comma separated) locale using `<locale>` element. If locale element is missing project supports only `en`. Locale are used as file [variants](Project#locale).
+## Language
+For multi-language project, developer should declare the list of  (comma separated) language using `<language>` element. If language element is missing project supports only `en`. Language are used as file [variants](Project#language).
 
 ```xml
 <project>
-	<locale>en, ro-RO</locale>
+	<language>en, ro-RO</language>
 </project>
 ```
 
-Locale format is usually [ISO two-letter code](https://en.wikipedia.org/wiki/ISO_639-1) but language with country code is supported. Both `en` and `ro-RO` are valid locale.
+Language format is usually [ISO two-letter code](https://en.wikipedia.org/wiki/ISO_639-1) but language with country code is supported. Both `en` and `ro-RO` are valid locale.
 
-Locale declaration order maters: first locale is considered the default one. All files without locale variants are considered as default locale.
+Language declaration order maters: first language is considered the default one. All files without language variants are considered as default language.
 
-[WOOD tools](https://github.com/js-lib-com/wood-tasks/wiki) will generate a complete site for every locale defined in project descriptor. Sub-site names are exactly as declared, _en_ and _ro-RO_. The same goes for _lang_ attribute from HTML element. See [Locale Usage](Locale-Usage).
+[WOOD tools](https://github.com/js-lib-com/wood-tasks/wiki) will generate a complete sub-site for every language defined in project descriptor. Sub-site names are exactly as declared, _en_ and _ro-RO_. The same goes for _lang_ attribute from HTML element. See [Language Usage](Multi-Language-Usage).
 
-Sub-site is generated even if the declared locale is never used for any file variant. In this case default locale is considered.
+Sub-site is generated even if the declared language is never used for any file variant. In this case default language is considered.
 
 ## Media Queries
 CSS styles [media queries](CSS-Style#media-queries) should be declared in project descriptor before using them as [style file variant](Project#media-queries).
