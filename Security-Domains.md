@@ -1,3 +1,7 @@
+Work In Progress.
+
+---
+
 By default all HTML pages are created into site root.
 
 ![](images/site-layout-no-security.svg)
