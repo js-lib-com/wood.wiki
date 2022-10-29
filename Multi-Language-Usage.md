@@ -38,9 +38,7 @@ On project assets we have string definition files. File without variants is cons
 
 Here is string definition file for Romanian language. If this language would not be declared on project descriptor, this string definition file would be ignored.
 
-Note that is not mandatory for language file variant to be spelled exactly as declared on project descriptor. In this case declared language is _ro-RO_ whereas language file variant is _ro_. String definition file could also be _asset/string_ro-RO.xml_; be aware on operating system with case sensitive file names.
-
-- asset/string_ro.xml (asset/string_ro-RO.xml)
+- asset/string_ro-RO.xml
 ```xml
 <string>
 	<!-- string variable definition for Romanian language -->
@@ -69,7 +67,7 @@ On first sub-site, sub-site name and _lang_ attribute from HTML element are both
 </HTML>
 ```
 
-Second sub-site name and _lang_ attribute are both _ro-RO_, as declared on project descriptor. Note also the page heading is loaded from string definition file _asset/string_ro.xml_.
+Second sub-site name and _lang_ attribute are both _ro-RO_, as declared on project descriptor. Note also the page heading is loaded from string definition file _asset/string_ro-RO.xml_.
 
 - site/ro-RO/index.htm
 ```html

@@ -181,7 +181,7 @@ Be it a page component with a string variable reference.
 
 On the same component we have two string variable definition files, for en-US and for ro-RO.
 
-- page/index/index_en-US.xml
+- page/index/string_en-US.xml
 ```xml
 <string>
 	<!-- string variable definition for en-US -->
@@ -189,7 +189,7 @@ On the same component we have two string variable definition files, for en-US an
 </string>
 ```
 
-- page/index/index_ro-RO.xml
+- page/index/string_ro-RO.xml
 ```xml
 <string>
 	<!-- string variable definition for ro-RO -->
