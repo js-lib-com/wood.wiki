@@ -1,7 +1,3 @@
-Work In Progress.
-
----
-
 By default all HTML pages are created into site root.
 
 ![](images/site-layout-no-security.svg)
@@ -69,3 +65,6 @@ User roles definition depends on authorization implementation. Here is an exampl
 	<user username="jane" password="secret" roles="VIEWER" />
 </tomcat-users>
 ```
+
+---
+Work In Progress.
