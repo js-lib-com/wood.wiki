@@ -33,7 +33,7 @@ Here is a summary of currently implemented properties, by tag. Directories and f
 | exclude-dirs   | [Excluded Directories](#excluded-directories) | empty list | List of directories excluded by WOOD tools. |
 | favicon        | [HTML Favicon](#html-favicon) | favicon.ico | File path to project favicon file. |
 | link           | [Link Descriptors](#link-descriptors) | empty list | References to resources, mostly style files. |
-| language       | [Language](#locales) | en | List of project languages. |
+| language       | [Language](#langauge) | en | List of project languages. |
 | media-query    | [Media Queries](#media-queries) | empty list | Media queries definitions for responsive design. |
 | meta           | [Meta Descriptors](#meta-descriptors) | empty list | Generic meta elements copied into page. |
 | operators      | [Operators Naming](#operators-naming) | DATA_ATTR | Component [operators](Operator) [naming strategy](Component#layout-operators). |
