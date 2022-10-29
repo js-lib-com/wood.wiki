@@ -119,7 +119,7 @@ An example of a string definition file localized for Romanian language. Both _as
 </string>
 ```
 
-Language code has the same limitations regarding old language code as Java Locale class has. It accepts new codes but always generate old ones. For example an hebrew file can use both `iw` and `he` language code for locale variant but generated site page will always use `iw`.
+Language code has the same limitations regarding old language code as Java Locale class has. It accepts new codes but always generate old ones. For example an Hebrew file can use both `iw` and `he` code for language variant but generated site page will always use `iw`.
 
 #### Media Queries
 Media queries enable different styles based on device properties, for example screen width and height. On the other hand, WOOD allows to split media queries styles on style file variants with custom alias, for example _page/index/index_portrait.css_. 
@@ -170,11 +170,11 @@ Default site layout uses separated directories for styles, scripts and media fil
 
 ![](images/site-layout.svg)
 
-For multi-language projects, replicates single locale directories layout for every locale. Uses textual locale value - as declared on [project descriptor](Project-Descriptor#locale), for sub-site name. 
+For multi-language projects, replicates single language directories layout for every declared language. Uses textual language value - as declared on [project descriptor](Project-Descriptor#language), for sub-site name. 
 
 ![](images/multi-language-site-layout.svg)
 
-Sub-site is generated for every declared locale, no mater locale variant is actually used by any file, in which case default locale is considered.
+Sub-site is generated for every declared language, no mater language variant is actually used by any file, in which case default language is considered.
 
 ---
 Last updated 9/8/2022.

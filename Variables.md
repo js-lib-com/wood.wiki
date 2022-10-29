@@ -167,7 +167,7 @@ Tooltip value, usually for elements supporting `title` attribute.
 ## Localization
 A variables definition file, like any other project file, supports [variants](File-Variants).
 
-Variants can be used to declare variables definition files for specific locale; for example `page/index/string_en-US.xml` file for strings using US English.
+Variants can be used to declare variables definition files for specific language; for example `page/index/string_en-US.xml` file for strings using US English.
 
 Be it a page component with a string variable reference.
 
