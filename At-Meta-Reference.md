@@ -65,6 +65,18 @@ Here are sample usage cases. Note that at-meta references are text replaced and 
 </section>
 ```
 
+In above sample, `@string/title` and `@text/message` references are text replaced with values defined in, for example, `asset/string.xml` respective `asset/text.xml` variables files. Image reference `@image/logo` is replaced with, for example, image file path `asset/logo.png` relative to project root,  and `@param/title` is provided by parent component via `wood:param` operator.
+
+```html
+<ul id="side-menu" class="menu">
+	<li name="group">Groups Management</li>
+	<li name="user">Users Management</li>
+	<li><a href="@file/user-manual" target="_blank">User Manual</a></li>
+</ul>
+```
+
+An example of how to link to a PDF file with the user manual, stored in the project's resources directory: the reference `@file/user-manual` is resolved to the file path `asset/user-manual.pdf` relative to the project root. Note that the user manual extension is not relevant as long as the browser knows how to handle it. The file is also looked up in the component directory, beside the project's assets. The file can have variants, such as languages, which are handled correctly by the build process.
+
 ```css
 /* layout style file */
 body {
